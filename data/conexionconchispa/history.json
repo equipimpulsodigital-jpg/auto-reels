@@ -16,7 +16,7 @@
         "at": "2026-11-19T15:03:28+00:00",
         "stats": {
           "instagram": {
-            "views": 1705,
+            "views": 1707,
             "likes": 69,
             "comments": 0,
             "shares": 1,
@@ -42,7 +42,7 @@
       "pitch": "Te hará escuchar mejor… y darte cuenta de todo lo que te pierdes cuando no lo haces."
     },
     "stats": {
-      "views": 2994,
+      "views": 2996,
       "likes": 101,
       "comments": 0,
       "shares": 1,
@@ -397,11 +397,11 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 254,
+            "views": 256,
             "likes": 15,
             "comments": 0,
             "shares": 0,
-            "avg_watch_s": 6.4,
+            "avg_watch_s": 6.3,
             "reach": 221
           }
         }
@@ -414,7 +414,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1627,
+      "views": 1629,
       "likes": 33,
       "comments": 0,
       "shares": 0,
@@ -454,7 +454,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 711,
+            "views": 712,
             "likes": 38,
             "comments": 1,
             "shares": 0,
@@ -473,7 +473,7 @@
       "isbn": "9788416222278"
     },
     "stats": {
-      "views": 3223,
+      "views": 3224,
       "likes": 85,
       "comments": 3,
       "shares": 0,
@@ -559,7 +559,7 @@
             "reach": 1237
           },
           "youtube": {
-            "views": 1202,
+            "views": 1205,
             "likes": 22,
             "comments": 1,
             "shares": 0
@@ -581,11 +581,11 @@
       "pitch": "El clásico que explica por qué recordar un nombre abre más puertas que cualquier frase ingeniosa."
     },
     "stats": {
-      "views": 3232,
+      "views": 3235,
       "likes": 105,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1202,
+      "youtube_views": 1205,
       "updated": "2026-11-28"
     }
   },
@@ -673,17 +673,17 @@
             "reach": 226
           },
           "youtube": {
-            "views": 579,
+            "views": 582,
             "likes": 2,
             "comments": 1,
             "shares": 0
           },
           "tiktok": {
-            "views": 163,
+            "views": 164,
             "likes": 9,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 7.1,
+            "avg_watch_s": 7.0,
             "reach": 118
           }
         }
@@ -691,11 +691,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 996,
+      "views": 1000,
       "likes": 12,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 579,
+      "youtube_views": 582,
       "updated": "2026-11-28"
     }
   },
@@ -1115,8 +1115,8 @@
             "reach": 1149
           },
           "youtube": {
-            "views": 1004,
-            "likes": 15,
+            "views": 1011,
+            "likes": 16,
             "comments": 1,
             "shares": 0
           },
@@ -1133,11 +1133,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2489,
-      "likes": 38,
+      "views": 2496,
+      "likes": 39,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1004,
+      "youtube_views": 1011,
       "updated": "2026-11-28"
     }
   },
@@ -1271,7 +1271,7 @@
             "reach": 1068
           },
           "youtube": {
-            "views": 1018,
+            "views": 1019,
             "likes": 7,
             "comments": 1,
             "shares": 0
@@ -1289,11 +1289,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2291,
+      "views": 2292,
       "likes": 18,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1018,
+      "youtube_views": 1019,
       "updated": "2026-11-28"
     }
   },
@@ -1481,7 +1481,7 @@
             "shares": 0,
             "avg_watch_s": 13.8,
             "saves": 2,
-            "reach": 998
+            "reach": 1000
           },
           "youtube": {
             "views": 998,
@@ -1598,7 +1598,7 @@
             "reach": 198
           },
           "youtube": {
-            "views": 1018,
+            "views": 1020,
             "likes": 26,
             "comments": 1,
             "shares": 0
@@ -1621,11 +1621,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1258,
+      "views": 1260,
       "likes": 27,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1018,
+      "youtube_views": 1020,
       "updated": "2026-11-28"
     }
   },
@@ -1713,7 +1713,7 @@
             "reach": 1203
           },
           "youtube": {
-            "views": 1194,
+            "views": 1205,
             "likes": 25,
             "comments": 1,
             "shares": 0
@@ -1731,11 +1731,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2684,
+      "views": 2695,
       "likes": 51,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1194,
+      "youtube_views": 1205,
       "updated": "2026-11-28"
     }
   },
@@ -1765,7 +1765,7 @@
             "reach": 1079
           },
           "youtube": {
-            "views": 1003,
+            "views": 1004,
             "likes": 18,
             "comments": 1,
             "shares": 0
@@ -1790,11 +1790,11 @@
       "isbn": "9788466314916"
     },
     "stats": {
-      "views": 2287,
+      "views": 2288,
       "likes": 42,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1003,
+      "youtube_views": 1004,
       "updated": "2026-11-28"
     }
   },
@@ -1867,13 +1867,13 @@
         "at": "2026-11-24T22:00:44+00:00",
         "stats": {
           "instagram": {
-            "views": 1338,
+            "views": 1339,
             "likes": 18,
             "comments": 1,
             "shares": 1,
             "avg_watch_s": 14.9,
             "saves": 7,
-            "reach": 1074
+            "reach": 1075
           },
           "youtube": {
             "views": 945,
@@ -1894,7 +1894,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 2284,
+      "views": 2285,
       "likes": 33,
       "comments": 3,
       "shares": 1,
@@ -1976,16 +1976,16 @@
         "at": "2026-11-25T01:23:02+00:00",
         "stats": {
           "instagram": {
-            "views": 1456,
+            "views": 1457,
             "likes": 18,
             "comments": 6,
             "shares": 4,
             "avg_watch_s": 16.9,
             "saves": 3,
-            "reach": 1074
+            "reach": 1076
           },
           "youtube": {
-            "views": 1356,
+            "views": 1365,
             "likes": 31,
             "comments": 1,
             "shares": 0
@@ -2008,11 +2008,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2814,
+      "views": 2824,
       "likes": 50,
       "comments": 8,
       "shares": 4,
-      "youtube_views": 1356,
+      "youtube_views": 1365,
       "updated": "2026-11-28"
     }
   },
@@ -2093,7 +2093,7 @@
             "reach": 122
           },
           "youtube": {
-            "views": 1053,
+            "views": 1055,
             "likes": 9,
             "comments": 1,
             "shares": 0
@@ -2117,11 +2117,11 @@
       "cover": "https://covers.openlibrary.org/b/id/10431371-M.jpg"
     },
     "stats": {
-      "views": 1197,
+      "views": 1199,
       "likes": 10,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1053,
+      "youtube_views": 1055,
       "updated": "2026-11-28"
     }
   },
@@ -2203,8 +2203,8 @@
             "reach": 344
           },
           "youtube": {
-            "views": 944,
-            "likes": 17,
+            "views": 1011,
+            "likes": 21,
             "comments": 2,
             "shares": 0
           },
@@ -2221,11 +2221,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1390,
-      "likes": 23,
+      "views": 1457,
+      "likes": 27,
       "comments": 6,
       "shares": 0,
-      "youtube_views": 944,
+      "youtube_views": 1011,
       "updated": "2026-11-28"
     }
   },
@@ -2255,7 +2255,7 @@
             "reach": 125
           },
           "youtube": {
-            "views": 1103,
+            "views": 1105,
             "likes": 22,
             "comments": 1,
             "shares": 0
@@ -2277,11 +2277,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1254,
+      "views": 1256,
       "likes": 24,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1103,
+      "youtube_views": 1105,
       "updated": "2026-11-28"
     }
   },
@@ -2308,10 +2308,10 @@
             "shares": 0,
             "avg_watch_s": 12.6,
             "saves": 1,
-            "reach": 1056
+            "reach": 1057
           },
           "youtube": {
-            "views": 905,
+            "views": 922,
             "likes": 12,
             "comments": 1,
             "shares": 0
@@ -2329,11 +2329,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2145,
+      "views": 2162,
       "likes": 33,
       "comments": 6,
       "shares": 0,
-      "youtube_views": 905,
+      "youtube_views": 922,
       "updated": "2026-11-28"
     }
   },
@@ -2363,7 +2363,7 @@
             "reach": 910
           },
           "youtube": {
-            "views": 910,
+            "views": 918,
             "likes": 22,
             "comments": 1,
             "shares": 0
@@ -2385,11 +2385,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2094,
+      "views": 2102,
       "likes": 41,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 910,
+      "youtube_views": 918,
       "updated": "2026-11-28"
     }
   },
@@ -2419,8 +2419,8 @@
             "reach": 226
           },
           "youtube": {
-            "views": 456,
-            "likes": 3,
+            "views": 517,
+            "likes": 5,
             "comments": 1,
             "shares": 0
           },
@@ -2443,11 +2443,11 @@
       "isbn": "9788401376702"
     },
     "stats": {
-      "views": 718,
-      "likes": 4,
+      "views": 779,
+      "likes": 6,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 456,
+      "youtube_views": 517,
       "updated": "2026-11-28"
     }
   },
@@ -2468,16 +2468,16 @@
         "at": "2026-11-25T09:49:46+00:00",
         "stats": {
           "instagram": {
-            "views": 1409,
+            "views": 1422,
             "likes": 20,
             "comments": 1,
             "shares": 3,
-            "avg_watch_s": 13.2,
+            "avg_watch_s": 13.1,
             "saves": 7,
-            "reach": 1131
+            "reach": 1140
           },
           "youtube": {
-            "views": 1019,
+            "views": 1034,
             "likes": 8,
             "comments": 1,
             "shares": 0
@@ -2502,11 +2502,11 @@
       "isbn": "9788478087181"
     },
     "stats": {
-      "views": 2428,
+      "views": 2456,
       "likes": 28,
       "comments": 3,
       "shares": 3,
-      "youtube_views": 1019,
+      "youtube_views": 1034,
       "updated": "2026-11-28"
     }
   },
@@ -2536,7 +2536,7 @@
             "reach": 263
           },
           "youtube": {
-            "views": 856,
+            "views": 858,
             "likes": 11,
             "comments": 1,
             "shares": 0
@@ -2554,11 +2554,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1157,
+      "views": 1159,
       "likes": 17,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 856,
+      "youtube_views": 858,
       "updated": "2026-11-28"
     }
   },
@@ -2588,7 +2588,7 @@
             "reach": 1188
           },
           "youtube": {
-            "views": 949,
+            "views": 952,
             "likes": 24,
             "comments": 1,
             "shares": 0
@@ -2606,11 +2606,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2338,
+      "views": 2341,
       "likes": 38,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 949,
+      "youtube_views": 952,
       "updated": "2026-11-28"
     }
   },
@@ -2631,16 +2631,16 @@
         "at": "2026-11-26T01:26:34+00:00",
         "stats": {
           "instagram": {
-            "views": 1443,
+            "views": 1445,
             "likes": 12,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 14.0,
             "saves": 2,
-            "reach": 1203
+            "reach": 1205
           },
           "youtube": {
-            "views": 988,
+            "views": 990,
             "likes": 22,
             "comments": 1,
             "shares": 0
@@ -2662,11 +2662,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2431,
+      "views": 2435,
       "likes": 34,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 988,
+      "youtube_views": 990,
       "updated": "2026-11-28"
     }
   },
@@ -2687,16 +2687,16 @@
         "at": "2026-11-26T01:38:19+00:00",
         "stats": {
           "instagram": {
-            "views": 126,
-            "likes": 5,
+            "views": 189,
+            "likes": 8,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 11.5,
+            "shares": 1,
+            "avg_watch_s": 13.0,
             "saves": 0,
-            "reach": 114
+            "reach": 171
           },
           "youtube": {
-            "views": 931,
+            "views": 940,
             "likes": 22,
             "comments": 1,
             "shares": 0
@@ -2720,11 +2720,11 @@
       "isbn": "9788449338502"
     },
     "stats": {
-      "views": 1057,
-      "likes": 27,
+      "views": 1129,
+      "likes": 30,
       "comments": 3,
-      "shares": 0,
-      "youtube_views": 931,
+      "shares": 1,
+      "youtube_views": 940,
       "updated": "2026-11-28"
     }
   },
@@ -2745,25 +2745,26 @@
         "at": "2026-11-26T01:50:02+00:00",
         "stats": {
           "instagram": {
-            "views": 1287,
+            "views": 1294,
             "likes": 30,
             "comments": 1,
             "shares": 4,
-            "avg_watch_s": 12.0,
+            "avg_watch_s": 12.1,
             "saves": 4,
-            "reach": 1058
+            "reach": 1065
           },
           "youtube": {
-            "views": 915,
+            "views": 926,
             "likes": 11,
             "comments": 1,
             "shares": 0
           },
           "tiktok": {
-            "views": 0,
+            "views": 1,
             "likes": 0,
             "comments": 1,
             "shares": 0,
+            "avg_watch_s": 3.3,
             "reach": 0
           }
         }
@@ -2776,11 +2777,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2202,
+      "views": 2221,
       "likes": 41,
       "comments": 3,
       "shares": 4,
-      "youtube_views": 915,
+      "youtube_views": 926,
       "updated": "2026-11-28"
     }
   },
@@ -2801,16 +2802,16 @@
         "at": "2026-11-26T02:01:35+00:00",
         "stats": {
           "instagram": {
-            "views": 162,
-            "likes": 1,
+            "views": 508,
+            "likes": 3,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.2,
-            "saves": 0,
-            "reach": 142
+            "avg_watch_s": 12.1,
+            "saves": 1,
+            "reach": 411
           },
           "youtube": {
-            "views": 902,
+            "views": 904,
             "likes": 7,
             "comments": 1,
             "shares": 0
@@ -2828,11 +2829,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1065,
-      "likes": 8,
+      "views": 1413,
+      "likes": 10,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 902,
+      "youtube_views": 904,
       "updated": "2026-11-28"
     }
   },
@@ -2853,16 +2854,16 @@
         "at": "2026-11-26T02:12:52+00:00",
         "stats": {
           "instagram": {
-            "views": 263,
+            "views": 367,
             "likes": 2,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.5,
+            "avg_watch_s": 11.6,
             "saves": 0,
-            "reach": 218
+            "reach": 296
           },
           "youtube": {
-            "views": 717,
+            "views": 766,
             "likes": 7,
             "comments": 1,
             "shares": 0
@@ -2872,7 +2873,7 @@
             "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 13.7,
+            "avg_watch_s": 6.9,
             "reach": 0
           }
         }
@@ -2880,11 +2881,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 982,
+      "views": 1135,
       "likes": 10,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 717,
+      "youtube_views": 766,
       "updated": "2026-11-28"
     }
   },
@@ -2902,10 +2903,43 @@
         "request_id": "4523cc0bde38460a86ef4946c4daa0e8",
         "job_id": "95a5fa453f0f4d809c82ab8420003563",
         "failed": [],
-        "at": "2026-11-26T02:23:06+00:00"
+        "at": "2026-11-26T02:23:06+00:00",
+        "stats": {
+          "instagram": {
+            "views": 1347,
+            "likes": 26,
+            "comments": 1,
+            "shares": 1,
+            "avg_watch_s": 11.9,
+            "saves": 6,
+            "reach": 1117
+          },
+          "youtube": {
+            "views": 813,
+            "likes": 8,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 1,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "avg_watch_s": 3.7,
+            "reach": 0
+          }
+        }
       }
     ],
-    "book": null
+    "book": null,
+    "stats": {
+      "views": 2161,
+      "likes": 35,
+      "comments": 2,
+      "shares": 1,
+      "youtube_views": 813,
+      "updated": "2026-11-28"
+    }
   },
   {
     "date": "2026-11-26",
@@ -3193,5 +3227,24 @@
       "cover": "https://covers.openlibrary.org/b/id/743812-M.jpg",
       "isbn": "9788401376702"
     }
+  },
+  {
+    "date": "2026-11-28",
+    "format": "senales",
+    "topic": "Señal: la mirada que vuelve (mira, aparta y vuelve a mirar) como permiso para acercarse en un bar; Moore (1985) catalogó 52 gestos de coqueteo y hacer señales pesaba más que el atractivo; qué hacer si vuelve y si no",
+    "series_title": "La mirada que vuelve",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-11-30",
+        "slot": "2026-11-30T09:23:00+01:00",
+        "request_id": "fb9c3a1d4dce4acda065cac433b45eb0",
+        "job_id": "a32ae55b3ef6431fb7d16fb42b52f68d",
+        "failed": [],
+        "at": "2026-11-28T13:45:51+00:00"
+      }
+    ],
+    "book": null
   }
 ]
