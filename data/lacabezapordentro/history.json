@@ -2567,7 +2567,10 @@
         "request_id": "819c6ba443ee466c863a369f71eae295",
         "job_id": "d75c0819ab274a9d84daf69448b7e7f9",
         "failed": [],
-        "at": "2026-11-28T13:44:07+00:00"
+        "at": "2026-11-28T13:44:07+00:00",
+        "retried": [
+          "tiktok"
+        ]
       }
     ],
     "book": null
