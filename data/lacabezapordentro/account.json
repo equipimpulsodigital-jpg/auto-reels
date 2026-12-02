@@ -65,7 +65,7 @@
     {
       "date": "2026-12-02",
       "instagram": 3,
-      "youtube": 30,
+      "youtube": 31,
       "tiktok": 0
     }
   ],
@@ -78,16 +78,16 @@
       "profileViews": 409
     },
     "youtube": {
-      "followers": 30,
+      "followers": 31,
       "reach": 0,
-      "impressions": 34807,
+      "impressions": 37610,
       "profileViews": 0
     },
     "tiktok": {
       "followers": 0,
-      "reach": 1505,
-      "impressions": 2280,
-      "profileViews": 4
+      "reach": 1601,
+      "impressions": 2481,
+      "profileViews": 8
     }
   }
 }
