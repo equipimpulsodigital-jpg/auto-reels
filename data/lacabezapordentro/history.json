@@ -3389,7 +3389,10 @@
         "request_id": "c72f4ffb8ad542b38988545dec0748a8",
         "job_id": "5b0cab4bf6a14452ad162f11ebff5bca",
         "failed": [],
-        "at": "2026-12-02T22:17:55+00:00"
+        "at": "2026-12-02T22:17:55+00:00",
+        "retried": [
+          "instagram"
+        ]
       }
     ],
     "book": null
