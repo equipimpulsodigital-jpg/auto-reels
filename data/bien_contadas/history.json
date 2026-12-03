@@ -3825,7 +3825,10 @@
         "request_id": "fe799690a7f240dda463f3d580d9cd11",
         "job_id": "802bf5d312e644ecb0492609f464b9ea",
         "failed": [],
-        "at": "2026-12-01T20:17:27+00:00"
+        "at": "2026-12-01T20:17:27+00:00",
+        "retried": [
+          "instagram"
+        ]
       }
     ],
     "book": null
