@@ -3870,5 +3870,24 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2026-12-04",
+    "format": "cotilleo",
+    "topic": "Edurne rompe su silencio en los Premios Esquire (2-12-2026) ante los rumores de ruptura con David de Gea (sin likes, sin felicitación, Mamarazzis): «entended que yo no voy a hablar» y Navidad «con mi familia, como siempre»",
+    "series_title": "Edurne y De Gea: la gala en la que no quiso hablar",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-05",
+        "slot": "2026-12-05T10:06:00+01:00",
+        "request_id": "63bd33a59ca74d93b8fb8f9d3acdbb0f",
+        "job_id": "30ef5521879e402a9545ec0d4b3c2c17",
+        "failed": [],
+        "at": "2026-12-04T21:22:30+00:00"
+      }
+    ],
+    "book": null
   }
 ]
