@@ -77,6 +77,17 @@ main { padding: 8px 16px 56px; }
         background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 70%%, #000), #15161c); color: #fff; }
 .fake b { font: 19px/1.05 Display, Impact, sans-serif; text-transform: uppercase; letter-spacing: .3px; }
 .fake span { font-size: 11px; opacity: .85; }
+.guide { background: var(--card); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 12px; }
+.guide summary { cursor: pointer; list-style: none; padding: 16px 18px; }
+.guide summary::-webkit-details-marker { display: none; }
+.guide summary h3 { margin: 6px 0 2px; font-size: 19px; line-height: 1.25; }
+.guide summary p { margin: 0; color: var(--muted); font-size: 14px; }
+.guide[open] summary { border-bottom: 1px solid var(--line); }
+.guide ol { margin: 0; padding: 14px 18px 18px 42px; }
+.guide li { margin: 0 0 12px; }
+.guide li b { display: block; font-size: 16px; }
+.guide li span { color: #d6d8de; font-size: 15px; }
+.guide .more { display: block; padding: 0 18px 16px; font-size: 13px; font-weight: 800; color: var(--accent); }
 footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 36px; }
 @media (max-width: 480px) {
   h1 { font-size: 36px; }
@@ -93,6 +104,24 @@ def _cover(b: dict, cls: str = "cover") -> str:
         return f'<img class="{cls}" src="{E(b["cover"])}" alt="Portada de {E(b["title"])}" loading="lazy">'
     return (f'<div class="{cls} fake" aria-hidden="true"><b>{E(b["title"][:60])}</b>'
             f'<span>{E(b["author"])}</span></div>')
+
+
+def _guides(cfg: dict, limit: int = 30) -> list[str]:
+    """Las guías de los carruseles ya publicados (o que salen hoy), completas: es a donde lleva el DM automático."""
+    from datetime import date
+    path = channel_data(cfg) / "carousels.json"
+    log = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    today = date.today().isoformat()
+    guides = [c for c in reversed(log) if c.get("slides") and c.get("date", "") <= today][:limit]
+    if not guides:
+        return []
+    out = ['<div class="label" id="guias">Las guías</div>']
+    for i, c in enumerate(guides):
+        steps = "".join(f'<li><b>{E(x["title"])}</b><span>{E(x["text"])}</span></li>' for x in c["slides"])
+        out.append(f'<details class="guide"{" open" if i == 0 else ""}><summary>'
+                   f'<span class="pill">{E(c.get("kicker") or "Guía")}</span><h3>{E(c["title"])}</h3>'
+                   f'<p>{E(c.get("subtitle", ""))}</p></summary><ol>{steps}</ol></details>')
+    return out
 
 
 def build(cfg: dict) -> Path:
@@ -116,7 +145,7 @@ def build(cfg: dict) -> Path:
     if history:
         hist_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    body = []
+    body = _guides(cfg)
     if items:
         h, b = items[0]
         pitch = f'<p class="pitch">{E(b["pitch"])}</p>' if b.get("pitch") else ""

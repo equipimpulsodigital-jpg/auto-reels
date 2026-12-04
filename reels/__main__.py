@@ -552,7 +552,9 @@ def schedule_carousels(cfg: dict, state: dict, horizon: float, dry_run: bool = F
             if not (r.get("job_id") or r.get("request_id")):
                 raise RuntimeError(f"Upload-Post no devolvió job_id: {r}")
             log.append({"date": when.date().isoformat(), "slot": when.isoformat(), "topic": car.topic,
-                        "title": car.title, "job_id": r.get("job_id"), "request_id": r.get("request_id")})
+                        "title": car.title, "kicker": car.kicker, "subtitle": car.subtitle,
+                        "slides": [{"title": x.title, "text": x.text} for x in car.slides],
+                        "job_id": r.get("job_id"), "request_id": r.get("request_id")})
             _save(cfg, "carousels.json", log[-200:])
             state["carousels"] = (state.get("carousels", []) + [when.astimezone(
                 ZoneInfo(cfg["publish"].get("timezone", "Europe/Madrid"))).date().isoformat()])[-30:]
@@ -771,6 +773,7 @@ def main() -> int:
     ap.add_argument("--clips", action="append", default=[], help="carpeta con vídeos ya publicados (se puede repetir)")
     ap.add_argument("--pages", action="store_true", help="regenera la página de enlaces de la bio (docs/)")
     ap.add_argument("--retry", action="store_true", help="vuelve a subir a cada red lo que falló por un error pasajero")
+    ap.add_argument("--autodm", action="store_true", help="crea (si falta) la respuesta automática por DM de Instagram")
     ap.add_argument("--cancel", help="quita de la programación el vídeo de una franja, p. ej. «2026-11-21 10:00»")
     ap.add_argument("--stats", action="store_true", help="guarda las visualizaciones de cada vídeo publicado")
     ap.add_argument("--accounts", action="store_true", help="enlaces de las cuentas conectadas en Upload-Post")
@@ -796,6 +799,10 @@ def main() -> int:
     if args.retry:
         retry_failed(load_config(args.channel))
         return 0
+
+    if args.autodm:
+        from .publish import ensure_autodm
+        return 0 if ensure_autodm(load_config(args.channel)) else 1
 
     if args.cancel:
         ok = cancel_slot(load_config(args.channel), args.cancel)
@@ -857,8 +864,14 @@ def main() -> int:
     if not slots:
         print(f"Todas las franjas de las próximas {args.horizon:g} h ya tienen vídeo programado.")
         _save(cfg, "state.json", state)
-        schedule_carousels(cfg, state, args.horizon)  # un fallo del carrusel no marca la ejecución como fallida
-        return 0
+        schedule_carousels(cfg, state, args.horizon)
+        if (cfg["publish"].get("carousel") or {}).get("enabled"):
+            try:  # la página de la bio incluye la guía del carrusel nuevo
+                from .pages import build
+                build(cfg)
+            except Exception as e:
+                print(f"Aviso: no se pudo actualizar la página de enlaces: {e}", file=sys.stderr)
+        return 0  # un fallo del carrusel no marca la ejecución como fallida
     from .publish import LimitReached
     print("Franjas por programar:", ", ".join(f"{s:%d/%m %H:%M}" for s in slots))
     errors = 0

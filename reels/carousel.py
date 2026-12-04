@@ -289,7 +289,10 @@ def make_slides(car: Carousel, cfg: dict, out_dir: Path) -> list[Path]:
     qf, qs, ql = _fit(d, car.question, "ExtraBold", 80, W - 2 * M, 4, 50)
     y = _lines(d, M, 600, ql, qf, qs, st.bg, 1.12, center=True) + 36
     cf = _f("Bold", 38)
-    y = _lines(d, M, y, ["Responde en comentarios"], cf, 38, st.bg, 1.5, center=True)
+    auto = cfg["publish"].get("autodm") or {}
+    cta = f"Comenta {auto.get('keyword', 'GUIA')} y te envío todas las guías" if auto.get("enabled") \
+        else "Responde en comentarios"
+    y = _lines(d, M, y, [cta], cf, 38, st.bg, 1.5, center=True)
     pf = _f("Bold", 34)
     save_line = car.save_line.strip()
     pw = d.textlength(save_line, font=pf)

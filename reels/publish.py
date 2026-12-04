@@ -429,7 +429,10 @@ def publish_carousel(images: list[Path], car, cfg: dict, key: str, scheduled_at:
     tags = ["#" + t.lstrip("#").replace(" ", "") for t in car.hashtags][:6]
     if brand and brand.lower() not in (t.lower() for t in tags):
         tags.append(brand)
-    caption = f"{car.caption.strip()}\n\n{' '.join(tags)}"
+    auto = cfg["publish"].get("autodm") or {}
+    dm = (f"\n\n💬 Comenta {auto.get('keyword', 'GUIA')} y te envío por privado todas las guías."
+          if auto.get("enabled") else "")
+    caption = f"{car.caption.strip()}{dm}\n\n{' '.join(tags)}"
     fields: list = [("user", cfg["channel"]["profile"]), ("title", car.title[:90]),
                     ("description", caption[:2200]), ("external_id", key),
                     ("scheduled_date", scheduled_at.strftime("%Y-%m-%dT%H:%M:%S")),
@@ -452,6 +455,34 @@ def publish_carousel(images: list[Path], car, cfg: dict, key: str, scheduled_at:
     result = r.json()
     print("  Upload-Post:", json.dumps(result, ensure_ascii=False)[:600])
     return result
+
+
+def ensure_autodm(cfg: dict) -> bool:
+    """Regla de Instagram de la marca: quien comenta la palabra clave recibe un DM con el enlace a las guías.
+    Si ya existe una regla con esa palabra, no hace nada (Upload-Post no permite editarlas: se borra y se crea)."""
+    ch = cfg["channel"]
+    auto = cfg["publish"].get("autodm") or {}
+    if not auto.get("enabled") or "instagram" not in ch["platforms"]:
+        print("AutoDM desactivado para esta marca.")
+        return True
+    kw = auto.get("keyword", "GUIA")
+    headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}"}
+    r = requests.get(f"{API}/uploadposts/autodms/rules", headers=headers,
+                     params={"profile_username": ch["profile"]}, timeout=60)
+    print(f"  reglas actuales: {r.status_code} {r.text[:600]}")
+    if r.status_code < 300:
+        for rule in r.json().get("rules") or []:
+            if kw.lower() in [k.lower() for k in rule.get("trigger_keywords") or []]:
+                print(f"  Ya existe la regla «{kw}» ({rule.get('rule_id')}, {rule.get('status')}).")
+                return True
+    url = f"{auto.get('base_url', '').rstrip('/')}/{ch['id']}/#guias"
+    body = {"profile_username": ch["profile"], "triggers": ["comment"], "trigger_keywords": [kw],
+            "reply_message": ch.get("autodm_message") or auto.get("message", "¡Aquí tienes todas las guías! 👇"),
+            "buttons": [{"title": auto.get("button", "Ver las guías"), "url": url}],
+            "per_user_cooldown_hours": int(auto.get("cooldown_hours", 24))}
+    r = requests.post(f"{API}/uploadposts/autodms/rules", headers=headers, json=body, timeout=60)
+    print(f"  crear regla «{kw}» → {url}: {r.status_code} {r.text[:600]}")
+    return r.status_code < 300
 
 
 def scheduled_jobs(profile: str) -> list[dict]:

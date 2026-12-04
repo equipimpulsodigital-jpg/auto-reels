@@ -56,6 +56,11 @@ publish:
   youtube_privacy: public     # public | unlisted | private
   youtube_thumbnail: true     # portada propia también en YouTube (los 5 canales están verificados)
   story: {enabled: true, delay_minutes: 60}      # cada reel sale también como historia de Instagram 1 h después
+  # Respuesta automática por DM en Instagram (Upload-Post AutoDM): quien comenta la palabra recibe el enlace a las guías
+  # de la página de la bio. Se crea con el modo «autodm» de GitHub Actions (una vez por marca).
+  autodm: {enabled: true, keyword: GUIA, button: "Ver las guías", cooldown_hours: 24,
+           base_url: "https://equipimpulsodigital-jpg.github.io/auto-reels",
+           message: "¡Hola! 👋 Aquí tienes todas nuestras guías, con cada paso explicado. Cada día se añade una nueva 👇"}
   carousel: {enabled: true, time: "13:30", effort: low}   # 1 carrusel al día por marca (Instagram + TikTok modo foto): trucos o datos explicados paso a paso (prompts/carrusel.md + `carousel_brief` de la marca); una marca puede usar `carousel_time`
 
 # Recopilación semanal para YouTube: un vídeo largo con las historias completas de la semana.
