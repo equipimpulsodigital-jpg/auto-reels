@@ -309,8 +309,26 @@ def update_stats(cfg: dict) -> None:
         if got:
             h["stats"] = {**total, "updated": now.strftime("%Y-%m-%d")}
             print(f"  {total['views']:>7} vis · {total['likes']:>5} me gusta · {total['comments']:>4} coment. · {h['series_title'][:60]}")
+    # historias (extras de cada vídeo) y carruseles: también se miden, para saber si merecen la pena
+    def _measure(item: dict) -> bool:
+        rid, slot = item.get("request_id"), item.get("slot")
+        if not rid or not slot:
+            return False
+        age = now - datetime.fromisoformat(slot)
+        if age < timedelta(hours=6) or age > timedelta(days=30):
+            return False
+        st = post_stats(rid)
+        if st is None:
+            return False
+        item["stats"] = st
+        return True
+    extra_n = sum(_measure(x) for h in history for p in h.get("published_parts", []) for x in p.get("extras", []))
+    carousels = _load(cfg, "carousels.json", [])
+    car_n = sum(_measure(c) for c in carousels)
+    if car_n:
+        _save(cfg, "carousels.json", carousels)
     _save(cfg, "history.json", history)
-    print(f"  {n} publicaciones consultadas")
+    print(f"  {n} publicaciones consultadas · {extra_n} historias · {car_n} carruseles")
     from .publish import _ACCOUNT
     if _ACCOUNT:  # seguidores de cada red, con histórico diario para ver el crecimiento
         acc = _load(cfg, "account.json", {"history": []})
@@ -331,6 +349,21 @@ def _stamps(blocks, durations) -> list[tuple[float, float, str]]:
             out.append((t + 0.08, t + max(d - 0.05, 1.4), text[:28]))
         t += d
     return out
+
+
+def _next_number(history: list[dict]) -> int:
+    """Número de la siguiente historia de la marca (serie numerada: «Expediente nº 85»)."""
+    return max([h.get("number") or 0 for h in history] + [len(history)]) + 1
+
+
+def _number_of(cfg: dict, history: list[dict], title: str) -> int:
+    for h in reversed(history):
+        if h.get("series_title") == title:
+            if not h.get("number"):
+                h["number"] = _next_number(history)
+                _save(cfg, "history.json", history)
+            return h["number"]
+    return 0
 
 
 def make_episode(cfg: dict, state: dict, history: list[dict], args, label: str):
@@ -364,7 +397,7 @@ def make_episode(cfg: dict, state: dict, history: list[dict], args, label: str):
         print(f"1/5 Historia nueva · {fmt}" + (f" · tema: {args.topic}" if args.topic else "")
               + (" · de una sola parte (hueco antes de una parte 2 ya programada)" if single else ""))
         series = generate_series(cfg, fmt, history, args.topic, max_parts=1 if single else None)
-        history.append({"date": today, "format": series.format, "topic": series.topic,
+        history.append({"date": today, "number": _next_number(history), "format": series.format, "topic": series.topic,
                         "series_title": series.series_title, "parts": len(series.parts), "published_parts": [],
                         "book": series.book.model_dump() if series.book else None})
         items = [{"series": series.model_dump(), "part": i} for i in range(len(series.parts))]
@@ -382,6 +415,7 @@ def make_episode(cfg: dict, state: dict, history: list[dict], args, label: str):
     n = len(series.parts)
     print(f"  «{series.series_title}» · Parte {part.part_number}/{n} · {series.year}, {series.place}")
     print(f"  gancho: {part.hook_title}")
+    number = _number_of(cfg, history, series.series_title)
 
     workdir = OUT / f"{cfg['channel']['id']}_{label}"
     workdir.mkdir(parents=True, exist_ok=True)
@@ -409,9 +443,12 @@ def make_episode(cfg: dict, state: dict, history: list[dict], args, label: str):
 
     # 4. Subtítulos + montaje
     print("4/5 Subtítulos y montaje")
-    badge = f"Parte {part.part_number}/{n}" if n > 1 else ""
+    label = cfg["channel"].get("series_label", "")
+    badge = f"Parte {part.part_number}/{n}" if n > 1 else (f"{label} {number}" if label and number else "")
     question = (getattr(part, "comment_question", "") or "").strip()
     follow = cfg["channel"].get("end_card", "Sígueme para más")
+    if label and number:  # serie numerada: razón concreta para seguir
+        follow = f"Sígueme para el nº {number + 1}"
     if badge and part.part_number < n:
         end_card, end_sub = "Sigue en la parte 2", question
     elif question:  # la pregunta de dos opciones, en grande; debajo, la promesa de la marca
@@ -541,7 +578,12 @@ def publish_episode(cfg: dict, state: dict, history: list[dict], video, series, 
     every = int(cfg.get("affiliate", {}).get("mention_every", 3) or 0)
     mention = bool(series.book and cfg.get("affiliate", {}).get("tag") and every and part.part_number == n
                    and zlib.crc32(series.series_title.encode()) % every == 0)
-    result = publish(video, part, cfg, idempotency_key=key, total_parts=n, scheduled_at=slot, book=mention)
+    number = next((h.get("number") for h in reversed(history) if h["series_title"] == series.series_title), 0)
+    label = (ch.get("series_label") or "").strip()
+    tag_line = f"{ch.get('series_text') or label} {number} · {ch['follow_line']}" \
+        if label and number and ch.get("follow_line") else ""
+    result = publish(video, part, cfg, idempotency_key=key, total_parts=n, scheduled_at=slot, book=mention,
+                     tag_line=tag_line)
     failed = failed_platforms(result)
     if len(failed) >= len(ch["platforms"]) or failed in (["failed"], ["not_found"]):
         print(f"No se publicó en ninguna plataforma: {failed}. La parte queda pendiente.", file=sys.stderr)

@@ -105,6 +105,22 @@ def check() -> tuple[list[str], list[str]]:
     return problems, notes
 
 
+def _age(item: dict, today: date) -> int:
+    return (today - datetime.fromisoformat(item["slot"]).date()).days
+
+
+def _growth(cfg: dict, today: date) -> str:
+    """Seguidores nuevos en los últimos 7 días (todas las redes): lo que de verdad dice si la marca crece."""
+    hist = _load(cfg, "account.json", {}).get("history", [])
+    if len(hist) < 2:
+        return "–"
+    total = lambda e: sum(v for k, v in e.items() if k != "date" and isinstance(v, int))
+    week_ago = (today - timedelta(days=7)).isoformat()
+    base = next((e for e in reversed(hist) if e["date"] <= week_ago), hist[0])
+    diff = total(hist[-1]) - total(base)
+    return f"{'+' if diff >= 0 else ''}{diff}"
+
+
 def _views(p: dict) -> int:
     return sum(v.get("views", 0) for v in (p.get("stats") or {}).values())
 
@@ -113,9 +129,9 @@ def weekly() -> str:
     today = date.today()
     lines = [f"## Resumen semanal · {today:%d/%m/%Y}", "",
              "Visualizaciones de los vídeos publicados en los últimos 7 días (todas las redes) y seguidores actuales.", "",
-             "| Marca | Vídeos | Visualizaciones | Media | Semana anterior (media) | Seguidores (YouTube / Instagram / TikTok) |",
-             "|---|---|---|---|---|---|"]
-    best, worst, details = [], [], []
+             "| Marca | Vídeos | Visualizaciones | Media | Semana anterior (media) | Seguidores (YouTube / Instagram / TikTok) | Nuevos esta semana |",
+             "|---|---|---|---|---|---|---|"]
+    best, worst, details, extras = [], [], [], []
     for cfg in _channels():
         ch = cfg["channel"]
         history = _load(cfg, "history.json", [])
@@ -135,7 +151,18 @@ def weekly() -> str:
         avg = sum(r[0] for r in cur) // max(len(cur), 1)
         pavg = sum(r[0] for r in prev) // max(len(prev), 1) if prev else None
         trend = "–" if pavg is None else f"{pavg} ({'+' if avg >= pavg else ''}{round(100 * (avg - pavg) / max(pavg, 1))} %)"
-        lines.append(f"| {ch['name']} | {len(cur)} | {sum(r[0] for r in cur):,} | {avg:,} | {trend} | {fol} |".replace(",", "."))
+        lines.append(f"| {ch['name']} | {len(cur)} | {sum(r[0] for r in cur):,} | {avg:,} | {trend} | {fol} | "
+                     f"{_growth(cfg, today)} |".replace(",", "."))
+        stories = [x for h in history for p in h.get("published_parts", []) for x in p.get("extras", [])
+                   if x.get("kind") == "story" and x.get("stats") and _age(x, today) < 7]
+        cars = [c for c in _load(cfg, "carousels.json", []) if c.get("stats") and _age(c, today) < 7]
+        if stories or cars:
+            sv = sum(_views(x) for x in stories) // max(len(stories), 1)
+            cv = sum(_views(c) for c in cars) // max(len(cars), 1)
+            top = max(cars, key=_views, default=None)
+            extras.append(f"- **{ch['name']}**: {len(stories)} historias ({sv:,} vis. de media) · "
+                          f"{len(cars)} carruseles ({cv:,} de media)".replace(",", ".")
+                          + (f"; el mejor: «{top['title']}» ({_views(top):,})".replace(",", ".") if top else ""))
         cur.sort(reverse=True)
         best += cur[:2]
         worst += cur[-2:] if len(cur) > 3 else []
@@ -151,6 +178,8 @@ def weekly() -> str:
     lines += ["", "**Los más vistos de la semana**"] + [f"- {v:,} · {t} ({m})".replace(",", ".") for v, t, _, m in best[:5]]
     lines += ["", "**Los menos vistos**"] + [f"- {v:,} · {t} ({m})".replace(",", ".") for v, t, _, m in worst[:5]]
     lines += ["", "**Formatos**"] + details
+    lines += ["", "**Historias de Instagram y carruseles** (comparar con la media de los vídeos)"] + \
+        (extras or ["- Aún no hay cifras (empezaron el 5/12)."])
     lines += ["", "_Las cifras de los vídeos de los últimos dos días aún están subiendo._"]
     return "\n".join(lines)
 

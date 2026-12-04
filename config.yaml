@@ -76,6 +76,9 @@ affiliate:
 # Canales: cada uno es un perfil de Upload-Post con su temática, su guionista y su historial.
 channels:
   bien_contadas:
+    series_label: "HISTORIA Nº"          # serie numerada (en el vídeo, la portada y el texto)
+    series_text: "Historia nº"
+    follow_line: "Una historia real de España cada día: sígueme para no perderte la siguiente."
     carousel_brief: "Historia de España para curiosos: datos, curiosidades y «lo que no te contaron en el colegio», explicados paso a paso (p. ej. «5 inventos españoles que usas cada día», «Un día en la vida de un soldado de los tercios, hora a hora», «Por qué en España se cena tan tarde: la historia en 6 pasos»)."
     name: Bien Contadas
     enabled: true             # false = no genera ni publica nada
@@ -111,6 +114,9 @@ channels:
       personaje_olvidado: "Personaje olvidado: una persona real de la historia de España que hizo algo increíble y casi nadie conoce"
       error_historico: "El error que lo cambió todo: una equivocación, malentendido o casualidad real con consecuencias enormes"
   elanecdotario:
+    series_label: "EXPEDIENTE Nº"          # serie numerada (en el vídeo, la portada y el texto)
+    series_text: "Expediente nº"
+    follow_line: "Un expediente nuevo cada día: sígueme para abrir el siguiente."
     carousel_brief: "Misterio y casos reales: casos famosos y enigmas explicados paso a paso, con los datos que se conocen y lo que sigue sin explicación (p. ej. «El caso Dyatlov en 6 claves», «5 objetos malditos que existen de verdad», «Cómo se resolvió el caso X, paso a paso»)."
     name: Archivo del Misterio
     enabled: true
@@ -151,6 +157,9 @@ channels:
       caso_con_giro: "Caso con giro: un misterio real que parecía imposible hasta que alguien descubrió la verdad"
   # Cada canal puede tener sus propias horas con `slots` (si no, usa publish.slots).
   conexionconchispa:
+    series_label: "CAPÍTULO Nº"          # serie numerada (en el vídeo, la portada y el texto)
+    series_text: "Capítulo nº"
+    follow_line: "Un capítulo nuevo cada día: sígueme para no perderte el siguiente."
     carousel_brief: "Ligar, citas y relaciones: trucos prácticos y guías paso a paso que la gente guarda para su próxima cita (p. ej. «Qué hacer en tu primera cita, paso a paso», «5 trucos para que te vuelvan a escribir», «Cómo saber si le gustas: 6 señales», «Red flags que se ven en la primera cita»). Tono de amiga directa."
     name: Conexión con Chispa
     enabled: true
@@ -191,6 +200,9 @@ channels:
       error_comun: "El error que casi todos cometen al ligar, en una cita o por mensaje, y la frase o gesto concreto que lo arregla"
       senales: "Señales: cómo saber si le gustas (o no) por lo que hace, con una situación real y qué hacer en cada caso"
   lacabezapordentro:
+    series_label: "EDICIÓN Nº"          # serie numerada (en el vídeo, la portada y el texto)
+    series_text: "Edición nº"
+    follow_line: "Una edición nueva cada día: sígueme para la siguiente."
     carousel_brief: "Psicología del día a día: trucos mentales, sesgos y por qué hacemos lo que hacemos, con aplicación práctica (p. ej. «5 trucos de psicología para negociar», «Por qué no te acuerdas de los nombres y cómo evitarlo», «6 sesgos que usan contigo en el súper»). Sin política ni personas reales."
     name: La Cabeza por Dentro
     enabled: true
@@ -233,6 +245,9 @@ channels:
       polemica_redes: "La polémica de las redes: el tema viral de hoy del que todo el mundo opina, y los dos bandos."
 
   ysiciencia:
+    series_label: "¿Y SI…? Nº"          # serie numerada (en el vídeo, la portada y el texto)
+    series_text: "¿Y si…? nº"
+    follow_line: "Un «¿y si…?» nuevo cada día: sígueme para el siguiente."
     carousel_brief: "Escenarios imposibles explicados paso a paso con ciencia real (p. ej. «¿Y si la Luna desapareciera? Hora a hora», «¿Y si dejaras de dormir? Día a día», «¿Y si cayeras por un agujero que atraviesa la Tierra?»). Cada diapositiva es una etapa con un dato científico concreto."
     name: ¿Y si…?
     enabled: true

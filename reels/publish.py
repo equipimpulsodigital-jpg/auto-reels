@@ -160,21 +160,22 @@ def _hashtags(script: Part, brand: str = "") -> str:
     return " ".join(tags)
 
 
-def _caption(script: Part, total_parts: int = 1, book: bool = False, brand: str = "") -> str:
+def _caption(script: Part, total_parts: int = 1, book: bool = False, brand: str = "", tag_line: str = "") -> str:
     tags = _hashtags(script, brand)
-    follow = f"\n\nSígueme para la parte {script.part_number + 1}" if script.part_number < total_parts else ""
+    follow = f"\n\nSígueme para la parte {script.part_number + 1}" if script.part_number < total_parts else \
+        (f"\n\n{tag_line}" if tag_line else "")
     books = "\n\n📚 El libro de esta historia, en el enlace de mi perfil." if book else ""
     return f"{_clean(script.caption)}{follow}{books}\n\n{tags}".strip()
 
 
 def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_parts: int = 1,
-            scheduled_at: Optional[datetime] = None, book: bool = False) -> dict:
+            scheduled_at: Optional[datetime] = None, book: bool = False, tag_line: str = "") -> dict:
     """Publica ya o, con scheduled_at, deja la publicación programada en Upload-Post a esa hora exacta."""
     pcfg, ch = cfg["publish"], cfg["channel"]
     platforms = ch["platforms"]
     ai = "true" if pcfg.get("label_as_ai", True) else "false"
     brand = cfg["channel"].get("hashtag", "")
-    caption = _caption(script, total_parts, book and bool(cfg["channel"].get("links_page", True)), brand)
+    caption = _caption(script, total_parts, book and bool(cfg["channel"].get("links_page", True)), brand, tag_line)
 
     fields: list[tuple[str, str]] = [("user", ch["profile"]), ("title", script.youtube_title[:100])]
     fields += [("platform[]", p) for p in platforms]
@@ -193,6 +194,8 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
     if "youtube" in platforms:
         # YouTube lleva su propia descripción (pensada para el buscador), no la de Instagram repetida
         follow = (f"\n\n▶ Sígueme para la parte {script.part_number + 1}." if script.part_number < total_parts else "")
+        if not follow and tag_line:
+            follow = f"\n\n▶ {tag_line}"
         desc = f"{_clean(script.youtube_description)}{follow}\n\n{_hashtags(script, brand)}"
         fields += [("youtube_title", script.youtube_title[:100]), ("youtube_description", desc[:5000]),
                    ("privacyStatus", pcfg.get("youtube_privacy", "public")),
