@@ -58,6 +58,9 @@ publish:
   story: {enabled: true, delay_minutes: 60}      # cada reel sale también como historia de Instagram 1 h después
   # Respuesta automática por DM en Instagram (Upload-Post AutoDM): quien comenta la palabra recibe el enlace a las guías
   # de la página de la bio. Se crea con el modo «autodm» de GitHub Actions (una vez por marca).
+  # Cada noche, el mejor vídeo reciente de cada marca responde solo a los comentarios en TikTok y YouTube (Upload-Post
+  # permite 2 vídeos nuevos al día por cuenta; cada uno responde 15 días). Frases en `comment_replies` de cada marca.
+  comment_replies: {enabled: true, platforms: [tiktok, youtube], min_age_hours: 6, max_age_hours: 96}
   autodm: {enabled: true, keyword: GUIA, button: "Ver las guías", cooldown_hours: 24,
            base_url: "https://equipimpulsodigital-jpg.github.io/auto-reels",
            message: "¡Hola! 👋 Aquí tienes todas nuestras guías, con cada paso explicado. Cada día se añade una nueva 👇"}
@@ -81,6 +84,17 @@ affiliate:
 # Canales: cada uno es un perfil de Upload-Post con su temática, su guionista y su historial.
 channels:
   bien_contadas:
+    comment_replies:                  # respuestas públicas (TikTok y YouTube) a los comentarios del mejor vídeo
+      - "¡Gracias por comentar! 📜 Mañana, otra historia real de España."
+      - "¿A que no lo sabías? Hay muchas más así en el perfil 📜"
+      - "¡Buen apunte! La historia de España da para mucho 😄"
+      - "¡Gracias! Sígueme, que la siguiente es todavía más increíble 📜"
+      - "Totalmente 👀 ¿Qué otra historia te gustaría que contara?"
+    playlists:                        # lista de YouTube por formato (se crea sola la primera vez)
+      punto_inflexion: "El día que España pudo cambiar para siempre"
+      crimen_historico: "Crímenes y conspiraciones reales de la historia de España"
+      personaje_olvidado: "Personajes olvidados de la historia de España"
+      error_historico: "Errores que cambiaron la historia de España"
     series_label: "HISTORIA Nº"          # serie numerada (en el vídeo, la portada y el texto)
     series_text: "Historia nº"
     follow_line: "Una historia real de España cada día: sígueme para no perderte la siguiente."
@@ -119,6 +133,18 @@ channels:
       personaje_olvidado: "Personaje olvidado: una persona real de la historia de España que hizo algo increíble y casi nadie conoce"
       error_historico: "El error que lo cambió todo: una equivocación, malentendido o casualidad real con consecuencias enormes"
   elanecdotario:
+    comment_replies:                  # respuestas públicas (TikTok y YouTube) a los comentarios del mejor vídeo
+      - "¡Gracias por comentar! 🗂️ Mañana se abre otro expediente."
+      - "¿Tú qué crees que pasó de verdad? 👀"
+      - "Hay casos todavía más raros en el perfil 🗂️"
+      - "¡Buena teoría! Este caso sigue dando que hablar 👀"
+      - "¡Gracias! Sígueme para el siguiente expediente 🗂️"
+    playlists:                        # lista de YouTube por formato (se crea sola la primera vez)
+      caso_famoso: "La historia real detrás de las películas de terror"
+      caso_sin_resolver: "Casos reales sin resolver"
+      enigma: "Enigmas y sucesos inexplicables"
+      ultimo_rastro: "El último rastro: desapariciones reales"
+      caso_con_giro: "Misterios resueltos con giro final"
     series_label: "EXPEDIENTE Nº"          # serie numerada (en el vídeo, la portada y el texto)
     series_text: "Expediente nº"
     follow_line: "Un expediente nuevo cada día: sígueme para abrir el siguiente."
@@ -162,6 +188,19 @@ channels:
       caso_con_giro: "Caso con giro: un misterio real que parecía imposible hasta que alguien descubrió la verdad"
   # Cada canal puede tener sus propias horas con `slots` (si no, usa publish.slots).
   conexionconchispa:
+    comment_replies:                  # respuestas públicas (TikTok y YouTube) a los comentarios del mejor vídeo
+      - "¡Gracias por comentar! 💘 Mañana, otro truco."
+      - "¿Te ha pasado alguna vez? 👀"
+      - "Jajaja totalmente 😂 Tengo más así en el perfil 💘"
+      - "¡Buen punto! ¿Tú qué harías? 💘"
+      - "¡Gracias! Sígueme, que el siguiente te va a servir 💘"
+    playlists:                        # lista de YouTube por formato (se crea sola la primera vez)
+      debate: "Debates de pareja: ¿tú qué opinas?"
+      red_flag: "Red flags y green flags en una cita"
+      antes_despues: "Trucos para ligar: antes y después"
+      psicologia_atraccion: "Psicología de la atracción"
+      error_comun: "Errores al ligar y cómo evitarlos"
+      senales: "Señales de que le gustas"
     series_label: "CAPÍTULO Nº"          # serie numerada (en el vídeo, la portada y el texto)
     series_text: "Capítulo nº"
     follow_line: "Un capítulo nuevo cada día: sígueme para no perderte el siguiente."
@@ -205,6 +244,17 @@ channels:
       error_comun: "El error que casi todos cometen al ligar, en una cita o por mensaje, y la frase o gesto concreto que lo arregla"
       senales: "Señales: cómo saber si le gustas (o no) por lo que hace, con una situación real y qué hacer en cada caso"
   lacabezapordentro:
+    comment_replies:                  # respuestas públicas (TikTok y YouTube) a los comentarios del mejor vídeo
+      - "¡Gracias por comentar! 🧠 Mañana, otra edición."
+      - "¿Tú qué opinas? 👀"
+      - "¡Buen apunte! Lo seguimos de cerca 🧠"
+      - "Gracias por el comentario 🙌 Hay más en el perfil"
+      - "¡Gracias! Sígueme para la siguiente edición 🧠"
+    playlists:                        # lista de YouTube por formato (se crea sola la primera vez)
+      campana_hoy: "La política de hoy en 30 segundos"
+      dicho_vs_dato: "Dicho vs dato: lo que dicen y lo que dicen los datos"
+      cotilleo: "El cotilleo del día"
+      polemica_redes: "Las polémicas de las redes"
     series_label: "EDICIÓN Nº"          # serie numerada (en el vídeo, la portada y el texto)
     series_text: "Edición nº"
     follow_line: "Una edición nueva cada día: sígueme para la siguiente."
@@ -250,6 +300,17 @@ channels:
       polemica_redes: "La polémica de las redes: el tema viral de hoy del que todo el mundo opina, y los dos bandos."
 
   ysiciencia:
+    comment_replies:                  # respuestas públicas (TikTok y YouTube) a los comentarios del mejor vídeo
+      - "¡Gracias por comentar! 🌍 Mañana, otro «¿y si…?»."
+      - "¿Qué «¿y si…?» te gustaría ver? 👀"
+      - "¡Buena pregunta! La ciencia da para mucho 🌍"
+      - "Jajaja 😂 Hay escenarios todavía más locos en el perfil"
+      - "¡Gracias! Sígueme para el siguiente 🌍"
+    playlists:                        # lista de YouTube por formato (se crea sola la primera vez)
+      y_si_humanidad: "¿Y si… le pasara a toda la humanidad?"
+      y_si_tu: "¿Y si… te pasara a ti?"
+      y_si_planeta: "¿Y si… le pasara al planeta o al universo?"
+      cuenta_atras: "¿Y si…? Hora a hora"
     series_label: "¿Y SI…? Nº"          # serie numerada (en el vídeo, la portada y el texto)
     series_text: "¿Y si…? nº"
     follow_line: "Un «¿y si…?» nuevo cada día: sígueme para el siguiente."

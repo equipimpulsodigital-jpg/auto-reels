@@ -193,7 +193,7 @@ jobs:
             if [ "${{ inputs.mode }}" = "cancelar" ]; then ARGS+=(--cancel "${{ inputs.franja }}"); fi
           fi
           # antes de escribir la historia de cada noche, se miran las visualizaciones (el guionista aprende de ellas)
-          if [ "$HORIZON" = "44" ]; then python -m reels --stats --channel "$CH" || true; fi
+          if [ "$HORIZON" = "44" ]; then python -m reels --stats --channel "$CH" || true; python -m reels --replies --channel "$CH" || true; fi
           set -o pipefail
           python -m reels --channel "$CH" "${ARGS[@]}" 2>&1 | tee claude_run.log
 

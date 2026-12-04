@@ -169,7 +169,8 @@ def _caption(script: Part, total_parts: int = 1, book: bool = False, brand: str 
 
 
 def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_parts: int = 1,
-            scheduled_at: Optional[datetime] = None, book: bool = False, tag_line: str = "") -> dict:
+            scheduled_at: Optional[datetime] = None, book: bool = False, tag_line: str = "",
+            playlist_id: str = "") -> dict:
     """Publica ya o, con scheduled_at, deja la publicación programada en Upload-Post a esa hora exacta."""
     pcfg, ch = cfg["publish"], cfg["channel"]
     platforms = ch["platforms"]
@@ -201,6 +202,8 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
                    ("privacyStatus", pcfg.get("youtube_privacy", "public")),
                    ("selfDeclaredMadeForKids", "false"), ("containsSyntheticMedia", ai)]
         fields += [("tags[]", t.lstrip("#")) for t in script.hashtags]
+        if playlist_id:  # la docs usa los dos nombres: se mandan ambos
+            fields += [("youtube_playlist_id", playlist_id), ("playlist_id", playlist_id)]
 
     first = (getattr(script, "first_comment", "") or "").strip()
     if first and any(p in platforms for p in ("instagram", "youtube")):  # TikTok no lo admite
@@ -379,8 +382,19 @@ def post_stats(request_id: str, show_raw: bool = False) -> dict | None:
                 m = {"views": int(pm.get("views") or pm.get("plays") or pm.get("video_views") or 0),
                      "likes": int(pm.get("likes") or 0), "comments": int(pm.get("comments") or 0),
                      "shares": int(pm.get("shares") or 0)} if isinstance(pm, dict) else _metrics(pm)
-                if isinstance(pm, dict) and pm.get("avg_watch_seconds"):
-                    m["avg_watch_s"] = round(float(pm["avg_watch_seconds"]), 1)
+                if isinstance(pm, dict):  # retención: cuánto se ve cada vídeo (lo que más pesa para que lo repartan)
+                    aw = pm.get("avg_watch_seconds") or pm.get("average_time_watched") or \
+                        pm.get("average_view_duration_seconds")
+                    if aw:
+                        m["avg_watch_s"] = round(float(aw), 1)
+                    if pm.get("full_video_watched_rate") is not None:  # TikTok: fracción que lo ve entero
+                        m["finish_pct"] = round(float(pm["full_video_watched_rate"]) * 100, 1)
+                    if pm.get("average_view_percentage") is not None:  # YouTube: % medio visto
+                        m["view_pct"] = round(float(pm["average_view_percentage"]), 1)
+                    if pm.get("reels_skip_rate") is not None:  # Instagram: % que lo pasa en los primeros segundos
+                        m["skip_pct"] = round(float(pm["reels_skip_rate"]), 1)
+                    if pm.get("new_followers") is not None:
+                        m["new_followers"] = int(pm["new_followers"] or 0)
                 if isinstance(pm, dict):
                     for k in ("saves", "reach"):
                         if pm.get(k) is not None:
@@ -483,6 +497,53 @@ def ensure_autodm(cfg: dict) -> bool:
     r = requests.post(f"{API}/uploadposts/autodms/rules", headers=headers, json=body, timeout=60)
     print(f"  crear regla «{kw}» → {url}: {r.status_code} {r.text[:600]}")
     return r.status_code < 300
+
+
+def ensure_playlist(cfg: dict, fmt: str) -> str:
+    """Id de la lista de YouTube del formato (la crea si no existe). Se guarda en data/<marca>/playlists.json."""
+    from .config import channel_data
+    title = (cfg["channel"].get("playlists") or {}).get(fmt)
+    if not title:
+        return ""
+    path = channel_data(cfg) / "playlists.json"
+    cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if cache.get(fmt, {}).get("title") == title:
+        return cache[fmt]["id"]
+    user = cfg["channel"]["profile"]
+    headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}"}
+    pid = ""
+    r = requests.get(f"{API}/uploadposts/youtube/playlists", headers=headers,
+                     params={"user": user, "max_results": 50}, timeout=60)
+    if r.status_code < 300:
+        for it in r.json().get("items") or []:
+            if (it.get("snippet") or {}).get("title", "").strip().lower() == title.lower():
+                pid = it.get("id", "")
+    if not pid:
+        desc = f"{title}. {cfg['channel'].get('tagline', '')} Un vídeo nuevo cada día."
+        r = requests.post(f"{API}/uploadposts/youtube/playlists", headers=headers, timeout=60,
+                          json={"user": user, "title": title[:150], "description": desc[:5000],
+                                "privacy_status": "public", "default_language": "es"})
+        print(f"  lista de YouTube «{title}»: {r.status_code} {r.text[:300]}")
+        if r.status_code < 300:
+            pid = ((r.json().get("playlist") or {}).get("id")) or ""
+    if pid:
+        cache[fmt] = {"id": pid, "title": title}
+        path.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return pid
+
+
+def start_reply_monitor(cfg: dict, platform: str, post_id: str) -> dict:
+    """Upload-Post contesta en público a cada comentario de ese vídeo (rota entre las frases de la marca)."""
+    msgs = list(cfg["channel"].get("comment_replies") or [])[:5]
+    headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}"}
+    body = {"platform": platform, "post_id": post_id, "profile_username": cfg["channel"]["profile"],
+            "reply_message": msgs[0], "reply_messages": msgs[1:], "monitoring_interval": 15}
+    r = requests.post(f"{API}/uploadposts/autodms/start", headers=headers, json=body, timeout=60)
+    print(f"  respuestas en {platform} ({post_id}): {r.status_code} {r.text[:300]}")
+    try:
+        return {"ok": r.status_code < 300, **r.json()}
+    except ValueError:
+        return {"ok": False, "error": r.text[:300]}
 
 
 def scheduled_jobs(profile: str) -> list[dict]:

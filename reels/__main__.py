@@ -277,6 +277,71 @@ def _continuation_after(state: dict, history: list[dict], slot: datetime) -> boo
     return False
 
 
+def _retention(h: dict) -> dict:
+    """Media de la retención de las partes de una historia, por métrica (solo las que dan las redes)."""
+    vals: dict = {}
+    for p in h.get("published_parts", []):
+        for net in (p.get("stats") or {}).values():
+            for k in ("avg_watch_s", "finish_pct", "view_pct", "skip_pct"):
+                if net.get(k) is not None and (k != "avg_watch_s" or net.get("views", 0) >= 50):
+                    vals.setdefault(k, []).append(net[k])
+            if net.get("new_followers") is not None:
+                vals.setdefault("new_followers", []).append(net["new_followers"])
+    out = {k: round(sum(v) / len(v), 1) for k, v in vals.items() if k != "new_followers"}
+    if "new_followers" in vals:
+        out["new_followers"] = sum(vals["new_followers"])
+    return out
+
+
+def _post_id(platform: str, url: str) -> str:
+    import re
+    pat = {"youtube": r"(?:shorts/|v=|youtu\.be/)([\w-]{11})", "tiktok": r"/video/(\d+)"}.get(platform)
+    m = re.search(pat, url or "") if pat else None
+    return m.group(1) if m else ""
+
+
+def start_replies(cfg: dict) -> None:
+    """Una vez al día: el vídeo reciente con más visualizaciones responde solo a sus comentarios (TikTok y YouTube)."""
+    from .publish import post_results, start_reply_monitor
+    conf = cfg["publish"].get("comment_replies") or {}
+    if not conf.get("enabled") or not cfg["channel"].get("comment_replies"):
+        return
+    state = _load(cfg, "state.json", {})
+    done = state.setdefault("reply_monitors", [])
+    today = date.today().isoformat()
+    if any(d.get("date") == today for d in done):
+        print("Respuestas a comentarios: ya se eligió el vídeo de hoy.")
+        return
+    seen = {d.get("title") for d in done}
+    now = datetime.now(timezone.utc)
+    cands = []
+    for h in _load(cfg, "history.json", []):
+        for p in h.get("published_parts", []):
+            if not p.get("slot") or not p.get("request_id") or not p.get("stats") or h["series_title"] in seen:
+                continue
+            age = (now - datetime.fromisoformat(p["slot"])).total_seconds() / 3600
+            if conf.get("min_age_hours", 6) <= age <= conf.get("max_age_hours", 96):
+                views = sum(v.get("views", 0) for v in p["stats"].values())
+                cands.append((views, h["series_title"], p))
+    if not cands:
+        print("Respuestas a comentarios: no hay vídeos recientes con estadísticas.")
+        return
+    views, title, p = max(cands, key=lambda c: c[0])
+    urls = {str(r.get("platform", "")).lower(): r.get("post_url") or r.get("url") or ""
+            for r in post_results(p.get("job_id") or p["request_id"]) or []}
+    print(f"Respuestas a comentarios en «{title}» ({views} vis.)")
+    for net in conf.get("platforms", ["tiktok", "youtube"]):
+        pid = _post_id(net, urls.get(net, ""))
+        if not pid:
+            print(f"  {net}: no se encuentra el enlace del vídeo")
+            continue
+        r = start_reply_monitor(cfg, net, pid)
+        done.append({"date": today, "title": title, "platform": net, "post_id": pid,
+                     "monitor_id": r.get("monitor_id"), "ok": r.get("ok")})
+    state["reply_monitors"] = done[-60:]
+    _save(cfg, "state.json", state)
+
+
 def update_stats(cfg: dict) -> None:
     """Consulta en Upload-Post las visualizaciones de lo publicado en los últimos 30 días y las guarda
     en el historial: así el guionista sabe qué historias han gustado más."""
@@ -307,7 +372,7 @@ def update_stats(cfg: dict) -> None:
             yt = st.get("youtube", {}).get("views", 0)
             total["youtube_views"] = total.get("youtube_views", 0) + yt
         if got:
-            h["stats"] = {**total, "updated": now.strftime("%Y-%m-%d")}
+            h["stats"] = {**total, "updated": now.strftime("%Y-%m-%d"), **_retention(h)}
             print(f"  {total['views']:>7} vis · {total['likes']:>5} me gusta · {total['comments']:>4} coment. · {h['series_title'][:60]}")
     # historias (extras de cada vídeo) y carruseles: también se miden, para saber si merecen la pena
     def _measure(item: dict) -> bool:
@@ -584,8 +649,15 @@ def publish_episode(cfg: dict, state: dict, history: list[dict], video, series, 
     label = (ch.get("series_label") or "").strip()
     tag_line = f"{ch.get('series_text') or label} {number} · {ch['follow_line']}" \
         if label and number and ch.get("follow_line") else ""
+    playlist = ""
+    if "youtube" in ch["platforms"]:
+        try:
+            from .publish import ensure_playlist
+            playlist = ensure_playlist(cfg, series.format)
+        except Exception as e:  # sin lista también se publica
+            print(f"  Aviso: no se pudo preparar la lista de YouTube: {e}", file=sys.stderr)
     result = publish(video, part, cfg, idempotency_key=key, total_parts=n, scheduled_at=slot, book=mention,
-                     tag_line=tag_line)
+                     tag_line=tag_line, playlist_id=playlist)
     failed = failed_platforms(result)
     if len(failed) >= len(ch["platforms"]) or failed in (["failed"], ["not_found"]):
         print(f"No se publicó en ninguna plataforma: {failed}. La parte queda pendiente.", file=sys.stderr)
@@ -773,6 +845,7 @@ def main() -> int:
     ap.add_argument("--clips", action="append", default=[], help="carpeta con vídeos ya publicados (se puede repetir)")
     ap.add_argument("--pages", action="store_true", help="regenera la página de enlaces de la bio (docs/)")
     ap.add_argument("--retry", action="store_true", help="vuelve a subir a cada red lo que falló por un error pasajero")
+    ap.add_argument("--replies", action="store_true", help="elige el vídeo del día que responde solo a los comentarios")
     ap.add_argument("--autodm", action="store_true", help="crea (si falta) la respuesta automática por DM de Instagram")
     ap.add_argument("--cancel", help="quita de la programación el vídeo de una franja, p. ej. «2026-11-21 10:00»")
     ap.add_argument("--stats", action="store_true", help="guarda las visualizaciones de cada vídeo publicado")
@@ -812,6 +885,9 @@ def main() -> int:
 
     if args.stats:
         update_stats(load_config(args.channel))
+        return 0
+    if args.replies:
+        start_replies(load_config(args.channel))
         return 0
 
     if args.status:

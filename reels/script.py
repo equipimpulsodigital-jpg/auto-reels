@@ -190,6 +190,7 @@ def generate_series(cfg: dict, fmt: str, history: list[dict], topic: str | None 
         "Historias ya publicadas (no repitas ninguna):\n"
         + ("\n".join(f"- {t}" for t in done) if done else "- (ninguna todavía)")
         + _performance(history)
+        + _retention_lesson(cfg, history)
         + ("" if topic else _interest(cfg))
     )
     write = _claude_code if _use_claude_code(cfg) else _api
@@ -233,6 +234,41 @@ def _performance(history: list[dict]) -> str:
             "\nLas que MENOS:\n" + "\n".join(line(h) for h in rated[-k:]) +
             "\nFíjate en qué tienen en común las que funcionan (tipo de tema, emoción, cercanía, gancho) y busca "
             "un tema NUEVO con esas cualidades. Evita lo que tienen en común las que no funcionan.")
+
+
+def _hook_of(cfg: dict, title: str) -> str:
+    """Gancho (texto en pantalla + primera frase) de una historia publicada, de su guion guardado."""
+    import zlib
+    from .config import channel_data
+    path = channel_data(cfg) / "series" / f"{zlib.crc32(title.encode()):08x}.json"
+    try:
+        part = json.loads(path.read_text(encoding="utf-8"))["parts"][0]
+        return f"«{part['hook_title']}» + «{part['blocks'][0]['narration']}»"
+    except (OSError, ValueError, KeyError, IndexError):
+        return ""
+
+
+def _retention_lesson(cfg: dict, history: list[dict]) -> str:
+    """Qué ganchos retienen más y cuáles hacen que la gente pase: las redes reparten los vídeos que se ven enteros."""
+    rated = [h for h in history if (h.get("stats") or {}).get("avg_watch_s") and h.get("published_parts")
+             and not h.get("recycled_from") and h["stats"].get("views", 0) >= 300]
+    if len(rated) < 6:
+        return ""
+    rated.sort(key=lambda h: h["stats"]["avg_watch_s"], reverse=True)
+    k = min(4, len(rated) // 3)
+
+    def line(h):
+        st = h["stats"]
+        extra = "".join(f", {lbl} {st[key]} %" for key, lbl in (("skip_pct", "lo pasan"), ("finish_pct", "lo ven entero"))
+                        if st.get(key) is not None)
+        fol = f", {st['new_followers']} seguidores nuevos" if st.get("new_followers") else ""
+        return (f"- se ve {st['avg_watch_s']} s de media{extra}{fol} · [{h.get('format')}] «{h['series_title']}» · "
+                f"gancho: {_hook_of(cfg, h['series_title']) or '(no guardado)'}")
+    return ("\n\nRETENCIÓN (lo que más hace que las redes repartan un vídeo es que se vea entero). "
+            "Los que MÁS se ven:\n" + "\n".join(line(h) for h in rated[:k]) +
+            "\nLos que la gente MÁS PASA:\n" + "\n".join(line(h) for h in rated[-k:]) +
+            "\nCompara sus ganchos y primeros segundos: escribe el gancho de hoy como los que retienen "
+            "(tipo de frase, promesa, ritmo) y evita lo que tienen los que se pasan.")
 
 
 def _schema() -> dict:
