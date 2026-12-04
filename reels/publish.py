@@ -396,6 +396,61 @@ def post_stats(request_id: str, show_raw: bool = False) -> dict | None:
     return out
 
 
+def _post_extra(endpoint: str, fields: list, files: dict, key: str) -> dict:
+    headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}", "Idempotency-Key": key}
+    try:
+        r = requests.post(f"{API}/{endpoint}", headers=headers, data=fields, files=files, timeout=600)
+    finally:
+        for f in files.values():
+            f[1].close()
+    if r.status_code >= 400:
+        raise RuntimeError(f"Upload-Post respondió {r.status_code}: {r.text[:600]}")
+    result = r.json()
+    print("  Upload-Post:", json.dumps(result, ensure_ascii=False)[:600])
+    return result
+
+
+def publish_story(video: Path, cfg: dict, key: str, scheduled_at: datetime) -> dict:
+    """El mismo vídeo como historia de Instagram (24 h), programada un rato después del reel."""
+    fields = [("user", cfg["channel"]["profile"]), ("platform[]", "instagram"), ("media_type", "STORIES"),
+              ("title", "story"), ("external_id", key),
+              ("scheduled_date", scheduled_at.strftime("%Y-%m-%dT%H:%M:%S")),
+              ("timezone", cfg["publish"].get("timezone", "Europe/Madrid"))]
+    return _post_extra("upload", fields, {"video": (video.name, open(video, "rb"), "video/mp4")}, key)
+
+
+def publish_carousel(images: list[Path], car, cfg: dict, key: str, scheduled_at: datetime,
+                     platforms: list[str]) -> dict:
+    """Carrusel de imágenes en Instagram y en TikTok (modo foto, con música automática)."""
+    brand = cfg["channel"].get("hashtag", "")
+    tags = ["#" + t.lstrip("#").replace(" ", "") for t in car.hashtags][:6]
+    if brand and brand.lower() not in (t.lower() for t in tags):
+        tags.append(brand)
+    caption = f"{car.caption.strip()}\n\n{' '.join(tags)}"
+    fields: list = [("user", cfg["channel"]["profile"]), ("title", car.title[:90]),
+                    ("description", caption[:2200]), ("external_id", key),
+                    ("scheduled_date", scheduled_at.strftime("%Y-%m-%dT%H:%M:%S")),
+                    ("timezone", cfg["publish"].get("timezone", "Europe/Madrid"))]
+    fields += [("platform[]", p) for p in platforms]
+    if "instagram" in platforms:
+        fields += [("media_type", "IMAGE")]
+    if "tiktok" in platforms:
+        fields += [("tiktok_title", car.title[:90]), ("tiktok_description", caption[:4000]),
+                   ("auto_add_music", "true"), ("photo_cover_index", "0")]
+    files = [("photos[]", (p.name, open(p, "rb"), "image/jpeg")) for p in images]
+    headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}", "Idempotency-Key": key}
+    try:
+        r = requests.post(f"{API}/upload_photos", headers=headers, data=fields, files=files, timeout=600)
+    finally:
+        for _, f in files:
+            f[1].close()
+    if r.status_code >= 400:
+        raise RuntimeError(f"Upload-Post respondió {r.status_code}: {r.text[:600]}")
+    result = r.json()
+    print("  Upload-Post:", json.dumps(result, ensure_ascii=False)[:600])
+    return result
+
+
 def scheduled_jobs(profile: str) -> list[dict]:
     """Publicaciones de este perfil que siguen programadas en Upload-Post."""
     headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}"}

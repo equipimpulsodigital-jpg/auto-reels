@@ -217,9 +217,10 @@ def cancel_slot(cfg: dict, when: str) -> bool:
         return ok
     if when.strip().lower() == "duplicados":  # quitar de Upload-Post lo programado que no está en nuestro historial
         from .publish import scheduled_jobs
-        known = {p.get(k) for h in _load(cfg, "history.json", []) for p in h.get("published_parts", [])
-                 for k in ("job_id", "request_id")}
-        known |= {c.get(k) for c in _load(cfg, "compilations.json", []) if isinstance(c, dict)
+        parts = [p for h in _load(cfg, "history.json", []) for p in h.get("published_parts", [])]
+        known = {x.get(k) for p in parts for x in [p, *p.get("extras", [])] for k in ("job_id", "request_id")}
+        known |= {c.get(k) for c in _load(cfg, "compilations.json", []) + _load(cfg, "carousels.json", [])
+                  if isinstance(c, dict)
                   for k in ("job_id", "request_id")}
         known.discard(None)
         if not known:
@@ -242,6 +243,13 @@ def cancel_slot(cfg: dict, when: str) -> bool:
                 if not p.get("job_id") or not cancel_scheduled(p["job_id"]):
                     print("No se pudo quitar de Upload-Post.", file=sys.stderr)
                     return False
+                for x in p.get("extras", []):  # su historia y su carrusel
+                    if x.get("job_id") and datetime.fromisoformat(x["slot"]) > datetime.now(timezone.utc):
+                        print(f"  y su {'historia' if x['kind'] == 'story' else 'carrusel'}")
+                        cancel_scheduled(x["job_id"])
+                        if x["kind"] == "carousel":
+                            day = datetime.fromisoformat(x["slot"]).astimezone(tz).date().isoformat()
+                            state["carousels"] = [d for d in state.get("carousels", []) if d != day]
                 h["published_parts"].remove(p)
                 state["scheduled"] = [s for s in state.get("scheduled", []) if datetime.fromisoformat(s) != slot]
                 _save(cfg, "history.json", history)
@@ -443,6 +451,81 @@ def _platforms_for(cfg: dict, slot) -> list[str]:
     return every
 
 
+def _publish_extras(cfg: dict, state: dict, video: Path, part, slot: datetime, key: str) -> list[dict]:
+    """Además del reel, el mismo vídeo como historia de Instagram. Si falla no pasa nada: el reel ya está programado."""
+    from .publish import publish_story
+    pcfg = cfg["publish"]
+    tz = ZoneInfo(pcfg.get("timezone", "Europe/Madrid"))
+    platforms = _platforms_for(cfg, slot)
+    out: list[dict] = []
+    story = pcfg.get("story") or {}
+    if story.get("enabled") and "instagram" in platforms:
+        when = slot + timedelta(minutes=int(story.get("delay_minutes", 60)))
+        try:
+            print(f"  + historia de Instagram a las {when.astimezone(tz):%H:%M}")
+            r = publish_story(video, cfg, f"{key}-story", when)
+            out.append({"kind": "story", "slot": when.isoformat(), "job_id": r.get("job_id"),
+                        "request_id": r.get("request_id")})
+        except Exception as e:
+            print(f"  Aviso: no se pudo programar la historia: {e}", file=sys.stderr)
+    return out
+
+
+def pending_carousels(cfg: dict, state: dict, horizon: float) -> list[datetime]:
+    """Horas de carrusel (1 al día) de las próximas `horizon` h que aún no están programadas."""
+    car = cfg["publish"].get("carousel") or {}
+    if not car.get("enabled") or not cfg["channel"].get("enabled", True):
+        return []
+    if not any(p in cfg["channel"]["platforms"] for p in ("instagram", "tiktok")):
+        return []
+    tz = ZoneInfo(cfg["publish"].get("timezone", "Europe/Madrid"))
+    hh, mm = map(int, str(cfg["channel"].get("carousel_time") or car.get("time", "13:30")).split(":"))
+    now = datetime.now(timezone.utc)
+    done = set(state.get("carousels", []))
+    out = []
+    for k in range(0, 3):
+        day = (now.astimezone(tz) + timedelta(days=k)).date()
+        when = datetime.combine(day, time(hh, mm), tz)
+        if day.isoformat() not in done and now + timedelta(minutes=30) < when <= now + timedelta(hours=horizon):
+            out.append(when)
+    return out
+
+
+def schedule_carousels(cfg: dict, state: dict, horizon: float, dry_run: bool = False) -> int:
+    """Escribe (Claude), dibuja y programa el carrusel del día de la marca. Devuelve cuántos fallaron."""
+    from .carousel import make_slides, write_carousel
+    from .publish import publish_carousel
+    whens = pending_carousels(cfg, state, horizon) if not dry_run else [datetime.now(timezone.utc)]
+    errors = 0
+    for when in whens:
+        print(f"\n--- Carrusel {when:%d/%m %H:%M} ---")
+        try:
+            log = _load(cfg, "carousels.json", [])
+            car = write_carousel(cfg, [c.get("topic", "") for c in log])
+            print(f"  «{car.title}» · {len(car.slides)} pasos")
+            folder = OUT / f"{cfg['channel']['id']}_carrusel_{when:%Y%m%d}"
+            slides = make_slides(car, cfg, folder)
+            (folder / "carrusel.json").write_text(car.model_dump_json(indent=2), encoding="utf-8")
+            if dry_run:
+                print(f"  Modo prueba: {len(slides)} imágenes en {folder}, sin publicar.")
+                continue
+            nets = [p for p in _platforms_for(cfg, when) if p in ("instagram", "tiktok")]
+            key = f"{cfg['channel']['id']}-carrusel-{when:%Y%m%d}"
+            r = publish_carousel(slides, car, cfg, key, when, nets)
+            if not (r.get("job_id") or r.get("request_id")):
+                raise RuntimeError(f"Upload-Post no devolvió job_id: {r}")
+            log.append({"date": when.date().isoformat(), "slot": when.isoformat(), "topic": car.topic,
+                        "title": car.title, "job_id": r.get("job_id"), "request_id": r.get("request_id")})
+            _save(cfg, "carousels.json", log[-200:])
+            state["carousels"] = (state.get("carousels", []) + [when.astimezone(
+                ZoneInfo(cfg["publish"].get("timezone", "Europe/Madrid"))).date().isoformat()])[-30:]
+            _save(cfg, "state.json", state)
+        except Exception as e:  # nunca impide los vídeos
+            print(f"  Aviso: no se pudo hacer el carrusel: {e}", file=sys.stderr)
+            errors += 1
+    return errors
+
+
 def publish_episode(cfg: dict, state: dict, history: list[dict], video, series, part, slot) -> bool:
     from .publish import failed_platforms, publish
 
@@ -468,12 +551,13 @@ def publish_episode(cfg: dict, state: dict, history: list[dict], video, series, 
     state["last_published"] = now
     if slot:
         state.setdefault("scheduled", []).append(slot.isoformat())
+    extras = _publish_extras(cfg, state, video, part, slot, key) if slot else []
     for h in reversed(history):
         if h["series_title"] == series.series_title:
             h["published_parts"].append({"part": part.part_number, "date": (slot or datetime.now()).date().isoformat(),
                                          "slot": slot.isoformat() if slot else None,
                                          "request_id": result.get("request_id"), "job_id": result.get("job_id"),
-                                         "failed": failed, "at": now})
+                                         "failed": failed, "at": now, **({"extras": extras} if extras else {})})
             break
     _save(cfg, "history.json", history)
     _save(cfg, "state.json", state)
@@ -697,7 +781,8 @@ def main() -> int:
             c = load_config(cid)
             if c["channel"].get("enabled", True):
                 st = _load(c, "state.json", {})
-                print(cid, len(pending_slots(c, {"scheduled": st.get("scheduled", [])}, horizon=args.horizon)))
+                print(cid, len(pending_slots(c, {"scheduled": st.get("scheduled", [])}, horizon=args.horizon))
+                      + len(pending_carousels(c, st, args.horizon)))
         return 0
     if args.topic or args.format:
         args.new = True
@@ -712,6 +797,7 @@ def main() -> int:
     if args.dry_run:
         make_episode(cfg, state, history, args, f"prueba_{datetime.now():%Y%m%d_%H%M}")
         print("Modo prueba: no se publica. La parte sigue pendiente.")
+        schedule_carousels(cfg, state, args.horizon, dry_run=True)
         return 0
     if not ch.get("enabled", True) and not args.force:
         print("Canal en pausa (enabled: false en config.yaml): no se publica nada.")
@@ -729,6 +815,7 @@ def main() -> int:
     if not slots:
         print(f"Todas las franjas de las próximas {args.horizon:g} h ya tienen vídeo programado.")
         _save(cfg, "state.json", state)
+        schedule_carousels(cfg, state, args.horizon)  # un fallo del carrusel no marca la ejecución como fallida
         return 0
     from .publish import LimitReached
     print("Franjas por programar:", ", ".join(f"{s:%d/%m %H:%M}" for s in slots))
@@ -765,6 +852,7 @@ def main() -> int:
             print("Dos franjas fallidas: se detiene esta ejecución.", file=sys.stderr)
             break
     _save(cfg, "state.json", state)
+    schedule_carousels(cfg, state, args.horizon)
     try:  # la página de enlaces de la bio incluye los libros de las historias recién programadas
         from .pages import build
         build(cfg)

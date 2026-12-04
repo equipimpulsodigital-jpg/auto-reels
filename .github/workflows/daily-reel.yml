@@ -237,6 +237,8 @@ jobs:
           path: |
             out/*/preview.jpg
             out/*/guion.md
+            out/*_carrusel_*/*.jpg
+            out/*_carrusel_*/carrusel.json
           if-no-files-found: ignore
 
       - name: Guardar historial y partes pendientes

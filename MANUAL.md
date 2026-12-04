@@ -29,6 +29,7 @@ Repositorio: https://github.com/equipimpulsodigital-jpg/auto-reels (GitHub → p
 | ¿Y si…? | Escenarios imposibles, hora a hora | Plano | 5 | 10, 12, 16, 18, 21 |
 
 Cada vídeo sale en Instagram, YouTube y TikTok. Cada marca tiene su presentador fijo que cierra el vídeo con una pregunta de dos opciones (para que la gente comente) y un primer comentario automático (Instagram y YouTube).
+Además, **cada reel sale como historia de Instagram 1 h después**, y **cada marca publica un carrusel al día a las 13:30** (Instagram + TikTok en modo foto, con música): trucos, guías o datos explicados paso a paso al pasar las imágenes («Qué hacer en tu primera cita», «¿Y si la Luna desapareciera? Hora a hora»…), con el presentador dibujado en cada imagen. Lo escribe Claude (una llamada corta al día por marca, `prompts/carrusel.md` + `carousel_brief` de cada marca). Las imágenes se ven en Actions → la ejecución → Artifacts («preview-…»). Se apagan en `config.yaml` → `publish.story` / `publish.carousel`.
 Una de cada 5 franjas reutiliza un vídeo ganador (más de 14 días y un 30 % por encima de la media) con un gancho nuevo.
 
 ## 3. Qué hacer si…
@@ -40,7 +41,8 @@ Una de cada 5 franjas reutiliza un vídeo ganador (más de 14 días y un 30 % po
 | El aviso dice **TikTok «risky»** | TikTok desconfía de la cuenta: úsala unos días desde el móvil y sube algún vídeo a mano |
 | El aviso dice **canal de YouTube no disponible** | Revisa el correo de esa cuenta de Google; si YouTube lo cerró, apela desde ese correo |
 | Un vídeo **falló en una red** por un error pasajero | Nada: se reintenta solo. A mano: modo **reintentar** |
-| Quieres **quitar un vídeo programado** y poner otro | Modo **cancelar** con la franja (p. ej. `2026-11-25 16:00`) |
+| Quieres **quitar un vídeo programado** y poner otro | Modo **cancelar** con la franja (p. ej. `2026-11-25 16:00`); también quita su historia |
+| Ves **vídeos repetidos** programados | Modo **cancelar** con franja `duplicados` (quita lo que no está en el historial) |
 | Quieres ver **cómo salieron** las últimas publicaciones | Modo **estado** |
 | Quieres las **visualizaciones** ya | Modo **estadisticas** |
 | Quieres **probar** un vídeo sin publicarlo | Modo **prueba** (el vídeo queda en la ejecución, en «Artifacts») |

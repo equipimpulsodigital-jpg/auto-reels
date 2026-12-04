@@ -55,6 +55,8 @@ publish:
   label_as_ai: false          # etiqueta «hecho con IA» de cada red (no hace falta para animación)
   youtube_privacy: public     # public | unlisted | private
   youtube_thumbnail: true     # portada propia también en YouTube (los 5 canales están verificados)
+  story: {enabled: true, delay_minutes: 60}      # cada reel sale también como historia de Instagram 1 h después
+  carousel: {enabled: true, time: "13:30", effort: low}   # 1 carrusel al día por marca (Instagram + TikTok modo foto): trucos o datos explicados paso a paso (prompts/carrusel.md + `carousel_brief` de la marca); una marca puede usar `carousel_time`
 
 # Recopilación semanal para YouTube: un vídeo largo con las historias completas de la semana.
 compilation:
@@ -74,6 +76,7 @@ affiliate:
 # Canales: cada uno es un perfil de Upload-Post con su temática, su guionista y su historial.
 channels:
   bien_contadas:
+    carousel_brief: "Historia de España para curiosos: datos, curiosidades y «lo que no te contaron en el colegio», explicados paso a paso (p. ej. «5 inventos españoles que usas cada día», «Un día en la vida de un soldado de los tercios, hora a hora», «Por qué en España se cena tan tarde: la historia en 6 pasos»)."
     name: Bien Contadas
     enabled: true             # false = no genera ni publica nada
     profile: bien_contadas    # nombre exacto del perfil en Upload-Post
@@ -108,6 +111,7 @@ channels:
       personaje_olvidado: "Personaje olvidado: una persona real de la historia de España que hizo algo increíble y casi nadie conoce"
       error_historico: "El error que lo cambió todo: una equivocación, malentendido o casualidad real con consecuencias enormes"
   elanecdotario:
+    carousel_brief: "Misterio y casos reales: casos famosos y enigmas explicados paso a paso, con los datos que se conocen y lo que sigue sin explicación (p. ej. «El caso Dyatlov en 6 claves», «5 objetos malditos que existen de verdad», «Cómo se resolvió el caso X, paso a paso»)."
     name: Archivo del Misterio
     enabled: true
     profile: elanecdotario
@@ -147,6 +151,7 @@ channels:
       caso_con_giro: "Caso con giro: un misterio real que parecía imposible hasta que alguien descubrió la verdad"
   # Cada canal puede tener sus propias horas con `slots` (si no, usa publish.slots).
   conexionconchispa:
+    carousel_brief: "Ligar, citas y relaciones: trucos prácticos y guías paso a paso que la gente guarda para su próxima cita (p. ej. «Qué hacer en tu primera cita, paso a paso», «5 trucos para que te vuelvan a escribir», «Cómo saber si le gustas: 6 señales», «Red flags que se ven en la primera cita»). Tono de amiga directa."
     name: Conexión con Chispa
     enabled: true
     profile: conexionconchispa
@@ -186,6 +191,7 @@ channels:
       error_comun: "El error que casi todos cometen al ligar, en una cita o por mensaje, y la frase o gesto concreto que lo arregla"
       senales: "Señales: cómo saber si le gustas (o no) por lo que hace, con una situación real y qué hacer en cada caso"
   lacabezapordentro:
+    carousel_brief: "Psicología del día a día: trucos mentales, sesgos y por qué hacemos lo que hacemos, con aplicación práctica (p. ej. «5 trucos de psicología para negociar», «Por qué no te acuerdas de los nombres y cómo evitarlo», «6 sesgos que usan contigo en el súper»). Sin política ni personas reales."
     name: La Cabeza por Dentro
     enabled: true
     profile: lacabezapordentro
@@ -227,6 +233,7 @@ channels:
       polemica_redes: "La polémica de las redes: el tema viral de hoy del que todo el mundo opina, y los dos bandos."
 
   ysiciencia:
+    carousel_brief: "Escenarios imposibles explicados paso a paso con ciencia real (p. ej. «¿Y si la Luna desapareciera? Hora a hora», «¿Y si dejaras de dormir? Día a día», «¿Y si cayeras por un agujero que atraviesa la Tierra?»). Cada diapositiva es una etapa con un dato científico concreto."
     name: ¿Y si…?
     enabled: true
     profile: ysiciencia               # perfil de Upload-Post (las cuentas son @ysiciencia2)
