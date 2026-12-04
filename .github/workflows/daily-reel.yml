@@ -67,7 +67,12 @@ jobs:
       CH: ${{ matrix.channel }}
       HORIZON: ${{ inputs.mode == 'noche' && '44' || contains(fromJSON('["17 0 * * *","43 2 * * *","29 4 * * *"]'), github.event.schedule) && '44' || '12' }}
     steps:
+      # Siempre la última versión de main (no la del momento en que se lanzó): si una ejecución espera en cola a que
+      # acabe otra, tiene que ver lo que esa otra ya dejó programado. Sin esto, el 3/12 y el 4/12 la ejecución de
+      # cron-job.org repitió las franjas que la de GitHub ya había llenado (vídeos duplicados).
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -91,7 +96,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "cuentas" ]; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "accounts=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ "${{ inputs.mode }}" = "quitar_etiqueta" ]; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "unlabel=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           line=$(python -m reels --check --horizon "$HORIZON" | awk -v c="$CH" '$1 == c')
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" != "noche" ]; then
             # «prueba» funciona aunque el canal esté en pausa; el resto necesita el canal activo (o «force»)
             if [ -n "$line" ] || [ "${{ inputs.mode }}" = "prueba" ] || [ "${{ inputs.force }}" = "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"
             else echo "go=false" >> "$GITHUB_OUTPUT"; echo "Canal en pausa."; fi

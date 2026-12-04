@@ -396,6 +396,16 @@ def post_stats(request_id: str, show_raw: bool = False) -> dict | None:
     return out
 
 
+def scheduled_jobs(profile: str) -> list[dict]:
+    """Publicaciones de este perfil que siguen programadas en Upload-Post."""
+    headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}"}
+    r = requests.get(f"{API}/uploadposts/schedule", headers=headers,
+                     params={"profile_username": profile, "limit": 100}, timeout=60)
+    r.raise_for_status()
+    jobs = r.json().get("scheduled_posts") or []
+    return [j for j in jobs if j.get("job_id") and j.get("profile_username") in (None, profile)]
+
+
 def cancel_scheduled(job_id: str) -> bool:
     """Borra de Upload-Post una publicación programada (todavía no publicada)."""
     headers = {"Authorization": f"Apikey {env('UPLOAD_POST_API_KEY')}"}

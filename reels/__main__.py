@@ -215,6 +215,22 @@ def cancel_slot(cfg: dict, when: str) -> bool:
             state["queue"] = []
             _save(cfg, "state.json", state)
         return ok
+    if when.strip().lower() == "duplicados":  # quitar de Upload-Post lo programado que no está en nuestro historial
+        from .publish import scheduled_jobs
+        known = {p.get(k) for h in _load(cfg, "history.json", []) for p in h.get("published_parts", [])
+                 for k in ("job_id", "request_id")}
+        known |= {c.get(k) for c in _load(cfg, "compilations.json", []) if isinstance(c, dict)
+                  for k in ("job_id", "request_id")}
+        known.discard(None)
+        if not known:
+            print("Historial vacío: no se quita nada por seguridad.", file=sys.stderr)
+            return False
+        ok, extra = True, [j for j in scheduled_jobs(cfg["channel"]["profile"]) if j.get("job_id") not in known]
+        print(f"{len(extra)} publicaciones programadas que no están en el historial (duplicados)")
+        for j in extra:
+            print(f"  Quitando {j.get('scheduled_date')} {j.get('job_id')} · {str(j.get('title') or j.get('caption') or '')[:60]}")
+            ok = cancel_scheduled(j["job_id"]) and ok
+        return ok
     slot = datetime.fromisoformat(when.strip().replace(" ", "T"))
     slot = slot if slot.tzinfo else slot.replace(tzinfo=tz)
     history = _load(cfg, "history.json", [])
