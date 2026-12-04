@@ -3889,5 +3889,81 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2026-12-04",
+    "format": "campana_hoy",
+    "topic": "Ione Belarra dimite como líder de Podemos (4-12-2026) con un vídeo en redes y convoca asamblea en marzo sin presentarse; Montero deja las instituciones; 91.891 votos (0,32 %) el 29-N frente a más de 5 millones en 2015",
+    "series_title": "Belarra dimite: el final de Podemos en cifras",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-05",
+        "slot": "2026-12-05T11:59:00+01:00",
+        "request_id": "1561a462b8af4b0a84386f7b72438739",
+        "job_id": "7857b15d839c4529bf9656b8c17c67ef",
+        "failed": [],
+        "at": "2026-12-04T22:06:57+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-04",
+    "format": "dicho_vs_dato",
+    "topic": "Dicho vs dato: mapa viral en X de los «verdaderos resultados» del 29-N con el PSOE ganador que pide repetir elecciones; Maldita y Newtral: es de las europeas de mayo de 2019 (La Vanguardia), cuando el PSOE sí ganó (32,86 %); el 29-N ganó el PP (32,5 % frente a 28,8 %)",
+    "series_title": "El mapa de los «verdaderos resultados» del 29-N",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-05",
+        "slot": "2026-12-05T16:05:00+01:00",
+        "request_id": "588aa2ad136e49c0ae4f148acfede31d",
+        "job_id": "7b59c15cd3214043af0039894eb89e22",
+        "failed": [],
+        "at": "2026-12-04T22:17:14+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-04",
+    "format": "cotilleo",
+    "topic": "Belén Esteban reta a Jesulín en los Premios Ídolo (2-12-2026) ante la demanda anunciada: «Que lo saquen. A lo mejor yo tengo más que él» y «Yo sé lo que hay»; Campanario cierra Instagram y Threads sin explicación (según La Razón)",
+    "series_title": "Belén Esteban a Jesulín: «Que lo saquen»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-05",
+        "slot": "2026-12-05T18:04:00+01:00",
+        "request_id": "41cf3a2ed8124462807db629c767edbc",
+        "job_id": "25e1438321e44c5daf189fab03d3a758",
+        "failed": [],
+        "at": "2026-12-04T22:27:54+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-04",
+    "format": "dicho_vs_dato",
+    "topic": "Dicho vs dato: Aznar llama a EH Bildu «el partido mayoritario del País Vasco» (Medina de Rioseco, 3-12-2026); 29-N: EH Bildu más votada en Euskadi (31,3 %, más de 420.000 votos, 6 escaños) pero el PSE-EE gana en escaños (7) y el PNV cae a 3",
+    "series_title": "Aznar, Bildu y la palabra «mayoritario»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-05",
+        "slot": "2026-12-05T21:04:00+01:00",
+        "request_id": "c7482515ccbd4d47ad05c63677defee3",
+        "job_id": "6ece2cd4f1db4164bdb0f61e0d3355b1",
+        "failed": [],
+        "at": "2026-12-04T22:38:53+00:00"
+      }
+    ],
+    "book": null
   }
 ]
