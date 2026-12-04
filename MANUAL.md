@@ -30,6 +30,8 @@ Repositorio: https://github.com/equipimpulsodigital-jpg/auto-reels (GitHub → p
 
 Cada vídeo sale en Instagram, YouTube y TikTok. Cada marca tiene su presentador fijo que cierra el vídeo con una pregunta de dos opciones (para que la gente comente) y un primer comentario automático (Instagram y YouTube).
 Además, **cada reel sale como historia de Instagram 1 h después**, y **cada marca publica un carrusel al día a las 13:30** (Instagram + TikTok en modo foto, con música): trucos, guías o datos explicados paso a paso al pasar las imágenes («Qué hacer en tu primera cita», «¿Y si la Luna desapareciera? Hora a hora»…), con el presentador dibujado en cada imagen. Lo escribe Claude (una llamada corta al día por marca, `prompts/carrusel.md` + `carousel_brief` de cada marca). Las imágenes se ven en Actions → la ejecución → Artifacts («preview-…»). Se apagan en `config.yaml` → `publish.story` / `publish.carousel`.
+**Mensajes automáticos (Instagram):** quien comenta **GUIA** en cualquier publicación recibe por privado un enlace a la página de la bio, donde están todas las guías de los carruseles completas (y los libros). Lo hace Upload-Post (AutoDM, máx. 500 mensajes al día con el plan Basic). Si cambias la palabra o el texto en `config.yaml` → `publish.autodm`, hay que borrar la regla en Upload-Post y lanzar el modo **autodm**.
+Los vídeos van **numerados** por marca («Expediente nº 79») y terminan con «Sígueme para el nº 80».
 Una de cada 5 franjas reutiliza un vídeo ganador (más de 14 días y un 30 % por encima de la media) con un gancho nuevo.
 
 ## 3. Qué hacer si…
