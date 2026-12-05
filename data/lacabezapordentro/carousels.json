@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05T13:30:00+01:00",
+    "topic": "Por qué olvidamos los nombres nada más oírlos y 6 trucos para recordarlos",
+    "title": "6 trucos para no olvidar un nombre nunca más",
+    "kicker": "Trucos de memoria",
+    "subtitle": "No tienes mala memoria: tu cerebro está ocupado en otra cosa. Así lo arreglas.",
+    "slides": [
+      {
+        "title": "No es mala memoria, es atención",
+        "text": "Cuando te presentan a alguien, estás pensando qué vas a decir tú. El nombre nunca llega a guardarse: no lo olvidas, es que no lo aprendiste."
+      },
+      {
+        "title": "Repítelo en voz alta al momento",
+        "text": "Di «Encantada, Laura» en vez de solo «encantada». Pronunciarlo obliga a tu cerebro a procesarlo y es el primer paso para fijarlo."
+      },
+      {
+        "title": "Pregunta algo sobre el nombre",
+        "text": "«¿Laura con u?», «¿De dónde viene?». Pensar en el nombre unos segundos más lo procesa en profundidad, y lo profundo se recuerda mejor."
+      },
+      {
+        "title": "Asócialo a alguien que conoces",
+        "text": "Laura como tu prima Laura. Engancharlo a un recuerdo que ya tienes le da un sitio donde quedarse en la memoria."
+      },
+      {
+        "title": "Crea una imagen absurda",
+        "text": "Imagina a Rosa con una rosa gigante en la cabeza. Las imágenes raras y visuales se recuerdan mucho mejor que una palabra suelta."
+      },
+      {
+        "title": "Úsalo otra vez al despedirte",
+        "text": "«Un placer, Laura». Recuperar el nombre minutos después es el truco más potente: recordar algo lo refuerza más que volver a oírlo."
+      }
+    ],
+    "job_id": "8ba776cf50d540a594db24ea93c59dcc",
+    "request_id": "b6a3cfb74ff34c1db8368ea15334199c"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06T13:30:00+01:00",
+    "topic": "Por qué procrastinas y 6 trucos psicológicos para empezar hoy",
+    "title": "6 trucos para dejar de procrastinar hoy mismo",
+    "kicker": "Trucos mentales",
+    "subtitle": "No es pereza: es tu cerebro huyendo de una emoción. Así lo engañas.",
+    "slides": [
+      {
+        "title": "No es pereza, es una emoción",
+        "text": "Aplazas para evitar algo incómodo: aburrimiento, miedo a hacerlo mal o agobio. Tu cerebro elige el alivio inmediato. Saberlo ya cambia cómo te tratas."
+      },
+      {
+        "title": "La regla de los dos minutos",
+        "text": "Si algo lleva menos de dos minutos, hazlo ya. Si es grande, haz solo los dos primeros minutos. Lo difícil es empezar; seguir cuesta mucho menos."
+      },
+      {
+        "title": "Trocea hasta que dé risa",
+        "text": "«Hacer el informe» agobia. «Abrir el documento y escribir el título» no. Divide la tarea hasta que el primer paso sea ridículamente fácil."
+      },
+      {
+        "title": "Esconde las tentaciones",
+        "text": "Deja el móvil en otra habitación, no solo bocabajo. Cada obstáculo extra entre tú y la distracción reduce las veces que caes en ella."
+      },
+      {
+        "title": "Decide cuándo y dónde",
+        "text": "Cambia «mañana estudio» por «a las 9, en la cocina, abro el tema 3». Es la intención de implementación: los estudios muestran que planear así aumenta mucho el cumplimiento."
+      },
+      {
+        "title": "Perdónate la última vez",
+        "text": "Un estudio con universitarios vio que quienes se perdonaban por haber procrastinado aplazaban menos en el siguiente examen. Culparte alimenta el bucle."
+      }
+    ],
+    "job_id": "3709992083d642d3902bd907e7fa0064",
+    "request_id": "46636485bd5d44c0baa6840e30f46de4"
+  }
+]

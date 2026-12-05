@@ -18,5 +18,27 @@
     "2026-12-05T18:04:00+01:00",
     "2026-12-05T21:04:00+01:00"
   ],
-  "since_recycle": 78
+  "since_recycle": 78,
+  "reply_monitors": [
+    {
+      "date": "2026-12-05",
+      "title": "Feijóo, el millón de viviendas y la palabra que faltaba",
+      "platform": "tiktok",
+      "post_id": "7714998339082800398",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_56489611cae6ffeb",
+      "ok": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Feijóo, el millón de viviendas y la palabra que faltaba",
+      "platform": "youtube",
+      "post_id": "vdZW35_E00Q",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_fbb728e5c3fe0e04",
+      "ok": true
+    }
+  ],
+  "carousels": [
+    "2026-12-05",
+    "2026-12-06"
+  ]
 }

@@ -63,6 +63,17 @@ main { padding: 8px 16px 56px; }
         background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 70%, #000), #15161c); color: #fff; }
 .fake b { font: 19px/1.05 Display, Impact, sans-serif; text-transform: uppercase; letter-spacing: .3px; }
 .fake span { font-size: 11px; opacity: .85; }
+.guide { background: var(--card); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 12px; }
+.guide summary { cursor: pointer; list-style: none; padding: 16px 18px; }
+.guide summary::-webkit-details-marker { display: none; }
+.guide summary h3 { margin: 6px 0 2px; font-size: 19px; line-height: 1.25; }
+.guide summary p { margin: 0; color: var(--muted); font-size: 14px; }
+.guide[open] summary { border-bottom: 1px solid var(--line); }
+.guide ol { margin: 0; padding: 14px 18px 18px 42px; }
+.guide li { margin: 0 0 12px; }
+.guide li b { display: block; font-size: 16px; }
+.guide li span { color: #d6d8de; font-size: 15px; }
+.guide .more { display: block; padding: 0 18px 16px; font-size: 13px; font-weight: 800; color: var(--accent); }
 footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 36px; }
 @media (max-width: 480px) {
   h1 { font-size: 36px; }
@@ -81,6 +92,8 @@ footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16
   <nav class="social"><a href="https://www.youtube.com/@lacabezapordentro" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.4 3.1z"/></svg>YouTube</a><a href="https://www.instagram.com/lacabezapordentro/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm6-7.9a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1zM21.9 8.2a5.4 5.4 0 0 0-1.5-3.8 5.4 5.4 0 0 0-3.8-1.5C15.1 2.8 8.9 2.8 7.4 2.9a5.4 5.4 0 0 0-3.8 1.5A5.4 5.4 0 0 0 2.1 8.2c-.1 1.5-.1 6.1 0 7.6a5.4 5.4 0 0 0 1.5 3.8 5.4 5.4 0 0 0 3.8 1.5c1.5.1 7.7.1 9.2 0a5.4 5.4 0 0 0 3.8-1.5 5.4 5.4 0 0 0 1.5-3.8c.1-1.5.1-6.1 0-7.6zM19.8 17.6a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.3.4s-4.1.1-5.3-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.3s-.1-4.1.4-5.3a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.3-.4s4.1-.1 5.3.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.3s.1 4.1-.4 5.3z"/></svg>Instagram</a><a href="https://www.tiktok.com/@lacabezapordentro" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.6a2.9 2.9 0 1 1-2-2.7V9.4a6.3 6.3 0 1 0 5.4 6.2V8.7a8.2 8.2 0 0 0 3.8 1.2z"/></svg>TikTok</a></nav>
 </div></header>
 <main><div class="wrap">
+<div class="label" id="guias">Las guías</div>
+<details class="guide" open><summary><span class="pill">Trucos de memoria</span><h3>6 trucos para no olvidar un nombre nunca más</h3><p>No tienes mala memoria: tu cerebro está ocupado en otra cosa. Así lo arreglas.</p></summary><ol><li><b>No es mala memoria, es atención</b><span>Cuando te presentan a alguien, estás pensando qué vas a decir tú. El nombre nunca llega a guardarse: no lo olvidas, es que no lo aprendiste.</span></li><li><b>Repítelo en voz alta al momento</b><span>Di «Encantada, Laura» en vez de solo «encantada». Pronunciarlo obliga a tu cerebro a procesarlo y es el primer paso para fijarlo.</span></li><li><b>Pregunta algo sobre el nombre</b><span>«¿Laura con u?», «¿De dónde viene?». Pensar en el nombre unos segundos más lo procesa en profundidad, y lo profundo se recuerda mejor.</span></li><li><b>Asócialo a alguien que conoces</b><span>Laura como tu prima Laura. Engancharlo a un recuerdo que ya tienes le da un sitio donde quedarse en la memoria.</span></li><li><b>Crea una imagen absurda</b><span>Imagina a Rosa con una rosa gigante en la cabeza. Las imágenes raras y visuales se recuerdan mucho mejor que una palabra suelta.</span></li><li><b>Úsalo otra vez al despedirte</b><span>«Un placer, Laura». Recuperar el nombre minutos después es el truco más potente: recordar algo lo refuerza más que volver a oírlo.</span></li></ol></details>
 <div class="label">El libro de la última historia</div>
 <a class="featured" href="https://www.amazon.es/s?k=Reconciliaci%C3%B3n+Juan+Carlos+I&amp;i=stripbooks&amp;tag=historiasbien-21" rel="sponsored noopener" target="_blank"><div class="cover fake" aria-hidden="true"><b>Reconciliación</b><span>Juan Carlos I</span></div><div><span class="pill">Nuevo</span><h2>Reconciliación</h2><p class="author">Juan Carlos I</p><p class="from">De la historia «Juan Carlos I quiere volver: la llave no es de Feijóo»</p><p class="pitch">Las memorias del rey emérito, contadas por él mismo, con la vida que nadie le había oído contar.</p><span class="btn">Ver en Amazon</span></div></a>
 <div class="label">Más libros de nuestras historias</div><div class="grid">
