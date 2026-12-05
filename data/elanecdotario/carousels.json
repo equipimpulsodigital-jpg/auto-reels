@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05T13:30:00+01:00",
+    "topic": "El misterio del Mary Celeste, el barco fantasma de 1872, explicado en 6 claves",
+    "title": "Mary Celeste: el barco que apareció sin nadie a bordo",
+    "kicker": "Caso real",
+    "subtitle": "Comida para seis meses, el barco a flote y diez personas desaparecidas. ¿Qué pasó?",
+    "slides": [
+      {
+        "title": "Un hallazgo en mitad del Atlántico",
+        "text": "El 4 de diciembre de 1872, el Dei Gratia avistó un bergantín navegando a la deriva entre las Azores y Portugal. Era el Mary Celeste. Nadie respondía en cubierta."
+      },
+      {
+        "title": "Diez personas, ni rastro",
+        "text": "Iban el capitán Benjamin Briggs, su mujer Sarah, su hija Sophia de dos años y siete tripulantes. Faltaba el bote salvavidas. Nunca se encontró a ninguno."
+      },
+      {
+        "title": "El barco estaba en buen estado",
+        "text": "Tenía víveres y agua para unos seis meses y las pertenencias de la tripulación intactas. Había algo de agua en la bodega, pero el barco flotaba sin problema."
+      },
+      {
+        "title": "La última anotación del diario",
+        "text": "El cuaderno de bitácora terminaba el 25 de noviembre, cerca de la isla de Santa María, en las Azores. El barco navegó solo unos nueve días más sin nadie al timón."
+      },
+      {
+        "title": "Los mitos que inventó un escritor",
+        "text": "Las tazas de té aún calientes y la comida servida son falsas. Salen de un relato de 1884 de Arthur Conan Doyle, que cambió el nombre del barco a Marie Celeste."
+      },
+      {
+        "title": "La pista del alcohol",
+        "text": "Llevaba 1.701 barriles de alcohol y nueve aparecieron vacíos. Una teoría: Briggs temió una explosión por los vapores y evacuó al bote. Si el bote se soltó, se quedaron solos en el mar."
+      },
+      {
+        "title": "Lo que sigue sin explicación",
+        "text": "Un juicio en Gibraltar descartó piratería y motín. Otras hipótesis hablan de una sonda que marcó mal el agua o un terremoto marino. Más de 150 años después, nadie sabe qué los hizo abandonar un barco que no se hundía."
+      }
+    ],
+    "job_id": "9cf33a27f0cf4ba7809f9eea9761b12c",
+    "request_id": "51577c3a5f3b4d17982a67ff93b6d370"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06T13:30:00+01:00",
+    "topic": "El incidente del paso Dyatlov (1959) explicado en 6 claves",
+    "title": "El caso Dyatlov en 6 claves",
+    "kicker": "Caso real",
+    "subtitle": "Nueve montañeros rasgaron su tienda y huyeron a -25 °C. Esto es lo que se sabe.",
+    "slides": [
+      {
+        "title": "Nueve jóvenes rumbo a los Urales",
+        "text": "Enero de 1959. Igor Dyatlov guía a 9 esquiadores expertos por el norte de los Urales. Uno se retira enfermo. Ese gesto le salvó la vida."
+      },
+      {
+        "title": "La tienda, rajada desde dentro",
+        "text": "En febrero, los rescatadores hallan la tienda medio enterrada en nieve. Estaba cortada desde dentro. Dentro quedaban botas, abrigos y comida."
+      },
+      {
+        "title": "Huida en calcetines a -25 °C",
+        "text": "Las huellas bajaban ordenadas, sin pánico aparente, unos 1,5 km ladera abajo. Muchos iban descalzos o en calcetines. Algo les obligó a salir ya."
+      },
+      {
+        "title": "Un fuego bajo el cedro",
+        "text": "Junto a un cedro hallaron restos de una hoguera y dos cuerpos en ropa interior. Otros tres murieron intentando volver a la tienda. Causa: hipotermia."
+      },
+      {
+        "title": "Lo que nadie supo explicar",
+        "text": "Los últimos cuatro, en un barranco, tenían fracturas graves de cráneo y tórax sin heridas externas claras. Una ropa dio trazas de radiactividad."
+      },
+      {
+        "title": "Una fuerza natural irresistible",
+        "text": "Así cerró la URSS el caso. Los archivos secretos dispararon teorías: misiles, yetis, ovnis. En 2019 Rusia reabrió la investigación."
+      },
+      {
+        "title": "La respuesta más probable",
+        "text": "En 2020 la fiscalía rusa concluyó: un alud de placa. Un estudio de 2021 en Communications Earth & Environment lo vio posible. Aun así, no todo encaja."
+      }
+    ],
+    "job_id": "e3fda7027e9249caa8f299f144a555d6",
+    "request_id": "70629028635a4181a30f68253224628a"
+  }
+]
