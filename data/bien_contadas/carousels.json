@@ -1,0 +1,78 @@
+[
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05T13:30:00+01:00",
+    "topic": "Inventos españoles que se usan a diario o cambiaron el mundo",
+    "title": "6 inventos españoles que usas sin saberlo",
+    "kicker": "Lo que no te contaron",
+    "subtitle": "Uno de ellos lo tienes en la cocina. El último, en el salón.",
+    "slides": [
+      {
+        "title": "La fregona: adiós a las rodillas",
+        "text": "Manuel Jalón, ingeniero aragonés, la patentó en 1956 con su cubo escurridor. Hasta entonces, el suelo se fregaba de rodillas."
+      },
+      {
+        "title": "El Chupa Chups y su logo de Dalí",
+        "text": "Enric Bernat lo lanzó en 1958 para comer caramelos sin mancharse las manos. En 1969, Salvador Dalí le dibujó el logo de la margarita."
+      },
+      {
+        "title": "El futbolín nació en una guerra",
+        "text": "Alejandro Finisterre lo ideó para los niños heridos que no podían jugar al fútbol. Lo patentó en 1937, en plena Guerra Civil."
+      },
+      {
+        "title": "El primer mando a distancia",
+        "text": "En 1903, Leonardo Torres Quevedo presentó el Telekino: manejaba máquinas por ondas de radio. Es el abuelo de tu mando de la tele."
+      },
+      {
+        "title": "El submarino que navegó bajo el agua",
+        "text": "Isaac Peral botó en 1888 un submarino eléctrico que disparaba torpedos sumergido. La Armada no apostó por él y la idea acabó en un cajón."
+      },
+      {
+        "title": "El autogiro, padre del helicóptero",
+        "text": "Juan de la Cierva voló su autogiro en 1923. Su rotor articulado, que solucionó la estabilidad, se usa hoy en los helicópteros de todo el mundo."
+      }
+    ],
+    "job_id": "da691d9722d246b998321ccb2664ee9b",
+    "request_id": "5efa724adb0e409cbc556c785ea1fb45"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06T13:30:00+01:00",
+    "topic": "Por qué en España se cena tan tarde: el cambio de hora de 1940 y sus consecuencias",
+    "title": "Por qué en España cenamos tan tarde",
+    "kicker": "La historia en 7 pasos",
+    "subtitle": "Spoiler: no es por la siesta. La culpa la tiene un reloj de 1940.",
+    "slides": [
+      {
+        "title": "España vivía en la hora de Londres",
+        "text": "Por geografía, casi toda España está a la altura de Reino Unido y Portugal. Hasta 1940 usábamos su misma hora, la de Greenwich."
+      },
+      {
+        "title": "1940: Franco adelanta el reloj",
+        "text": "En marzo de 1940, el Gobierno adelantó la hora 60 minutos para igualarse a la Alemania nazi. Era temporal. Nunca se deshizo."
+      },
+      {
+        "title": "Comemos a las 14... del sol",
+        "text": "En verano, el mediodía solar en Madrid llega hacia las 14:15. Comer a las dos no es raro: es comer a mediodía según el sol."
+      },
+      {
+        "title": "La posguerra trajo dos trabajos",
+        "text": "Con salarios bajos, muchos españoles tuvieron pluriempleo: uno por la mañana y otro por la tarde. Se llegaba a casa tarde y se cenaba tarde."
+      },
+      {
+        "title": "La tele lo remató",
+        "text": "El prime time español empieza hacia las 22:00, más tarde que en casi toda Europa. Cenas mirando la tele y te acuestas pasada la medianoche."
+      },
+      {
+        "title": "Se intentó arreglar y sigue igual",
+        "text": "En 2013 una subcomisión del Congreso recomendó volver a la hora de Greenwich. Han pasado años y el reloj sigue igual."
+      },
+      {
+        "title": "En realidad no cenamos tarde",
+        "text": "En verano vamos unas 2 horas por delante del sol. Cenar a las 21:30 en Madrid equivale a hacerlo hacia las 19:15 solares. Como un británico."
+      }
+    ],
+    "job_id": "52bece8d63bc431fa1578b757a3cbf57",
+    "request_id": "10129dd2706642879d4b97dbb1b6a68a"
+  }
+]
