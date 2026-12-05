@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05T13:30:00+01:00",
+    "topic": "Guía paso a paso de la primera cita: del antes a la despedida",
+    "title": "Tu primera cita, paso a paso: de los nervios al «¿repetimos?»",
+    "kicker": "Guía rápida",
+    "subtitle": "Seis pasos sencillos para que la cita fluya y te quedes con ganas de más",
+    "slides": [
+      {
+        "title": "Propón un plan concreto",
+        "text": "Nada de «a ver si quedamos». Di día, hora y sitio: «¿Un café el jueves a las 19 en tal sitio?». Un plan claro es más fácil de aceptar."
+      },
+      {
+        "title": "Elige algo corto y tranquilo",
+        "text": "Un café o un paseo de una hora es mejor que una cena larga. Si va bien, se alarga. Si no, nadie se siente atrapado."
+      },
+      {
+        "title": "Los nervios, a tu favor",
+        "text": "Llega 5 minutos antes y respira hondo. Estar nervioso es normal: la otra persona seguramente también lo está."
+      },
+      {
+        "title": "Pregunta por historias, no por datos",
+        "text": "Cambia «¿A qué te dedicas?» por «¿Qué es lo mejor que te ha pasado este mes?». Las historias dan conversación; los datos, silencios."
+      },
+      {
+        "title": "Móvil boca abajo y escucha",
+        "text": "Guárdalo en el bolsillo. Escuchar de verdad y recordar un detalle de lo que te contó es de lo más atractivo que hay."
+      },
+      {
+        "title": "Despídete con un plan",
+        "text": "Si te ha gustado, dilo claro: «Me lo he pasado genial, ¿repetimos la semana que viene?». Sin juegos ni esperas de tres días."
+      }
+    ],
+    "job_id": "75c4b02cc3af44d2a40034669b2c644e",
+    "request_id": "7fef6db0a03e4dcfad55ccc65e936abd"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06T13:30:00+01:00",
+    "topic": "Qué escribir después de un match para que la conversación no muera",
+    "title": "Qué escribir tras un match para que no muera en el «hola»",
+    "kicker": "Trucos de chat",
+    "subtitle": "6 pasos para pasar del match a una cita de verdad, sin agobiar",
+    "slides": [
+      {
+        "title": "Olvida el «hola, qué tal»",
+        "text": "Es lo que recibe todo el mundo y se contesta con desgana. Abre con algo que solo sirva para esa persona."
+      },
+      {
+        "title": "Usa un detalle de su perfil",
+        "text": "Mira sus fotos y su bio. «¿Esa foto es en Lisboa? Necesito tu sitio favorito de pasteles de nata» funciona mucho mejor."
+      },
+      {
+        "title": "Pregunta abierta, no examen",
+        "text": "Evita preguntas de sí o no y no encadenes cinco seguidas. Pregunta, comparte algo tuyo y deja hueco."
+      },
+      {
+        "title": "Iguala su ritmo",
+        "text": "Si tarda horas, no contestes con tres mensajes al minuto. Responder a un ritmo parecido transmite calma."
+      },
+      {
+        "title": "Crea una broma compartida",
+        "text": "Si surge algo gracioso, recupéralo más adelante. Una broma interna hace que la charla se sienta vuestra."
+      },
+      {
+        "title": "Propón un plan concreto pronto",
+        "text": "Tras unos días de buena charla, no alargues. «¿Te apetece un vermú el jueves en La Latina?» Día y sitio concretos se aceptan más fácil."
+      }
+    ],
+    "job_id": "da7ba054953040a2b4df154639d1611e",
+    "request_id": "8251219ff666409ab8a4874d727eae82"
+  }
+]
