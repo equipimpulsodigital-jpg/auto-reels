@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-12-05",
+    "slot": "2026-12-05T13:30:00+01:00",
+    "topic": "¿Y si dejaras de dormir? Lo que le pasa a tu cuerpo y tu cerebro día a día",
+    "title": "¿Y si dejaras de dormir? Lo que te pasaría día a día",
+    "kicker": "Día a día",
+    "subtitle": "El récord vigilado es de 11 días. Mira lo que le hace a tu cerebro cada noche sin dormir.",
+    "slides": [
+      {
+        "title": "Hora 17: como si hubieras bebido",
+        "text": "Tras 17-19 horas despierto, tus reflejos rinden igual que con 0,5 g/l de alcohol en sangre. Lo midió un estudio australiano en 2000."
+      },
+      {
+        "title": "Hora 24: el cerebro se apaga a ratos",
+        "text": "Aparecen los microsueños: tu cerebro se desconecta unos segundos sin que te des cuenta. Por eso es tan peligroso conducir así."
+      },
+      {
+        "title": "Día 2: memoria y humor rotos",
+        "text": "Sin sueño, el hipocampo apenas guarda recuerdos nuevos y la amígdala reacciona de más. Te irritas por todo y olvidas lo que acabas de leer."
+      },
+      {
+        "title": "Día 3: el cuerpo pide ayuda",
+        "text": "Sube el cortisol, baja la temperatura corporal y se descontrolan las hormonas del hambre: tendrás más apetito, sobre todo de dulce."
+      },
+      {
+        "title": "Día 4: empiezan las alucinaciones",
+        "text": "Ves cosas que no están y te cuesta pensar con claridad. Randy Gardner llegó a confundir una señal de tráfico con una persona."
+      },
+      {
+        "title": "Día 11: el récord de Randy Gardner",
+        "text": "En 1964, con 17 años, aguantó 264 horas despierto bajo vigilancia científica. Durmió unas 14 horas y se recuperó. Nadie debería repetirlo."
+      }
+    ],
+    "job_id": "fa1b891ead9e4d8893c7aa29a804d3b5",
+    "request_id": "d4c3ba8f776740e48b257eb91c0d70c7"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "2026-12-06T13:30:00+01:00",
+    "topic": "¿Y si la Luna desapareciera? Consecuencias de la primera noche a millones de años",
+    "title": "¿Y si la Luna desapareciera esta noche?",
+    "kicker": "Paso a paso",
+    "subtitle": "De la primera noche a millones de años: lo que cambiaría en la Tierra",
+    "slides": [
+      {
+        "title": "La primera noche, a oscuras",
+        "text": "La luna llena da unas 0,1-0,3 lux. Sin ella, fuera de las ciudades las noches serían siempre como de luna nueva: solo con la luz de las estrellas."
+      },
+      {
+        "title": "Las mareas se quedan en un tercio",
+        "text": "La Luna causa unos dos tercios de las mareas. Solo quedarían las del Sol, más o menos un tercio de su tamaño actual. Las costas cambiarían."
+      },
+      {
+        "title": "Los ecosistemas costeros sufren",
+        "text": "Muchas especies viven en la zona que la marea cubre y descubre. Si la marea casi desaparece, cangrejos, algas y aves que comen allí pierden su hogar."
+      },
+      {
+        "title": "Los animales pierden su reloj",
+        "text": "En la Gran Barrera de Coral, los corales desovan a la vez guiándose por la luna llena. Sin esa señal, su sincronía se rompería."
+      },
+      {
+        "title": "Los días dejan de alargarse",
+        "text": "Las mareas lunares frenan la Tierra: el día crece unos 2 milisegundos por siglo. Sin la Luna, ese frenado casi se detendría."
+      },
+      {
+        "title": "Millones de años: el eje se tambalea",
+        "text": "La Luna estabiliza la inclinación de la Tierra en unos 23,4°. Sin ella, según cálculos de Jacques Laskar, podría oscilar caóticamente y desordenar las estaciones y el clima."
+      }
+    ],
+    "job_id": "ff7f5f9b0dfe465995392cde4b345970",
+    "request_id": "b7dfcc828573404da7cb3320d1579c0d"
+  }
+]
