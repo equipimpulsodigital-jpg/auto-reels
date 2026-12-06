@@ -33,7 +33,26 @@
       }
     ],
     "job_id": "da691d9722d246b998321ccb2664ee9b",
-    "request_id": "5efa724adb0e409cbc556c785ea1fb45"
+    "request_id": "5efa724adb0e409cbc556c785ea1fb45",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-06",
@@ -74,5 +93,45 @@
     ],
     "job_id": "52bece8d63bc431fa1578b757a3cbf57",
     "request_id": "10129dd2706642879d4b97dbb1b6a68a"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07T13:30:00+01:00",
+    "topic": "La primera vuelta al mundo (Magallanes-Elcano, 1519-1522), etapa a etapa",
+    "title": "La primera vuelta al mundo: salieron 239, volvieron 18",
+    "kicker": "Etapa a etapa",
+    "subtitle": "Tres años, un estrecho, un océano infinito y un día que desapareció del calendario",
+    "slides": [
+      {
+        "title": "Sanlúcar, septiembre de 1519",
+        "text": "El 20 de septiembre zarpan 5 naves y unos 239 hombres. El objetivo no era dar la vuelta al mundo: era llegar a las islas de las especias navegando hacia el oeste."
+      },
+      {
+        "title": "El paso que nadie conocía",
+        "text": "En octubre de 1520 encuentran el estrecho que hoy lleva el nombre de Magallanes. Tardan más de un mes en cruzarlo, y una de las naves deserta y vuelve a España."
+      },
+      {
+        "title": "Un océano que no se acababa",
+        "text": "Cruzar el Pacífico les llevó más de tres meses sin tocar tierra firme. Comieron cuero ablandado, serrín y ratas. El escorbuto mató a decenas."
+      },
+      {
+        "title": "Magallanes muere en Filipinas",
+        "text": "El 27 de abril de 1521 Magallanes cae en la batalla de Mactán. La expedición, sin líder y con pocos hombres, quema una nave porque ya no hay tripulación para ella."
+      },
+      {
+        "title": "Elcano toma el timón",
+        "text": "Juan Sebastián Elcano, de Getaria, acaba al mando de la nao Victoria. En noviembre de 1521 llegan a Tidore, en las Molucas, y la cargan de clavo."
+      },
+      {
+        "title": "El regreso: 18 supervivientes",
+        "text": "El 6 de septiembre de 1522 la Victoria vuelve a Sanlúcar con 18 hombres. Solo el clavo que traían bastó para cubrir los gastos de la expedición."
+      },
+      {
+        "title": "El día que se perdió",
+        "text": "En Cabo Verde descubrieron que su diario iba un día por detrás: al dar la vuelta hacia el oeste habían 'perdido' un día. Fue la primera prueba práctica de la línea de cambio de fecha."
+      }
+    ],
+    "job_id": "0070cd9e00e340aca61dbe64b3ea3fb0",
+    "request_id": "ee46f71b24b7458da9e76194d74e10b4"
   }
 ]

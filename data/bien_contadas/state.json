@@ -1,10 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-05T13:56:51+00:00",
+  "last_published": "2026-12-06T02:13:37+00:00",
   "scheduled": [
-    "2026-12-03T16:04:00+01:00",
-    "2026-12-03T17:55:00+01:00",
-    "2026-12-03T21:10:00+01:00",
     "2026-12-04T10:12:00+01:00",
     "2026-12-04T12:09:00+01:00",
     "2026-12-04T16:04:00+01:00",
@@ -20,9 +17,13 @@
     "2026-12-06T15:55:00+01:00",
     "2026-12-06T17:52:00+01:00",
     "2026-12-06T20:54:00+01:00",
-    "2026-12-07T09:53:00+01:00"
+    "2026-12-07T09:53:00+01:00",
+    "2026-12-07T11:55:00+01:00",
+    "2026-12-07T16:06:00+01:00",
+    "2026-12-07T17:58:00+01:00",
+    "2026-12-07T21:10:00+01:00"
   ],
-  "since_recycle": 75,
+  "since_recycle": 3,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -39,10 +40,27 @@
       "post_id": "Zl6JT5bO7bg",
       "monitor_id": "jboix14@gmail.com_bien_contadas_70857ee01dd371ee",
       "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Guam, 1898: la isla que España perdió por un saludo",
+      "platform": "tiktok",
+      "post_id": "7715775677546482977",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_b0200c44dc21c752",
+      "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Guam, 1898: la isla que España perdió por un saludo",
+      "platform": "youtube",
+      "post_id": "dALJcQmdyTA",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_0641d3618afc16d8",
+      "ok": true
     }
   ],
   "carousels": [
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ]
 }
