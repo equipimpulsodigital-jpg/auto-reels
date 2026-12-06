@@ -33,7 +33,26 @@
       }
     ],
     "job_id": "fa1b891ead9e4d8893c7aa29a804d3b5",
-    "request_id": "d4c3ba8f776740e48b257eb91c0d70c7"
+    "request_id": "d4c3ba8f776740e48b257eb91c0d70c7",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-06",
@@ -70,5 +89,45 @@
     ],
     "job_id": "ff7f5f9b0dfe465995392cde4b345970",
     "request_id": "b7dfcc828573404da7cb3320d1579c0d"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07T13:30:00+01:00",
+    "topic": "¿Y si cayeras por un agujero que atraviesa la Tierra? Minuto a minuto",
+    "title": "¿Y si saltaras a un agujero que cruza la Tierra?",
+    "kicker": "Minuto a minuto",
+    "subtitle": "12.742 km de caída, unos 38 minutos y un final que nadie espera",
+    "slides": [
+      {
+        "title": "Minuto 0: el salto",
+        "text": "Imagina un túnel de polo a polo, sin aire y a prueba de calor. Saltas y caes como cualquier objeto: a 9,8 m/s² de aceleración. En un minuto ya vas a más de 2.000 km/h."
+      },
+      {
+        "title": "Por qué de polo a polo",
+        "text": "La Tierra gira. Si saltaras desde el ecuador, el efecto Coriolis te empujaría contra la pared del túnel. Desde los polos evitas ese problema."
+      },
+      {
+        "title": "Pasas el récord humano enseguida",
+        "text": "El agujero más profundo jamás perforado, el pozo de Kola en Rusia, llega a 12,2 km. Tú lo superas en menos de un minuto de caída."
+      },
+      {
+        "title": "El infierno que atraviesas",
+        "text": "El núcleo de la Tierra está a unos 5.000-6.000 °C, tan caliente como la superficie del Sol. Sin un túnel blindado, no sobrevivirías ni un instante."
+      },
+      {
+        "title": "Minuto 19: el centro",
+        "text": "Llegas al centro a casi 30.000 km/h, tu máxima velocidad. Ahí la gravedad se anula: la masa de la Tierra tira de ti igual en todas direcciones. Flotas."
+      },
+      {
+        "title": "Minuto 38: el otro lado",
+        "text": "Ahora la gravedad te frena. Unos 38 minutos después del salto asomas por el otro polo, justo a ras de suelo, y te quedas parado un instante."
+      },
+      {
+        "title": "El final: un viaje sin fin",
+        "text": "Si nadie te agarra, vuelves a caer. Sin aire que te frene, irías y vendrías para siempre como un péndulo. Con aire, frenarías y acabarías flotando en el centro."
+      }
+    ],
+    "job_id": "03452c2b91d34278a4839359a4ed195e",
+    "request_id": "3e0fb47415c244e790b787f4e2ad72ca"
   }
 ]

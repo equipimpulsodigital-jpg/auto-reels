@@ -1,10 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-05T13:57:29+00:00",
+  "last_published": "2026-12-06T02:06:19+00:00",
   "scheduled": [
-    "2026-12-03T16:10:00+01:00",
-    "2026-12-03T18:11:00+01:00",
-    "2026-12-03T21:10:00+01:00",
     "2026-12-04T10:12:00+01:00",
     "2026-12-04T12:00:00+01:00",
     "2026-12-04T16:06:00+01:00",
@@ -20,9 +17,13 @@
     "2026-12-06T16:08:00+01:00",
     "2026-12-06T18:12:00+01:00",
     "2026-12-06T21:02:00+01:00",
-    "2026-12-07T09:59:00+01:00"
+    "2026-12-07T09:59:00+01:00",
+    "2026-12-07T11:52:00+01:00",
+    "2026-12-07T15:53:00+01:00",
+    "2026-12-07T17:56:00+01:00",
+    "2026-12-07T21:09:00+01:00"
   ],
-  "since_recycle": 75,
+  "since_recycle": 79,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -39,10 +40,27 @@
       "post_id": "sHsZoyO-O3Q",
       "monitor_id": "jboix14@gmail.com_ysiciencia_79d892bb25b9db4d",
       "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "¿Y si te quitaran medio cerebro?",
+      "platform": "tiktok",
+      "post_id": "7714999230376578343",
+      "monitor_id": "jboix14@gmail.com_ysiciencia_a0ae80c956d043bb",
+      "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "¿Y si te quitaran medio cerebro?",
+      "platform": "youtube",
+      "post_id": "4kHLykcdnkc",
+      "monitor_id": "jboix14@gmail.com_ysiciencia_04c1948fbdfc0ac5",
+      "ok": true
     }
   ],
   "carousels": [
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ]
 }
