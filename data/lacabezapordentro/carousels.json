@@ -33,7 +33,27 @@
       }
     ],
     "job_id": "8ba776cf50d540a594db24ea93c59dcc",
-    "request_id": "b6a3cfb74ff34c1db8368ea15334199c"
+    "request_id": "b6a3cfb74ff34c1db8368ea15334199c",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 3.4,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-06",
@@ -70,5 +90,41 @@
     ],
     "job_id": "3709992083d642d3902bd907e7fa0064",
     "request_id": "46636485bd5d44c0baa6840e30f46de4"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07T13:30:00+01:00",
+    "topic": "6 sesgos que usan contigo en el súper y cómo esquivarlos",
+    "title": "6 trucos mentales que usa el súper para que gastes más",
+    "kicker": "Trucos del súper",
+    "subtitle": "Y cómo evitar cada uno la próxima vez que vayas a comprar",
+    "slides": [
+      {
+        "title": "La fruta en la entrada",
+        "text": "Colores y frescura te ponen de buen humor nada más entrar, y con buen humor gastas más. Truco: llega con una lista y no te desvíes."
+      },
+      {
+        "title": "Lo básico, al fondo",
+        "text": "Leche, pan y huevos suelen estar lejos para que recorras pasillos y caigas en caprichos. Ve directo a lo que necesitas."
+      },
+      {
+        "title": "El precio que acaba en 9",
+        "text": "4,99 € parece mucho menos que 5 € porque leemos el primer dígito. Es el efecto del dígito izquierdo. Redondea siempre hacia arriba."
+      },
+      {
+        "title": "La trampa del anclaje",
+        "text": "Un «antes 8 €, ahora 5 €» hace que 5 € parezca un chollo. Ignora el precio tachado y pregúntate: ¿lo pagaría sin la oferta?"
+      },
+      {
+        "title": "A la altura de tus ojos",
+        "text": "Lo más caro suele ir a la altura de la vista. Mira arriba y abajo: ahí suelen estar las marcas más baratas."
+      },
+      {
+        "title": "El hambre decide por ti",
+        "text": "Comprar con hambre hace que llenes más el carro, sobre todo de comida rápida. El mejor truco de todos: come algo antes de ir."
+      }
+    ],
+    "job_id": "6f78cb94eea04faea2e85908af30506c",
+    "request_id": "cfb29cc623354367b18bf23aca7bf315"
   }
 ]
