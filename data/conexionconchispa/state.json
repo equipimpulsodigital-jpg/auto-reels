@@ -1,11 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-05T13:57:58+00:00",
+  "last_published": "2026-12-06T02:49:06+00:00",
   "scheduled": [
-    "2026-12-03T15:52:00+01:00",
-    "2026-12-03T18:01:00+01:00",
-    "2026-12-03T20:02:00+01:00",
-    "2026-12-03T21:44:00+01:00",
     "2026-12-04T09:22:00+01:00",
     "2026-12-04T11:42:00+01:00",
     "2026-12-04T13:54:00+01:00",
@@ -27,9 +23,15 @@
     "2026-12-06T18:08:00+01:00",
     "2026-12-06T19:54:00+01:00",
     "2026-12-06T21:42:00+01:00",
-    "2026-12-07T09:23:00+01:00"
+    "2026-12-07T09:23:00+01:00",
+    "2026-12-07T11:45:00+01:00",
+    "2026-12-07T14:00:00+01:00",
+    "2026-12-07T16:12:00+01:00",
+    "2026-12-07T18:07:00+01:00",
+    "2026-12-07T20:02:00+01:00",
+    "2026-12-07T21:40:00+01:00"
   ],
-  "since_recycle": 105,
+  "since_recycle": 0,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -46,10 +48,27 @@
       "post_id": "-jqxYGfH0ho",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_024251cd2f450e3d",
       "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "El paso atrás que responde por ella",
+      "platform": "tiktok",
+      "post_id": "7714654928203009294",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_0acd524c93b03b0e",
+      "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "El paso atrás que responde por ella",
+      "platform": "youtube",
+      "post_id": "9Y6d1BwOIqQ",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_7b1b833f9fc8f9fd",
+      "ok": true
     }
   ],
   "carousels": [
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ]
 }

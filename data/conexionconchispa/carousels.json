@@ -33,7 +33,26 @@
       }
     ],
     "job_id": "75c4b02cc3af44d2a40034669b2c644e",
-    "request_id": "7fef6db0a03e4dcfad55ccc65e936abd"
+    "request_id": "7fef6db0a03e4dcfad55ccc65e936abd",
+    "stats": {
+      "instagram": {
+        "views": 6,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-06",
@@ -70,5 +89,41 @@
     ],
     "job_id": "da7ba054953040a2b4df154639d1611e",
     "request_id": "8251219ff666409ab8a4874d727eae82"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07T13:30:00+01:00",
+    "topic": "Red flags que se ven en la primera cita: 6 señales para irte a tiempo",
+    "title": "6 red flags que ya se ven en la primera cita",
+    "kicker": "Ojo al dato",
+    "subtitle": "Si ves la última, no esperes a la segunda cita. Desliza.",
+    "slides": [
+      {
+        "title": "Trata mal al camarero",
+        "text": "Cómo habla a quien le sirve es cómo te hablará a ti cuando pase la novedad. Fíjate si da las gracias, si es impaciente o borde."
+      },
+      {
+        "title": "Solo habla de sí mismo",
+        "text": "Si al acabar la cita no te ha hecho ni una pregunta, no es timidez. Una buena conversación va y viene; un monólogo no es conexión."
+      },
+      {
+        "title": "Todas sus ex están locas",
+        "text": "Si todas las historias acaban con «ella estaba fatal», el patrón común es él (o ella). Busca a alguien capaz de reconocer su parte."
+      },
+      {
+        "title": "Pegado al móvil toda la cita",
+        "text": "Mirar una notificación es normal. Contestar mensajes mientras hablas es decirte que no eres prioridad ni durante una hora."
+      },
+      {
+        "title": "No respeta un no pequeño",
+        "text": "Dices que no quieres otra copa y insiste. Parece una tontería, pero si ignora los noes pequeños, ignorará los grandes."
+      },
+      {
+        "title": "Te hace sentir pequeña",
+        "text": "La peor y la más sutil: bromas que escuecen, comentarios sobre tu cuerpo o tu trabajo. Si sales con peor autoestima que al entrar, ya tienes la respuesta."
+      }
+    ],
+    "job_id": "2e4e76a3c96d4651b2f636a10627b93a",
+    "request_id": "9f0c1a1161ee4f408fa530fe16e1f6b9"
   }
 ]
