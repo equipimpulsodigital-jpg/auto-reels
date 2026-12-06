@@ -96,10 +96,10 @@
   "latest": {
     "instagram": {
       "followers": 6,
-      "reach": 36119,
-      "views": 45817,
-      "impressions": 45817,
-      "profileViews": 556
+      "reach": 40457,
+      "views": 52175,
+      "impressions": 52175,
+      "profileViews": 593
     },
     "youtube": {
       "followers": 34,
@@ -109,9 +109,9 @@
     },
     "tiktok": {
       "followers": 1,
-      "reach": 888,
-      "impressions": 1375,
-      "profileViews": 12
+      "reach": 473,
+      "impressions": 849,
+      "profileViews": 13
     }
   }
 }
