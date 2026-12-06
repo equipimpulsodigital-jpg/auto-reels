@@ -44,10 +44,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
+        "avg_watch_s": 1.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
