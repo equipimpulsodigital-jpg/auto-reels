@@ -1,10 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-05T14:01:33+00:00",
+  "last_published": "2026-12-06T02:08:01+00:00",
   "scheduled": [
-    "2026-12-03T15:58:00+01:00",
-    "2026-12-03T18:11:00+01:00",
-    "2026-12-03T21:11:00+01:00",
     "2026-12-04T09:58:00+01:00",
     "2026-12-04T11:55:00+01:00",
     "2026-12-04T15:57:00+01:00",
@@ -20,9 +17,13 @@
     "2026-12-06T15:56:00+01:00",
     "2026-12-06T17:54:00+01:00",
     "2026-12-06T20:58:00+01:00",
-    "2026-12-07T10:04:00+01:00"
+    "2026-12-07T10:04:00+01:00",
+    "2026-12-07T12:06:00+01:00",
+    "2026-12-07T15:56:00+01:00",
+    "2026-12-07T17:57:00+01:00",
+    "2026-12-07T21:03:00+01:00"
   ],
-  "since_recycle": 75,
+  "since_recycle": 3,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -39,10 +40,27 @@
       "post_id": "QNI0djXANqU",
       "monitor_id": "jboix14@gmail.com_elanecdotario_3f86b91c9d2e1cfe",
       "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "El manuscrito Voynich: el libro que nadie puede leer",
+      "platform": "tiktok",
+      "post_id": "7715172941603867937",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_8656ec8cf5f67c46",
+      "ok": true
+    },
+    {
+      "date": "2026-12-06",
+      "title": "El manuscrito Voynich: el libro que nadie puede leer",
+      "platform": "youtube",
+      "post_id": "y-D_LhS1Jlg",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_254ae2cb2e2bec0b",
+      "ok": true
     }
   ],
   "carousels": [
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ]
 }

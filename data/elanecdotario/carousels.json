@@ -37,7 +37,27 @@
       }
     ],
     "job_id": "9cf33a27f0cf4ba7809f9eea9761b12c",
-    "request_id": "51577c3a5f3b4d17982a67ff93b6d370"
+    "request_id": "51577c3a5f3b4d17982a67ff93b6d370",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 11.1,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-06",
@@ -78,5 +98,45 @@
     ],
     "job_id": "e3fda7027e9249caa8f299f144a555d6",
     "request_id": "70629028635a4181a30f68253224628a"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "2026-12-07T13:30:00+01:00",
+    "topic": "El hombre de Somerton (caso Tamam Shud, 1948) explicado en 6 claves",
+    "title": "El hombre de Somerton: el caso Tamam Shud en 6 claves",
+    "kicker": "Caso real",
+    "subtitle": "Un muerto sin nombre, un código sin descifrar y una nota escondida en un bolsillo secreto",
+    "slides": [
+      {
+        "title": "Un cadáver en la playa",
+        "text": "1 de diciembre de 1948, playa de Somerton, Adelaida (Australia). Aparece un hombre muerto, bien vestido, apoyado en el muro. Nadie sabe quién es."
+      },
+      {
+        "title": "Ropa sin etiquetas",
+        "text": "Le habían quitado las etiquetas de casi toda la ropa. No llevaba cartera ni documentos. La autopsia no encontró una causa de muerte clara; se sospechó de veneno."
+      },
+      {
+        "title": "La maleta de la estación",
+        "text": "En enero de 1949 aparece en la estación de Adelaida una maleta suya. Dentro, más ropa también sin etiquetas. Quien fuera, no quería ser identificado."
+      },
+      {
+        "title": "Dos palabras en un bolsillo",
+        "text": "En un bolsillo secreto del pantalón había un papelito: «Tamám Shud», «se acabó» en persa. Era la última página arrancada de un ejemplar del Rubaiyat de Omar Jayam."
+      },
+      {
+        "title": "El libro y el código",
+        "text": "Alguien entregó el libro: lo había encontrado en su coche. Detrás había letras a lápiz, un código que nadie ha descifrado, y el teléfono de una enfermera que dijo no conocerle."
+      },
+      {
+        "title": "Por fin, un nombre",
+        "text": "En 2022, tras exhumar el cuerpo, el investigador Derek Abbott y la genetista Colleen Fitzpatrick lo identificaron por ADN: Carl Webb, ingeniero eléctrico de Melbourne nacido en 1905."
+      },
+      {
+        "title": "Lo que sigue sin explicación",
+        "text": "Sabemos quién era, pero no cómo murió ni por qué fue a Adelaida. El código sigue sin resolverse. Y la nota decía lo mismo que el caso: «se acabó»."
+      }
+    ],
+    "job_id": "93e10c7ae4cb480981c9adc35addfa74",
+    "request_id": "1faa142c467f4165a2968395f6cfbb23"
   }
 ]
