@@ -2,9 +2,6 @@
   "queue": [],
   "last_published": "2026-12-06T02:13:37+00:00",
   "scheduled": [
-    "2026-12-04T16:04:00+01:00",
-    "2026-12-04T18:03:00+01:00",
-    "2026-12-04T20:52:00+01:00",
     "2026-12-05T10:05:00+01:00",
     "2026-12-05T12:10:00+01:00",
     "2026-12-05T16:04:00+01:00",
@@ -53,6 +50,22 @@
       "platform": "youtube",
       "post_id": "dALJcQmdyTA",
       "monitor_id": "jboix14@gmail.com_bien_contadas_0641d3618afc16d8",
+      "ok": true
+    },
+    {
+      "date": "2026-12-07",
+      "title": "La cuna vacía que unió España",
+      "platform": "tiktok",
+      "post_id": "7715464907696688417",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_f29e97e32545639d",
+      "ok": true
+    },
+    {
+      "date": "2026-12-07",
+      "title": "La cuna vacía que unió España",
+      "platform": "youtube",
+      "post_id": "INos1OMa9A4",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_c262e2aab377c976",
       "ok": true
     }
   ],
