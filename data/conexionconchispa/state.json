@@ -2,10 +2,6 @@
   "queue": [],
   "last_published": "2026-12-06T02:49:06+00:00",
   "scheduled": [
-    "2026-12-04T16:09:00+01:00",
-    "2026-12-04T17:52:00+01:00",
-    "2026-12-04T20:10:00+01:00",
-    "2026-12-04T21:47:00+01:00",
     "2026-12-05T09:38:00+01:00",
     "2026-12-05T11:56:00+01:00",
     "2026-12-05T14:09:00+01:00",
@@ -60,6 +56,22 @@
       "platform": "youtube",
       "post_id": "9Y6d1BwOIqQ",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_7b1b833f9fc8f9fd",
+      "ok": true
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Amigos con derecho a roce: un año después",
+      "platform": "tiktok",
+      "post_id": "7715155091728223501",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_de11b336cfc46b6d",
+      "ok": true
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Amigos con derecho a roce: un año después",
+      "platform": "youtube",
+      "post_id": "vU9qYSJPHGI",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_0fdcd057fbc42ccb",
       "ok": true
     }
   ],
