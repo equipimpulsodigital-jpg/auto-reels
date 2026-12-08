@@ -92,7 +92,7 @@
     "request_id": "8251219ff666409ab8a4874d727eae82",
     "stats": {
       "instagram": {
-        "views": 4,
+        "views": 6,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -155,10 +155,11 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
+        "avg_watch_s": 0.7,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
