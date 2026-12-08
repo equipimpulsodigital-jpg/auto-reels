@@ -2,8 +2,6 @@
   "queue": [],
   "last_published": "2026-12-06T07:44:31+00:00",
   "scheduled": [
-    "2026-12-05T18:04:00+01:00",
-    "2026-12-05T21:04:00+01:00",
     "2026-12-06T09:57:00+01:00",
     "2026-12-06T12:00:00+01:00",
     "2026-12-06T15:54:00+01:00",
@@ -59,6 +57,22 @@
       "platform": "youtube",
       "post_id": "15bZM_sNEoY",
       "monitor_id": "jboix14@gmail.com_lacabezapordentro_d5f53fb3d729c1b4",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Por qué te ves fatal en las fotos (y bien en el espejo)",
+      "platform": "tiktok",
+      "post_id": "7716238655005691150",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_67af3e31a510654a",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Por qué te ves fatal en las fotos (y bien en el espejo)",
+      "platform": "youtube",
+      "post_id": "mJQm8WERCyc",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_6c5a352fe948b644",
       "ok": true
     }
   ],
