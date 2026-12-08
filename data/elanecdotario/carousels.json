@@ -115,7 +115,7 @@
         "avg_watch_s": 7.9,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -157,6 +157,26 @@
       }
     ],
     "job_id": "93e10c7ae4cb480981c9adc35addfa74",
-    "request_id": "1faa142c467f4165a2968395f6cfbb23"
+    "request_id": "1faa142c467f4165a2968395f6cfbb23",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 0.8,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   }
 ]

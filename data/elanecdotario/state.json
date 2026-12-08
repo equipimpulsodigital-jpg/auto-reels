@@ -2,8 +2,6 @@
   "queue": [],
   "last_published": "2026-12-06T02:08:01+00:00",
   "scheduled": [
-    "2026-12-05T18:02:00+01:00",
-    "2026-12-05T20:57:00+01:00",
     "2026-12-06T10:01:00+01:00",
     "2026-12-06T11:58:00+01:00",
     "2026-12-06T15:56:00+01:00",
@@ -63,6 +61,22 @@
       "platform": "youtube",
       "post_id": "0tHtDEDQx-k",
       "monitor_id": "jboix14@gmail.com_elanecdotario_e20a54ebdbc80db2",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Travis Walton: la historia real de «Fuego en el cielo»",
+      "platform": "tiktok",
+      "post_id": "7716576099488075041",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_01776494669726a4",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Travis Walton: la historia real de «Fuego en el cielo»",
+      "platform": "youtube",
+      "post_id": "7F2yaVMc-LU",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_5f8428e11ee069fe",
       "ok": true
     }
   ],
