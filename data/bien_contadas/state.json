@@ -2,8 +2,6 @@
   "queue": [],
   "last_published": "2026-12-06T02:13:37+00:00",
   "scheduled": [
-    "2026-12-05T17:56:00+01:00",
-    "2026-12-05T21:08:00+01:00",
     "2026-12-06T10:12:00+01:00",
     "2026-12-06T12:09:00+01:00",
     "2026-12-06T15:55:00+01:00",
@@ -63,6 +61,22 @@
       "platform": "youtube",
       "post_id": "INos1OMa9A4",
       "monitor_id": "jboix14@gmail.com_bien_contadas_c262e2aab377c976",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hildegart: la hija perfecta que su madre destruyó",
+      "platform": "tiktok",
+      "post_id": "7715374176818777377",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_9e243256505b3ac1",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hildegart: la hija perfecta que su madre destruyó",
+      "platform": "youtube",
+      "post_id": "dRKFdTrUvoM",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_43e4160fecbc862a",
       "ok": true
     }
   ],
