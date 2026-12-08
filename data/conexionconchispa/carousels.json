@@ -51,7 +51,7 @@
         "avg_watch_s": 1.9,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 2
       }
     }
   },
@@ -144,6 +144,25 @@
       }
     ],
     "job_id": "2e4e76a3c96d4651b2f636a10627b93a",
-    "request_id": "9f0c1a1161ee4f408fa530fe16e1f6b9"
+    "request_id": "9f0c1a1161ee4f408fa530fe16e1f6b9",
+    "stats": {
+      "instagram": {
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 2
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   }
 ]

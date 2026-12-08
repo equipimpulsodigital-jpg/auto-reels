@@ -2,9 +2,6 @@
   "queue": [],
   "last_published": "2026-12-06T02:49:06+00:00",
   "scheduled": [
-    "2026-12-05T18:03:00+01:00",
-    "2026-12-05T20:05:00+01:00",
-    "2026-12-05T21:50:00+01:00",
     "2026-12-06T09:35:00+01:00",
     "2026-12-06T11:44:00+01:00",
     "2026-12-06T14:07:00+01:00",
@@ -68,6 +65,22 @@
       "platform": "youtube",
       "post_id": "vU9qYSJPHGI",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_0fdcd057fbc42ccb",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Adónde te mira: amor o deseo",
+      "platform": "tiktok",
+      "post_id": "7715897976987733262",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_c42dfaab937a3d05",
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Adónde te mira: amor o deseo",
+      "platform": "youtube",
+      "post_id": "FGKQCOYf2cY",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_523c997672ab1991",
       "ok": true
     }
   ],
