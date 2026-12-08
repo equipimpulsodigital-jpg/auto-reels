@@ -147,6 +147,26 @@
       }
     ],
     "job_id": "03452c2b91d34278a4839359a4ed195e",
-    "request_id": "3e0fb47415c244e790b787f4e2ad72ca"
+    "request_id": "3e0fb47415c244e790b787f4e2ad72ca",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 18,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 5.8,
+        "finish_pct": 5.3,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   }
 ]
