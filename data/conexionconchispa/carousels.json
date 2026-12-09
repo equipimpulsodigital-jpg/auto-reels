@@ -100,7 +100,7 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -148,19 +148,19 @@
     "request_id": "9f0c1a1161ee4f408fa530fe16e1f6b9",
     "stats": {
       "instagram": {
-        "views": 4,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 2
+        "reach": 3
       },
       "tiktok": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 0.9,
+        "avg_watch_s": 1.1,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
