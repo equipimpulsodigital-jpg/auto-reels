@@ -1467,7 +1467,7 @@
             "reach": 398
           },
           "youtube": {
-            "views": 1042,
+            "views": 1044,
             "likes": 20,
             "comments": 1,
             "shares": 0,
@@ -1489,11 +1489,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2244,
+      "views": 2246,
       "likes": 70,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1042,
+      "youtube_views": 1044,
       "updated": "2026-12-11",
       "avg_watch_s": 13.2,
       "skip_pct": 34.4,
@@ -3875,7 +3875,7 @@
             "likes": 6,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 4.8,
+            "avg_watch_s": 4.7,
             "finish_pct": 3.1,
             "new_followers": 1,
             "reach": 191
@@ -3993,8 +3993,8 @@
             "likes": 21,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 7.3,
-            "finish_pct": 6.7,
+            "avg_watch_s": 7.0,
+            "finish_pct": 6.8,
             "new_followers": 0,
             "reach": 625
           }
@@ -4009,9 +4009,9 @@
       "shares": 1,
       "youtube_views": 275,
       "updated": "2026-12-11",
-      "avg_watch_s": 12.2,
+      "avg_watch_s": 12.1,
       "skip_pct": 25.9,
-      "finish_pct": 6.7,
+      "finish_pct": 6.8,
       "new_followers": 0
     }
   },
@@ -4054,7 +4054,7 @@
             "likes": 6,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.6,
+            "avg_watch_s": 5.5,
             "finish_pct": 3.1,
             "new_followers": 0,
             "reach": 202
@@ -4121,7 +4121,7 @@
             "likes": 8,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 4.7,
+            "avg_watch_s": 4.5,
             "finish_pct": 2.7,
             "new_followers": 0,
             "reach": 569
@@ -4138,7 +4138,7 @@
       "youtube_views": 997,
       "updated": "2026-12-11",
       "skip_pct": 13.0,
-      "avg_watch_s": 8.3,
+      "avg_watch_s": 8.2,
       "view_pct": 33.5,
       "finish_pct": 2.7,
       "new_followers": 0
@@ -4183,7 +4183,7 @@
             "likes": 13,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 4.8,
+            "avg_watch_s": 4.6,
             "finish_pct": 4.0,
             "new_followers": 0,
             "reach": 622
@@ -4199,7 +4199,7 @@
       "shares": 0,
       "youtube_views": 1029,
       "updated": "2026-12-11",
-      "avg_watch_s": 11.6,
+      "avg_watch_s": 11.5,
       "skip_pct": 34.5,
       "view_pct": 51.6,
       "finish_pct": 4.0,
