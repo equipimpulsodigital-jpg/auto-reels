@@ -44,12 +44,12 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 2.1,
-        "finish_pct": 0.0,
+        "avg_watch_s": 20.0,
+        "finish_pct": 16.7,
         "new_followers": 0,
         "reach": 5
       }
@@ -156,7 +156,7 @@
         "reach": 3
       },
       "tiktok": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
