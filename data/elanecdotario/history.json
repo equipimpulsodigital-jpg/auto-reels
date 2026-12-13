@@ -1500,7 +1500,13 @@
       "view_pct": 41.9,
       "finish_pct": 5.0,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Sus gritos están grabados en cuarenta y dos cintas. Todavía existen."
+    ]
   },
   {
     "date": "2026-11-24",
@@ -5597,6 +5603,157 @@
       "skip_pct": 39.3,
       "finish_pct": 2.2,
       "new_followers": 0
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 90,
+    "format": "caso_famoso",
+    "topic": "Casa Winchester (San José, 1886-1922): leyenda del médium y los muertos por los rifles, puertas al vacío y escaleras al techo, el terremoto de 1906, la biógrafa que lo desmonta y la apertura de pago en 1923; película «Winchester» (2018)",
+    "series_title": "La casa Winchester: la historia real de la casa que construyeron los espíritus",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T12:09:00+01:00",
+        "request_id": "5e654419fabd46d2aa8119cbdfff4640",
+        "job_id": "a24917d2146541dc8cef552daa937c84",
+        "failed": [],
+        "at": "2026-12-13T09:33:04+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T13:09:00+01:00",
+            "job_id": "199876f91476426f86b03a5e71442a54",
+            "request_id": "2461950314a445ec9dca153608794e87"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "format": "caso_famoso",
+    "topic": "Anneliese Michel (1976), la historia real de «El exorcismo de Emily Rose»: 67 exorcismos, muerte por desnutrición y condena a padres y sacerdotes",
+    "series_title": "La chica real de El exorcismo de Emily Rose",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T16:07:00+01:00",
+        "request_id": "aef9ee5409474a318007f9fc9c657d4c",
+        "job_id": "fa4cbf4c66db4520936c9df6e3928b27",
+        "failed": [],
+        "at": "2026-12-13T09:48:56+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T17:07:00+01:00",
+            "job_id": "3296b1d3619f496b9e7df7f15c4b414e",
+            "request_id": "c68212a6268b4ff0874b2ecc5cd5b7fb"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-24",
+    "book": null,
+    "number": 91
+  },
+  {
+    "date": "2026-12-13",
+    "number": 92,
+    "format": "caso_famoso",
+    "topic": "La Bestia del Gévaudan (1764-1767): el lobo de Antoine exhibido en Versalles, el regreso de los ataques, la bestia abatida por Jean Chastel y su cadáver enterrado podrido sin identificar",
+    "series_title": "La Bestia del Gévaudan: la historia real de «El pacto de los lobos»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T17:58:00+01:00",
+        "request_id": "9ebad63333814aa1abf4330e7b78c738",
+        "job_id": "68b2a74b3e3f43678b72598eda5b8a21",
+        "failed": [],
+        "at": "2026-12-13T10:03:18+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T18:58:00+01:00",
+            "job_id": "d1b1ac2bc88a417583bfd8a1ef78eca1",
+            "request_id": "73030534f69c4df8a9f3583d45731ac7"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 93,
+    "format": "enigma",
+    "topic": "La encefalitis letárgica (1917-1927) y los pacientes congelados que Oliver Sacks despertó con L-dopa en 1969, historia real de «Despertares»; causa aún desconocida",
+    "series_title": "Despertares: la epidemia que congeló a miles de personas",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T20:55:00+01:00",
+        "request_id": "fc7c2208059c45dfa2a2249a552b9c64",
+        "job_id": "f2b9db90ad78493d8650a311f084c546",
+        "failed": [],
+        "at": "2026-12-13T10:20:40+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T21:55:00+01:00",
+            "job_id": "0c88eff6d7a04f25801f8e6fa1382212",
+            "request_id": "1bc8cdd4a16e4db9bfe8f90ce394bf39"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Despertares",
+      "author": "Oliver Sacks",
+      "pitch": "El propio médico cuenta, paciente a paciente, el verano en que los congelados volvieron a moverse.",
+      "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 94,
+    "format": "caso_con_giro",
+    "topic": "Martin Guerre (1556-1560): el impostor Arnaud du Tilh vive tres años con Bertrande y el auténtico marido aparece en pleno juicio con una pierna de madera",
+    "series_title": "Martin Guerre: el marido que no era él",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T10:11:00+01:00",
+        "request_id": "a183727f0ed045c28836553875844cb8",
+        "job_id": "9ef7e0177e7a4a74804e47a81fa3f6a9",
+        "failed": [],
+        "at": "2026-12-13T10:35:34+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T11:11:00+01:00",
+            "job_id": "b86f288d6ef443ad8a686b26efc7f158",
+            "request_id": "18aeff8510fe4316bd6a757e07c3cfb8"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "El regreso de Martin Guerre",
+      "author": "Natalie Zemon Davis",
+      "pitch": "La historiadora que reconstruyó el caso con los papeles del juicio y una pregunta: ¿ella lo sabía?",
+      "looked_up": true
     }
   }
 ]

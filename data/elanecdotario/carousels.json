@@ -178,5 +178,45 @@
         "reach": 1
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13T13:30:00+01:00",
+    "topic": "Cómo se descifró en 2020 el cifrado Z340 del Asesino del Zodiaco, paso a paso",
+    "title": "El código del Zodiaco: cómo se descifró tras 51 años",
+    "kicker": "Caso resuelto a medias",
+    "subtitle": "340 símbolos que nadie entendía. Tres aficionados lo lograron. Desliza.",
+    "slides": [
+      {
+        "title": "Un asesino que escribía a la prensa",
+        "text": "California, finales de los 60. Un asesino se hace llamar el Zodiaco y envía cartas y mensajes cifrados a los periódicos de San Francisco."
+      },
+      {
+        "title": "El primer código cayó en días",
+        "text": "Su cifrado de 408 símbolos, de 1969, lo resolvió en pocos días un matrimonio de Salinas, Donald y Bettye Harden. Era una sustitución: cada símbolo, una letra."
+      },
+      {
+        "title": "El segundo resistió medio siglo",
+        "text": "En noviembre de 1969 llegó al San Francisco Chronicle otro de 340 símbolos. El mismo método no funcionaba. Durante 51 años nadie logró leerlo."
+      },
+      {
+        "title": "Tres aficionados, tres países",
+        "text": "David Oranchak (EE. UU.), el matemático Sam Blake (Australia) y el programador Jarl Van Eycke (Bélgica) unieron fuerzas con software de descifrado y miles de pruebas."
+      },
+      {
+        "title": "El truco: leerlo en diagonal",
+        "text": "Además de sustituir letras, el texto estaba desordenado: había que leerlo en diagonal, por bloques. Probaron cientos de miles de lecturas hasta que salieron frases con sentido."
+      },
+      {
+        "title": "Lo que decía el mensaje",
+        "text": "Diciembre de 2020: «Espero que os divirtáis intentando atraparme». Decía no temer a la cámara de gas porque le mandaría antes al «paraíso». El FBI confirmó la solución."
+      },
+      {
+        "title": "Lo que sigue sin respuesta",
+        "text": "El mensaje no revela su nombre. El Zodiaco nunca fue identificado oficialmente y aún quedan cifrados suyos sin resolver, como el Z13, que diría su nombre."
+      }
+    ],
+    "job_id": "6b3b9bb85382444cb147dcf959aec02a",
+    "request_id": "11ce8055cba94643bab1c2f0cf99c74a"
   }
 ]
