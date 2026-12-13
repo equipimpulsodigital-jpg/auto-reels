@@ -1,6 +1,6 @@
 {
   "queue": [],
-  "last_published": "2026-12-13T17:04:20+00:00",
+  "last_published": "2026-12-13T19:59:18+00:00",
   "scheduled": [
     "2026-12-13T11:58:00+01:00",
     "2026-12-13T15:57:00+01:00",
@@ -9,9 +9,10 @@
     "2026-12-14T10:10:00+01:00",
     "2026-12-14T11:59:00+01:00",
     "2026-12-14T16:05:00+01:00",
-    "2026-12-14T18:10:00+01:00"
+    "2026-12-14T18:10:00+01:00",
+    "2026-12-14T20:57:00+01:00"
   ],
-  "since_recycle": 0,
+  "since_recycle": 1,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -108,6 +109,22 @@
       "post_id": "72DQzQKVZ90",
       "monitor_id": null,
       "ok": false
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Laura Matamoros: ¿influencer peor que oficina?",
+      "platform": "tiktok",
+      "post_id": "7718740721624222989",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_11c939d4782fb00a",
+      "ok": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Laura Matamoros: ¿influencer peor que oficina?",
+      "platform": "youtube",
+      "post_id": "TWB3gpEGT1A",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_6b2fc02c39c5a205",
+      "ok": true
     }
   ],
   "carousels": [
