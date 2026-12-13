@@ -36,15 +36,15 @@
     "request_id": "7fef6db0a03e4dcfad55ccc65e936abd",
     "stats": {
       "instagram": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 2
+        "reach": 3
       },
       "tiktok": {
-        "views": 10,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -92,12 +92,12 @@
     "request_id": "8251219ff666409ab8a4874d727eae82",
     "stats": {
       "instagram": {
-        "views": 7,
+        "views": 8,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 1
+        "reach": 2
       },
       "tiktok": {
         "views": 14,
@@ -148,12 +148,12 @@
     "request_id": "9f0c1a1161ee4f408fa530fe16e1f6b9",
     "stats": {
       "instagram": {
-        "views": 7,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 3
+        "reach": 4
       },
       "tiktok": {
         "views": 6,
@@ -202,5 +202,41 @@
     ],
     "job_id": "f0e2957d3fd346ff9fe46b88ee0eaec6",
     "request_id": "f81854524f8d45b08efeac9a49aeb97d"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14T13:30:00+01:00",
+    "topic": "6 preguntas para la cita que funcionan mejor que «¿a qué te dedicas?»",
+    "title": "6 preguntas mejores que «¿a qué te dedicas?»",
+    "kicker": "Cópialas",
+    "subtitle": "Para que tu próxima cita no parezca una entrevista de trabajo",
+    "slides": [
+      {
+        "title": "«¿Qué te ha alegrado esta semana?»",
+        "text": "Rompe el piloto automático. En vez de un currículum, te cuenta algo que le hace ilusión, y eso se contagia a la mesa."
+      },
+      {
+        "title": "«¿En qué te pierdes sin mirar el reloj?»",
+        "text": "Así descubres su pasión real, no su cargo. Y si coincide con algo tuyo, ya tenéis plan para la segunda cita."
+      },
+      {
+        "title": "«¿Cuál es tu plan perfecto de domingo?»",
+        "text": "Fácil de contestar y dice muchísimo: si es de sofá o de monte, de madrugar o de brunch. Compatibilidad sin preguntarlo."
+      },
+      {
+        "title": "«¿Qué opinión tuya sorprende a la gente?»",
+        "text": "Da pie a debatir con humor. Un pequeño desacuerdo bien llevado crea más chispa que asentir a todo."
+      },
+      {
+        "title": "«¿Qué te dijo tu yo de 15 años?»",
+        "text": "Saca anécdotas, risas y un punto de confianza. Cuenta tú también la tuya: abrirse de forma recíproca acerca de verdad."
+      },
+      {
+        "title": "El truco: pregunta lo siguiente",
+        "text": "La mejor pregunta es la de seguimiento: «¿y cómo fue eso?». Un estudio de Harvard (Huang, 2017) vio que preguntar así hace que caigas mejor."
+      }
+    ],
+    "job_id": "0cabce3bbca64fe9817bc67f1b94715c",
+    "request_id": "c2448f0fef824e7dbd6d96320cb494c8"
   }
 ]
