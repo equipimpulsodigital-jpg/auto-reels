@@ -1,6 +1,6 @@
 {
   "queue": [],
-  "last_published": "2026-12-13T17:08:43+00:00",
+  "last_published": "2026-12-13T19:46:51+00:00",
   "scheduled": [
     "2026-12-13T11:58:00+01:00",
     "2026-12-13T16:01:00+01:00",
@@ -12,9 +12,10 @@
     "2026-12-14T17:56:00+01:00",
     "2026-12-14T21:03:00+01:00",
     "2026-12-15T09:52:00+01:00",
-    "2026-12-15T12:03:00+01:00"
+    "2026-12-15T12:03:00+01:00",
+    "2026-12-15T15:53:00+01:00"
   ],
-  "since_recycle": 4,
+  "since_recycle": 0,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -126,6 +127,22 @@
       "platform": "youtube",
       "post_id": "1hFLOp0wYRc",
       "monitor_id": "jboix14@gmail.com_bien_contadas_3d8a88fb84f0a199",
+      "ok": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Eleno de Céspedes: el cirujano que la Inquisición no supo clasificar",
+      "platform": "tiktok",
+      "post_id": "7718741264740388135",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_e2de4a5bdefcf3db",
+      "ok": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Eleno de Céspedes: el cirujano que la Inquisición no supo clasificar",
+      "platform": "youtube",
+      "post_id": "pXYOhY2jXNw",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_7e47a9aa8e2872d9",
       "ok": true
     }
   ],
