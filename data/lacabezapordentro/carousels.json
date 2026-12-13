@@ -202,5 +202,45 @@
     ],
     "job_id": "bb704fb18a3f4f12be90810df9f48b93",
     "request_id": "f700acdf6b934687874377d1a09b2cb1"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14T13:30:00+01:00",
+    "topic": "Por qué no cumples tus propósitos de Año Nuevo y 6 trucos que sí funcionan",
+    "title": "6 trucos para cumplir tus propósitos de Año Nuevo",
+    "kicker": "Antes de enero",
+    "subtitle": "El problema no es tu fuerza de voluntad. Es cómo los planteas.",
+    "slides": [
+      {
+        "title": "Por qué fallan en febrero",
+        "text": "«Ser más sano» no es un plan, es un deseo. Tu cerebro no sabe qué hacer con eso el lunes por la mañana, así que no hace nada."
+      },
+      {
+        "title": "Cambia el deseo por una acción",
+        "text": "No «hacer deporte»: «caminar 20 minutos al salir del trabajo». Si no puedes verlo en tu agenda, todavía no es un propósito."
+      },
+      {
+        "title": "Usa la fórmula «si... entonces»",
+        "text": "«Si termino de cenar, entonces leo 10 páginas». Peter Gollwitzer estudió estas intenciones de implementación: atar el hábito a una situación lo hace más automático."
+      },
+      {
+        "title": "Empieza ridículamente pequeño",
+        "text": "Una flexión. Un minuto de meditación. Parece poco, pero lo difícil es empezar. Cuando el hábito ya existe, crecer es fácil."
+      },
+      {
+        "title": "Pégalo a algo que ya haces",
+        "text": "Después del café, estiras. Después de lavarte los dientes, apuntas un gasto. Lo que ya haces cada día sirve de recordatorio gratis."
+      },
+      {
+        "title": "Fallar un día no es fallar",
+        "text": "Saltarte un día no rompe el hábito. Lo que lo rompe es pensar «ya lo he estropeado» y dejarlo. Regla práctica: nunca falles dos veces seguidas."
+      },
+      {
+        "title": "El truco final: cambia tu identidad",
+        "text": "No digas «intento dejar de fumar», di «no fumo». Pensar en quién quieres ser, y no solo en qué quieres conseguir, hace que cada pequeña acción cuente como prueba."
+      }
+    ],
+    "job_id": "d94bc9de391c42679d21579c33101459",
+    "request_id": "1b5ede8c2bcd42a08d10de89dfa4fb22"
   }
 ]
