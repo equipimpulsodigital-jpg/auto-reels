@@ -528,7 +528,7 @@
             "view_pct": 50.9
           },
           "tiktok": {
-            "views": 218,
+            "views": 219,
             "likes": 3,
             "comments": 0,
             "shares": 0,
@@ -586,7 +586,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2455,
+      "views": 2456,
       "likes": 54,
       "comments": 0,
       "shares": 0,
@@ -1083,7 +1083,13 @@
       "view_pct": 43.4,
       "finish_pct": 5.2,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Lo único que oyó el piloto fue «OK». Y aceleró."
+    ]
   },
   {
     "date": "2026-11-22",
@@ -1373,7 +1379,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 124,
+            "views": 126,
             "likes": 5,
             "comments": 1,
             "shares": 0,
@@ -1394,7 +1400,7 @@
       "isbn": "9788469866184"
     },
     "stats": {
-      "views": 2582,
+      "views": 2584,
       "likes": 31,
       "comments": 3,
       "shares": 0,
@@ -1623,7 +1629,7 @@
             "reach": 1170
           },
           "youtube": {
-            "views": 535,
+            "views": 536,
             "likes": 11,
             "comments": 1,
             "shares": 0,
@@ -1645,11 +1651,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2091,
+      "views": 2092,
       "likes": 42,
       "comments": 3,
       "shares": 4,
-      "youtube_views": 535,
+      "youtube_views": 536,
       "updated": "2026-12-13",
       "avg_watch_s": 15.2,
       "skip_pct": 27.3,
@@ -1884,7 +1890,7 @@
             "view_pct": 52.3
           },
           "tiktok": {
-            "views": 76,
+            "views": 79,
             "likes": 2,
             "comments": 1,
             "shares": 0,
@@ -1898,7 +1904,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 913,
+      "views": 916,
       "likes": 17,
       "comments": 3,
       "shares": 0,
@@ -2328,7 +2334,7 @@
             "view_pct": 33.6
           },
           "tiktok": {
-            "views": 59,
+            "views": 60,
             "likes": 4,
             "comments": 1,
             "shares": 0,
@@ -2342,7 +2348,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 701,
+      "views": 702,
       "likes": 10,
       "comments": 3,
       "shares": 0,
@@ -2716,7 +2722,7 @@
             "view_pct": 43.3
           },
           "tiktok": {
-            "views": 84,
+            "views": 86,
             "likes": 3,
             "comments": 1,
             "shares": 0,
@@ -2730,7 +2736,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 2200,
+      "views": 2202,
       "likes": 21,
       "comments": 3,
       "shares": 0,
@@ -2907,7 +2913,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 66,
+            "views": 67,
             "likes": 8,
             "comments": 1,
             "shares": 0,
@@ -2921,7 +2927,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1427,
+      "views": 1428,
       "likes": 21,
       "comments": 3,
       "shares": 0,
@@ -3037,7 +3043,7 @@
             "view_pct": 43.2
           },
           "tiktok": {
-            "views": 73,
+            "views": 74,
             "likes": 8,
             "comments": 1,
             "shares": 0,
@@ -3056,7 +3062,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1177,
+      "views": 1178,
       "likes": 42,
       "comments": 3,
       "shares": 0,
@@ -3428,7 +3434,7 @@
             "reach": 1075
           },
           "youtube": {
-            "views": 299,
+            "views": 301,
             "likes": 3,
             "comments": 1,
             "shares": 0
@@ -3448,11 +3454,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1859,
+      "views": 1861,
       "likes": 38,
       "comments": 7,
       "shares": 0,
-      "youtube_views": 299,
+      "youtube_views": 301,
       "updated": "2026-12-13",
       "avg_watch_s": 12.0,
       "skip_pct": 25.5,
@@ -3493,7 +3499,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 356,
+            "views": 357,
             "likes": 14,
             "comments": 1,
             "shares": 0,
@@ -3507,7 +3513,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1024,
+      "views": 1025,
       "likes": 17,
       "comments": 3,
       "shares": 0,
@@ -3985,7 +3991,7 @@
             "reach": 103
           },
           "youtube": {
-            "views": 635,
+            "views": 637,
             "likes": 9,
             "comments": 1,
             "shares": 0,
@@ -4007,11 +4013,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 931,
+      "views": 933,
       "likes": 20,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 635,
+      "youtube_views": 637,
       "updated": "2026-12-13",
       "avg_watch_s": 11.2,
       "skip_pct": 24.5,
@@ -4299,17 +4305,17 @@
         "at": "2026-12-01T01:44:42+00:00",
         "stats": {
           "instagram": {
-            "views": 1529,
+            "views": 1532,
             "likes": 60,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 18.4,
             "skip_pct": 25.4,
             "saves": 6,
-            "reach": 1114
+            "reach": 1115
           },
           "youtube": {
-            "views": 1545,
+            "views": 1549,
             "likes": 27,
             "comments": 2,
             "shares": 1,
@@ -4336,11 +4342,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 3165,
+      "views": 3172,
       "likes": 88,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1545,
+      "youtube_views": 1549,
       "updated": "2026-12-13",
       "avg_watch_s": 15.9,
       "skip_pct": 25.4,
@@ -4750,7 +4756,7 @@
             "reach": 1159
           },
           "youtube": {
-            "views": 1081,
+            "views": 1084,
             "likes": 23,
             "comments": 2,
             "shares": 0,
@@ -4762,7 +4768,7 @@
             "likes": 8,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 9.7,
+            "avg_watch_s": 9.1,
             "finish_pct": 5.2,
             "new_followers": 0,
             "reach": 180
@@ -4777,13 +4783,13 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2674,
+      "views": 2677,
       "likes": 59,
       "comments": 6,
       "shares": 1,
-      "youtube_views": 1081,
+      "youtube_views": 1084,
       "updated": "2026-12-13",
-      "avg_watch_s": 15.8,
+      "avg_watch_s": 15.6,
       "skip_pct": 19.5,
       "view_pct": 55.1,
       "finish_pct": 5.2,
@@ -4827,7 +4833,7 @@
             "likes": 17,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 14.1,
+            "avg_watch_s": 13.3,
             "finish_pct": 15.1,
             "new_followers": 0,
             "reach": 227
@@ -4843,7 +4849,7 @@
       "shares": 0,
       "youtube_views": 672,
       "updated": "2026-12-13",
-      "avg_watch_s": 15.6,
+      "avg_watch_s": 15.2,
       "skip_pct": 24.9,
       "finish_pct": 15.1,
       "new_followers": 0
@@ -4866,17 +4872,17 @@
         "at": "2026-12-02T22:10:01+00:00",
         "stats": {
           "instagram": {
-            "views": 1489,
+            "views": 1490,
             "likes": 20,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 22.7,
-            "skip_pct": 24.8,
+            "skip_pct": 24.9,
             "saves": 0,
-            "reach": 1096
+            "reach": 1098
           },
           "youtube": {
-            "views": 1135,
+            "views": 1136,
             "likes": 19,
             "comments": 2,
             "shares": 0
@@ -4903,14 +4909,14 @@
       "isbn": "9788483071830"
     },
     "stats": {
-      "views": 2710,
+      "views": 2712,
       "likes": 43,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 1135,
+      "youtube_views": 1136,
       "updated": "2026-12-13",
       "avg_watch_s": 14.8,
-      "skip_pct": 24.8,
+      "skip_pct": 24.9,
       "finish_pct": 5.5,
       "new_followers": 0
     }
@@ -5116,14 +5122,14 @@
         "at": "2026-12-04T01:39:53+00:00",
         "stats": {
           "instagram": {
-            "views": 2216,
+            "views": 2219,
             "likes": 18,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 19.4,
-            "skip_pct": 23.8,
+            "skip_pct": 23.9,
             "saves": 1,
-            "reach": 1682
+            "reach": 1684
           },
           "youtube": {
             "views": 1086,
@@ -5146,14 +5152,14 @@
     ],
     "book": null,
     "stats": {
-      "views": 3516,
+      "views": 3519,
       "likes": 40,
       "comments": 4,
       "shares": 0,
       "youtube_views": 1086,
       "updated": "2026-12-13",
       "avg_watch_s": 14.1,
-      "skip_pct": 23.8,
+      "skip_pct": 23.9,
       "finish_pct": 10.8,
       "new_followers": 0
     }
@@ -5702,7 +5708,7 @@
             "reach": 103
           },
           "youtube": {
-            "views": 716,
+            "views": 717,
             "likes": 25,
             "comments": 1,
             "shares": 0
@@ -5722,11 +5728,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 840,
+      "views": 841,
       "likes": 25,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 716,
+      "youtube_views": 717,
       "updated": "2026-12-13",
       "avg_watch_s": 12.8,
       "skip_pct": 44.2,
@@ -5850,14 +5856,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2437,
+            "views": 2444,
             "likes": 26,
             "comments": 4,
             "shares": 0,
             "avg_watch_s": 21.7,
             "skip_pct": 21.7,
             "saves": 8,
-            "reach": 1803
+            "reach": 1811
           },
           "youtube": {
             "views": 0,
@@ -5888,7 +5894,7 @@
     },
     "number": 89,
     "stats": {
-      "views": 2437,
+      "views": 2444,
       "likes": 26,
       "comments": 7,
       "shares": 0,
@@ -6093,14 +6099,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 125,
+            "views": 126,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 11.9,
-            "skip_pct": 27.5,
+            "avg_watch_s": 11.8,
+            "skip_pct": 28.2,
             "saves": 0,
-            "reach": 103
+            "reach": 104
           },
           "youtube": {
             "views": 1099,
@@ -6130,14 +6136,14 @@
       "isbn": "9788437609768"
     },
     "stats": {
-      "views": 1420,
+      "views": 1421,
       "likes": 21,
       "comments": 3,
       "shares": 0,
       "youtube_views": 1099,
       "updated": "2026-12-13",
-      "avg_watch_s": 9.0,
-      "skip_pct": 27.5,
+      "avg_watch_s": 8.9,
+      "skip_pct": 28.2,
       "finish_pct": 5.8,
       "new_followers": 0
     }
@@ -6293,6 +6299,160 @@
       "author": "Paul Preston",
       "pitch": "La biografía que explica cómo un general secundario acabó con todo el poder.",
       "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 98,
+    "format": "punto_inflexion",
+    "topic": "Asedio de Cartagena de Indias (1741): Vernon con unos 180 barcos, medallas acuñadas en Inglaterra antes de la victoria con Lezo arrodillado, escalas cortas en San Felipe, retirada británica y Blas de Lezo muerto meses después sin tumba conocida.",
+    "series_title": "Las medallas de Vernon: la victoria inglesa que nunca ocurrió",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T12:02:00+01:00",
+        "request_id": "a8826e43805f422a859a5166d8d01121",
+        "job_id": "418e247e19184411af3dad9cd578baba",
+        "failed": [],
+        "at": "2026-12-13T13:50:44+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T13:02:00+01:00",
+            "job_id": "973b75d191b247a199dff686885170bc",
+            "request_id": "afcc822f112048a8b5ce7df4a30b523f"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "El día que España derrotó a Inglaterra",
+      "author": "Pablo Victoria",
+      "pitch": "La crónica del asedio de Cartagena de Indias y del almirante que Inglaterra prefirió olvidar.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/10304190-M.jpg",
+      "isbn": "9788489779686"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "format": "error_historico",
+    "topic": "Desastre de Los Rodeos (Tenerife, 27-III-1977): bomba del MPAIAC en la floristería de Gando, desvío a Tenerife, niebla, el «OK» pisado por radio, el KLM despega sin permiso contra el Pan Am, 583 muertos; el piloto era la cara de los anuncios de KLM.",
+    "series_title": "Los Rodeos: la palabra que mató a 583 personas",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T16:07:00+01:00",
+        "request_id": "b25d39790e454b5dbe54c11eaae591c2",
+        "job_id": "2562c727a6674135b8791faec64b740a",
+        "failed": [],
+        "at": "2026-12-13T14:04:17+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T17:07:00+01:00",
+            "job_id": "2e90374a24f44fafbcae2519e9e313c3",
+            "request_id": "8039bf0c8f514054969be42c4ff6b590"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-22",
+    "book": null,
+    "number": 99
+  },
+  {
+    "date": "2026-12-13",
+    "number": 100,
+    "format": "punto_inflexion",
+    "topic": "Sublevación de Jaca (12-XII-1930): el capitán Fermín Galán adelanta la revolución republicana fijada para el día 15, queda solo, es derrotado en Cillas, se entrega y es fusilado con García Hernández en Huesca el 14; cuatro meses después cae la monarquía y se convierten en mártires de la República.",
+    "series_title": "Jaca, 1930: el capitán que no quiso esperar",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T17:56:00+01:00",
+        "request_id": "fe130237a39b45ac8091c74f33f4a734",
+        "job_id": "acd1703d95b64c5babe69ff33d591d68",
+        "failed": [],
+        "at": "2026-12-13T14:19:58+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T18:56:00+01:00",
+            "job_id": "90add3081aef4f79b09960cea3d5bc19",
+            "request_id": "95a7a0228fe44464b6e7362fa3491439"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 101,
+    "format": "crimen_historico",
+    "topic": "Luis Candelas, el bandido caballero de Lavapiés con doble vida y fugas, que robó a la modista de la reina regente, vio rechazada su petición de clemencia y fue ejecutado a garrote el 6-XI-1837 («¡Adiós, patria mía, sé feliz!»). Su supuesto escondite es hoy un restaurante en el Arco de Cuchilleros.",
+    "series_title": "Luis Candelas: el ladrón que nunca mató",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T21:03:00+01:00",
+        "request_id": "d8fe2158122d4c9c9d65e55d6c46a161",
+        "job_id": "99f9b37c2f9f40adb8aedf63362c0c09",
+        "failed": [],
+        "at": "2026-12-13T14:33:59+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T22:03:00+01:00",
+            "job_id": "bcacdfe38fe44da3a5dfcced9e395d65",
+            "request_id": "d31f6f6606c34a39ba22dc72cad4fcd3"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 102,
+    "format": "personaje_olvidado",
+    "topic": "Domingo Badía 'Ali Bey', espía barcelonés de Godoy disfrazado de príncipe musulmán (1803), amigo del sultán de Marruecos, peregrino en La Meca (1807) y muerto en Siria con otro nombre falso (1818), ¿disentería o veneno?",
+    "series_title": "Ali Bey: el espía de Barcelona que entró en La Meca",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T09:52:00+01:00",
+        "request_id": "3e3c2a4f9e6d485c8cc5cb67cd5d096c",
+        "job_id": "508562b5461743e1bf2a5c726fab8629",
+        "failed": [],
+        "at": "2026-12-13T14:47:47+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T10:52:00+01:00",
+            "job_id": "0d27e8db06624fdda2850e224107ad39",
+            "request_id": "8ca225f3a1374745bff8cacef5bf7c69"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Viajes por Marruecos",
+      "author": "Alí Bey (Domingo Badía)",
+      "pitch": "El diario real del espía disfrazado: el sultán, el desierto y La Meca contados por él.",
+      "looked_up": true,
+      "isbn": "9788427606753"
     }
   }
 ]

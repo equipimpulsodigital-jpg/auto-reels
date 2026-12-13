@@ -210,5 +210,41 @@
     ],
     "job_id": "32d12faf6d2b41d3bbc9566f1c213de6",
     "request_id": "c1ef78c7a013466ab53bc46357d91d83"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14T13:30:00+01:00",
+    "topic": "Historia de la Lotería de Navidad: de su origen en Cádiz en 1812 al sorteo actual",
+    "title": "La Lotería de Navidad nació en una ciudad sitiada",
+    "kicker": "Paso a paso",
+    "subtitle": "Cómo un apuro de guerra en 1812 acabó convertido en el sorteo más famoso de España",
+    "slides": [
+      {
+        "title": "Cádiz, 1812: asedio francés",
+        "text": "Las tropas de Napoleón cercaban Cádiz. Allí se reunían las Cortes y hacía falta dinero urgente para resistir."
+      },
+      {
+        "title": "Recaudar sin subir impuestos",
+        "text": "La idea fue una lotería: el Estado se quedaba parte de lo recaudado y el pueblo pagaba de buena gana, porque podía ganar."
+      },
+      {
+        "title": "18 de diciembre de 1812",
+        "text": "Se celebró el primer sorteo en Cádiz. Aún no se llamaba «de Navidad»: era la llamada Lotería Moderna."
+      },
+      {
+        "title": "De Cádiz a Madrid",
+        "text": "Acabada la guerra, el sorteo se trasladó a Madrid y se fue haciendo tradición cada diciembre."
+      },
+      {
+        "title": "Los niños que cantan premios",
+        "text": "Los alumnos del Colegio de San Ildefonso ya cantaban sorteos desde el siglo XVIII. Su soniquete es hoy el sonido de la Navidad."
+      },
+      {
+        "title": "1938: dos loterías a la vez",
+        "text": "En plena Guerra Civil, cada bando organizó su propio Sorteo de Navidad. España partida hasta en el Gordo."
+      }
+    ],
+    "job_id": "94594e3236d1453d8ef5b569fbbb9b92",
+    "request_id": "f120b2c1ec9948ac822cb0ae54778e2b"
   }
 ]
