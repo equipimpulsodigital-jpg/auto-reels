@@ -246,5 +246,41 @@
     ],
     "job_id": "94594e3236d1453d8ef5b569fbbb9b92",
     "request_id": "f120b2c1ec9948ac822cb0ae54778e2b"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15T13:30:00+01:00",
+    "topic": "Los tercios españoles: 6 curiosidades poco conocidas",
+    "title": "Los tercios: 6 cosas que no sabías de ellos",
+    "kicker": "Lo que no te contaron",
+    "subtitle": "Dominaron Europa durante más de un siglo. La última curiosidad la usas tú hoy.",
+    "slides": [
+      {
+        "title": "Nacieron en Italia, no en España",
+        "text": "Los tercios se organizaron en la década de 1530 con tropas en Italia. La Ordenanza de Génova de 1536 suele citarse como su partida de nacimiento."
+      },
+      {
+        "title": "Picas y arcabuces, juntos",
+        "text": "Su clave fue mezclar piqueros, que frenaban a la caballería, con arcabuceros y mosqueteros que disparaban protegidos. Una fortaleza humana que se movía."
+      },
+      {
+        "title": "El Camino Español, a pie",
+        "text": "Para llegar a Flandes marchaban desde Milán atravesando los Alpes: unos 1.000 kilómetros que se recorrían en torno a seis semanas."
+      },
+      {
+        "title": "Sin paga, había motín",
+        "text": "La Corona pagaba tarde y a menudo nunca. Los motines eran frecuentes; el más famoso acabó en el saqueo de Amberes de 1576, la «Furia española»."
+      },
+      {
+        "title": "Rocroi no fue el final",
+        "text": "La derrota de Rocroi en 1643 se recuerda como su ocaso, pero los tercios siguieron combatiendo hasta 1704, cuando Felipe V los convirtió en regimientos."
+      },
+      {
+        "title": "Te dejaron la palabra camarada",
+        "text": "Los soldados se agrupaban para compartir cámara, comida y gastos: la «camarada». De ahí viene camarada, que hoy usan medio mundo y tú mismo."
+      }
+    ],
+    "job_id": "e08ec6c9f5d64e369ccbd8242d927b1b",
+    "request_id": "0337154365874d589c4165464fa867e5"
   }
 ]
