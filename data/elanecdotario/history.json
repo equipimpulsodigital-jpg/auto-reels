@@ -356,7 +356,7 @@
           },
           "youtube": {
             "views": 1291,
-            "likes": 26,
+            "likes": 27,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 18.0,
@@ -374,7 +374,7 @@
     "book": null,
     "stats": {
       "views": 1406,
-      "likes": 28,
+      "likes": 29,
       "comments": 1,
       "shares": 0,
       "youtube_views": 1291,
@@ -2093,7 +2093,7 @@
             "reach": 453
           },
           "youtube": {
-            "views": 346,
+            "views": 347,
             "likes": 10,
             "comments": 2,
             "shares": 0,
@@ -2101,7 +2101,7 @@
             "view_pct": 54.8
           },
           "tiktok": {
-            "views": 1053,
+            "views": 1054,
             "likes": 30,
             "comments": 1,
             "shares": 0,
@@ -2115,11 +2115,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1988,
+      "views": 1990,
       "likes": 49,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 346,
+      "youtube_views": 347,
       "updated": "2026-12-13",
       "avg_watch_s": 13.2,
       "skip_pct": 35.1,
@@ -2312,7 +2312,13 @@
       "view_pct": 51.0,
       "finish_pct": 3.3,
       "new_followers": 1
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Cinco niños desaparecieron en un incendio. Nunca apareció ni un hueso."
+    ]
   },
   {
     "date": "2026-11-26",
@@ -3382,10 +3388,10 @@
             "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 11.2,
-            "skip_pct": 30.9,
+            "avg_watch_s": 11.1,
+            "skip_pct": 31.8,
             "saves": 0,
-            "reach": 111
+            "reach": 112
           },
           "youtube": {
             "views": 902,
@@ -3417,7 +3423,7 @@
       "youtube_views": 902,
       "updated": "2026-12-13",
       "avg_watch_s": 10.6,
-      "skip_pct": 30.9,
+      "skip_pct": 31.8,
       "view_pct": 42.0,
       "finish_pct": 6.7,
       "new_followers": 1
@@ -4449,7 +4455,7 @@
             "likes": 10,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.4,
+            "avg_watch_s": 6.2,
             "finish_pct": 5.4,
             "new_followers": 0,
             "reach": 209
@@ -4465,7 +4471,7 @@
       "shares": 0,
       "youtube_views": 1164,
       "updated": "2026-12-13",
-      "avg_watch_s": 6.8,
+      "avg_watch_s": 6.7,
       "skip_pct": 39.8,
       "finish_pct": 5.4,
       "new_followers": 0
@@ -4508,7 +4514,7 @@
             "likes": 3,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.1,
+            "avg_watch_s": 4.9,
             "finish_pct": 2.8,
             "new_followers": 0,
             "reach": 203
@@ -4529,7 +4535,7 @@
       "shares": 0,
       "youtube_views": 993,
       "updated": "2026-12-13",
-      "avg_watch_s": 8.7,
+      "avg_watch_s": 8.6,
       "skip_pct": 45.1,
       "finish_pct": 2.8,
       "new_followers": 0
@@ -4574,7 +4580,7 @@
             "likes": 67,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 8.7,
+            "avg_watch_s": 7.7,
             "finish_pct": 9.9,
             "new_followers": 0,
             "reach": 904
@@ -4591,7 +4597,7 @@
       "youtube_views": 1227,
       "updated": "2026-12-13",
       "skip_pct": 44.0,
-      "avg_watch_s": 13.3,
+      "avg_watch_s": 12.8,
       "view_pct": 55.2,
       "finish_pct": 9.9,
       "new_followers": 0
@@ -4632,11 +4638,11 @@
             "view_pct": 52.2
           },
           "tiktok": {
-            "views": 144,
+            "views": 145,
             "likes": 7,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.0,
+            "avg_watch_s": 5.6,
             "finish_pct": 4.6,
             "new_followers": 0,
             "reach": 135
@@ -4646,13 +4652,13 @@
     ],
     "book": null,
     "stats": {
-      "views": 1334,
+      "views": 1335,
       "likes": 23,
       "comments": 4,
       "shares": 0,
       "youtube_views": 1130,
       "updated": "2026-12-13",
-      "avg_watch_s": 10.4,
+      "avg_watch_s": 10.2,
       "skip_pct": 46.3,
       "view_pct": 52.2,
       "finish_pct": 4.6,
@@ -4698,7 +4704,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 2.1,
+            "avg_watch_s": 2.0,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 1
@@ -4748,7 +4754,7 @@
             "reach": 122
           },
           "youtube": {
-            "views": 1058,
+            "views": 1059,
             "likes": 20,
             "comments": 1,
             "shares": 0,
@@ -4760,7 +4766,6 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 0.6,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 1
@@ -4770,11 +4775,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1218,
+      "views": 1219,
       "likes": 24,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1058,
+      "youtube_views": 1059,
       "updated": "2026-12-13",
       "avg_watch_s": 11.8,
       "skip_pct": 31.7,
@@ -5504,7 +5509,7 @@
             "reach": 23
           },
           "youtube": {
-            "views": 296,
+            "views": 298,
             "likes": 15,
             "comments": 1,
             "shares": 0
@@ -5524,11 +5529,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 903,
+      "views": 905,
       "likes": 22,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 296,
+      "youtube_views": 298,
       "updated": "2026-12-13",
       "skip_pct": 34.8,
       "avg_watch_s": 5.9,
@@ -5633,12 +5638,61 @@
             "kind": "story",
             "slot": "2026-12-13T13:09:00+01:00",
             "job_id": "199876f91476426f86b03a5e71442a54",
-            "request_id": "2461950314a445ec9dca153608794e87"
+            "request_id": "2461950314a445ec9dca153608794e87",
+            "stats": {
+              "instagram": {
+                "views": 0,
+                "likes": 0,
+                "comments": 1,
+                "shares": 0,
+                "reach": 0
+              }
+            }
           }
-        ]
+        ],
+        "stats": {
+          "instagram": {
+            "views": 82,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 9.2,
+            "skip_pct": 40.6,
+            "saves": 0,
+            "reach": 63
+          },
+          "youtube": {
+            "views": 977,
+            "likes": 16,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 643,
+            "likes": 33,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 7.3,
+            "finish_pct": 3.0,
+            "new_followers": 0,
+            "reach": 0
+          }
+        }
       }
     ],
-    "book": null
+    "book": null,
+    "stats": {
+      "views": 1702,
+      "likes": 49,
+      "comments": 3,
+      "shares": 0,
+      "youtube_views": 977,
+      "updated": "2026-12-13",
+      "avg_watch_s": 8.2,
+      "skip_pct": 40.6,
+      "finish_pct": 3.0,
+      "new_followers": 0
+    }
   },
   {
     "date": "2026-12-13",
@@ -5931,5 +5985,34 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "format": "ultimo_rastro",
+    "topic": "Desaparición de los cinco hermanos Sodder en el incendio de Nochebuena de 1945 (Fayetteville), sin restos, la llamada misteriosa y la foto de «Louis» que llegó por correo unos veinte años después",
+    "series_title": "Los niños Sodder: la foto que llegó 20 años después del incendio",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T15:54:00+01:00",
+        "request_id": "b7e525541f6a4ddf8dc8b8e699b3d60a",
+        "job_id": "5c71142ff1904257814b85b6dcfa6145",
+        "failed": [],
+        "at": "2026-12-13T19:46:27+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T16:54:00+01:00",
+            "job_id": "9780ad90656845b3ae44772dcf267e3b",
+            "request_id": "fe2133db7760477e9f2c9844c93df82d"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-26",
+    "book": null,
+    "number": 101
   }
 ]
