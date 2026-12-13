@@ -1004,7 +1004,7 @@
             "reach": 116
           },
           "youtube": {
-            "views": 1058,
+            "views": 1059,
             "likes": 18,
             "comments": 1,
             "shares": 0,
@@ -1016,11 +1016,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1191,
+      "views": 1192,
       "likes": 19,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1058,
+      "youtube_views": 1059,
       "updated": "2026-12-13",
       "avg_watch_s": 13.8,
       "skip_pct": 49.1,
@@ -1222,7 +1222,7 @@
             "view_pct": 58.7
           },
           "tiktok": {
-            "views": 105,
+            "views": 106,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -1236,7 +1236,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1143,
+      "views": 1144,
       "likes": 25,
       "comments": 3,
       "shares": 0,
@@ -1770,7 +1770,7 @@
             "reach": 145
           },
           "youtube": {
-            "views": 360,
+            "views": 361,
             "likes": 3,
             "comments": 2,
             "shares": 0,
@@ -1792,11 +1792,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 648,
+      "views": 649,
       "likes": 6,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 360,
+      "youtube_views": 361,
       "updated": "2026-12-13",
       "avg_watch_s": 12.5,
       "skip_pct": 33.6,
@@ -2547,7 +2547,13 @@
       "view_pct": 57.1,
       "finish_pct": 9.2,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Tres palabras en directo: «Le subo la apuesta»."
+    ]
   },
   {
     "date": "2026-11-27",
@@ -3822,7 +3828,7 @@
             "view_pct": 57.0
           },
           "tiktok": {
-            "views": 367,
+            "views": 368,
             "likes": 1,
             "comments": 1,
             "shares": 0,
@@ -3836,7 +3842,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 567,
+      "views": 568,
       "likes": 1,
       "comments": 2,
       "shares": 0,
@@ -4540,7 +4546,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 2.8,
+            "avg_watch_s": 2.0,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 19
@@ -4589,7 +4595,7 @@
             "reach": 1176
           },
           "youtube": {
-            "views": 1229,
+            "views": 1230,
             "likes": 24,
             "comments": 2,
             "shares": 0
@@ -4609,11 +4615,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2865,
+      "views": 2866,
       "likes": 40,
       "comments": 5,
       "shares": 1,
-      "youtube_views": 1229,
+      "youtube_views": 1230,
       "updated": "2026-12-13",
       "avg_watch_s": 13.3,
       "skip_pct": 31.6,
@@ -4713,7 +4719,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 138,
+            "views": 139,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -4727,7 +4733,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 606,
+      "views": 607,
       "likes": 0,
       "comments": 3,
       "shares": 0,
@@ -4933,14 +4939,14 @@
         "at": "2026-12-04T22:38:53+00:00",
         "stats": {
           "instagram": {
-            "views": 3140,
+            "views": 3141,
             "likes": 10,
             "comments": 2,
             "shares": 0,
             "avg_watch_s": 23.6,
             "skip_pct": 20.3,
             "saves": 2,
-            "reach": 2161
+            "reach": 2164
           },
           "youtube": {
             "views": 1342,
@@ -4963,7 +4969,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 4486,
+      "views": 4487,
       "likes": 15,
       "comments": 5,
       "shares": 0,
@@ -5101,7 +5107,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 146,
+            "views": 0,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -5115,13 +5121,13 @@
     ],
     "book": null,
     "stats": {
-      "views": 1330,
+      "views": 1184,
       "likes": 5,
       "comments": 3,
       "shares": 0,
       "youtube_views": 975,
       "updated": "2026-12-13",
-      "avg_watch_s": 8.0,
+      "avg_watch_s": 10.8,
       "skip_pct": 43.1,
       "finish_pct": 3.3,
       "new_followers": 0
@@ -5633,5 +5639,34 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "format": "campana_hoy",
+    "topic": "Debate a cuatro del 26-N: Sánchez pregunta a Feijóo si reconocerá el resultado; Feijóo «sube la apuesta», promete dimitir, dejar el escaño y renunciar al aforamiento si no gobierna, y reta a Sánchez, que no contesta en el plató",
+    "series_title": "Feijóo se juega el escaño y Sánchez se calla",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T18:10:00+01:00",
+        "request_id": "5ab690df7135481487321c3d92974de5",
+        "job_id": "97858b8296954a6f90b83f33082d0a0a",
+        "failed": [],
+        "at": "2026-12-13T17:04:20+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T19:10:00+01:00",
+            "job_id": "2bdc1dad6bbd46aea75fe710a0a9d837",
+            "request_id": "e3e4add828614249bfc665e3a0c18baa"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-27",
+    "book": null,
+    "number": 107
   }
 ]

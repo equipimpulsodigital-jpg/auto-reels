@@ -242,5 +242,41 @@
     ],
     "job_id": "d94bc9de391c42679d21579c33101459",
     "request_id": "1b5ede8c2bcd42a08d10de89dfa4fb22"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15T13:30:00+01:00",
+    "topic": "Por qué le das vueltas a todo por la noche y 6 trucos para apagar la cabeza",
+    "title": "6 trucos para dejar de darle vueltas a todo en la cama",
+    "kicker": "Trucos para dormir",
+    "subtitle": "Tu cabeza no está rota: hace justo lo que debe, a la peor hora. Así la apagas.",
+    "slides": [
+      {
+        "title": "Por qué pasa justo de noche",
+        "text": "Sin ruido ni tareas, tu cerebro por fin tiene hueco para lo pendiente. Lo que no cerraste durante el día vuelve a la cama contigo."
+      },
+      {
+        "title": "Vacía la cabeza en un papel",
+        "text": "Antes de dormir, apunta lo pendiente para mañana. Un estudio de la Universidad de Baylor (2018) vio que quien escribía su lista de tareas se dormía antes."
+      },
+      {
+        "title": "Ponle hora a preocuparte",
+        "text": "Reserva 15 minutos por la tarde para pensar en lo que te inquieta. Si aparece de noche, dite: «eso ya tiene su momento mañana»."
+      },
+      {
+        "title": "No pelees con el pensamiento",
+        "text": "Intentar no pensar en algo lo hace volver más fuerte. Obsérvalo como una nube que pasa, sin discutir con él."
+      },
+      {
+        "title": "Aleja el móvil de la cama",
+        "text": "Mirarlo a oscuras reactiva tu mente con mensajes y noticias. Déjalo cargando fuera de tu alcance y usa un despertador normal."
+      },
+      {
+        "title": "Si no duermes en 20 minutos, levántate",
+        "text": "Es un consejo clásico de la terapia del insomnio: sal de la cama, haz algo aburrido con luz tenue y vuelve con sueño. Así tu cama vuelve a significar dormir."
+      }
+    ],
+    "job_id": "9da4dbf381b34751b9a763a3d31a259c",
+    "request_id": "8a012dea12fb42529a6ccd8397d776a5"
   }
 ]
