@@ -248,5 +248,41 @@
     ],
     "job_id": "7f73e74e16f5495ab86041e72af7a7aa",
     "request_id": "72c612a2aa4246d48e52dd00f00ba37a"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15T13:30:00+01:00",
+    "topic": "¿Y si la Tierra dejara de girar de golpe? Consecuencias del segundo 0 a un año",
+    "title": "¿Y si la Tierra dejara de girar de golpe?",
+    "kicker": "Segundo a segundo",
+    "subtitle": "Ahora mismo vas a 1.670 km/h sin notarlo. Mira qué pasa si eso se para.",
+    "slides": [
+      {
+        "title": "Segundo 0: sigues en movimiento",
+        "text": "En el ecuador la superficie gira a unos 1.670 km/h. Si el planeta frena en seco, tú no: sales despedido hacia el este como en un choque brutal."
+      },
+      {
+        "title": "Primeros minutos: el viento imposible",
+        "text": "La atmósfera tampoco se para. Vientos de más de 1.000 km/h barren el ecuador, muy por encima de cualquier huracán conocido (unos 300 km/h)."
+      },
+      {
+        "title": "Primeras horas: megatsunamis",
+        "text": "Los océanos siguen moviéndose hacia el este y arrasan las costas con olas gigantes. El calor de la fricción calentaría aire y superficie."
+      },
+      {
+        "title": "Días después: el mar se va a los polos",
+        "text": "Girar ensancha la Tierra unos 21 km en el ecuador. Sin giro, el agua migra hacia los polos y aparece un enorme continente alrededor del ecuador."
+      },
+      {
+        "title": "Un día que dura un año",
+        "text": "Solo seguiríamos girando alrededor del Sol. Resultado: unos 6 meses de luz abrasadora y 6 meses de noche helada en cada lugar."
+      },
+      {
+        "title": "Lo peor: sin escudo magnético",
+        "text": "Se cree que la rotación ayuda a mantener el campo magnético. Si se debilitara, la radiación solar llegaría con mucha más fuerza. Tranquilo: frenar así es físicamente imposible."
+      }
+    ],
+    "job_id": "a29ba6dd25b44760827206eb85619b62",
+    "request_id": "0d3a6a38cfed4a81afc2a3c967d04eb1"
   }
 ]

@@ -192,7 +192,7 @@
             "reach": 106
           },
           "youtube": {
-            "views": 1303,
+            "views": 1304,
             "likes": 16,
             "comments": 0,
             "shares": 0,
@@ -245,11 +245,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 3063,
+      "views": 3064,
       "likes": 44,
       "comments": 0,
       "shares": 0,
-      "youtube_views": 1358,
+      "youtube_views": 1359,
       "updated": "2026-12-13",
       "avg_watch_s": 17.6,
       "skip_pct": 32.1,
@@ -2842,7 +2842,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 829,
+            "views": 830,
             "likes": 26,
             "comments": 1,
             "shares": 1,
@@ -2856,7 +2856,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 2165,
+      "views": 2166,
       "likes": 40,
       "comments": 3,
       "shares": 1,
@@ -4145,14 +4145,14 @@
         "at": "2026-12-01T20:13:06+00:00",
         "stats": {
           "instagram": {
-            "views": 1888,
+            "views": 1889,
             "likes": 33,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 21.1,
-            "skip_pct": 27.5,
+            "avg_watch_s": 21.0,
+            "skip_pct": 27.6,
             "saves": 1,
-            "reach": 1416
+            "reach": 1418
           },
           "youtube": {
             "views": 3614,
@@ -4180,14 +4180,14 @@
       "looked_up": true
     },
     "stats": {
-      "views": 5706,
+      "views": 5707,
       "likes": 87,
       "comments": 8,
       "shares": 0,
       "youtube_views": 3614,
       "updated": "2026-12-13",
       "avg_watch_s": 16.2,
-      "skip_pct": 27.5,
+      "skip_pct": 27.6,
       "finish_pct": 15.8,
       "new_followers": 0
     }
@@ -4484,7 +4484,7 @@
             "likes": 11,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.5,
+            "avg_watch_s": 9.5,
             "finish_pct": 15.7,
             "new_followers": 0,
             "reach": 207
@@ -4500,7 +4500,7 @@
       "shares": 0,
       "youtube_views": 1880,
       "updated": "2026-12-13",
-      "avg_watch_s": 15.2,
+      "avg_watch_s": 14.9,
       "skip_pct": 36.5,
       "view_pct": 76.9,
       "finish_pct": 15.7,
@@ -5166,7 +5166,7 @@
             "reach": 662
           },
           "youtube": {
-            "views": 2167,
+            "views": 2168,
             "likes": 12,
             "comments": 2,
             "shares": 0
@@ -5185,11 +5185,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 3011,
+      "views": 3012,
       "likes": 27,
       "comments": 4,
       "shares": 2,
-      "youtube_views": 2167,
+      "youtube_views": 2168,
       "updated": "2026-12-13",
       "avg_watch_s": 14.5,
       "skip_pct": 30.0,
@@ -6146,5 +6146,33 @@
       "looked_up": true
     },
     "number": 100
+  },
+  {
+    "date": "2026-12-13",
+    "number": 101,
+    "format": "y_si_tu",
+    "topic": "Qué te pasaría segundo a segundo si te tragara una ballena: oscuridad, la lengua que empuja, el cachalote como única ballena en la que cabes, morir ahogado antes de que llegue el ácido y el giro de que casi ninguna ballena puede tragarte (Michael Packard, escupido por una jorobada en Cape Cod en 2021; el bulo de James Bartley).",
+    "series_title": "¿Y si te tragara una ballena?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T12:11:00+01:00",
+        "request_id": "89dc956ae777404bb86c7fca9c958a4c",
+        "job_id": "de4d95b5ddac4b9c94918517299ec595",
+        "failed": [],
+        "at": "2026-12-13T17:03:49+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T13:11:00+01:00",
+            "job_id": "ecd05a47b4584ed885cab2691a911541",
+            "request_id": "8542fc550a104cdc951e8b2afb729b39"
+          }
+        ]
+      }
+    ],
+    "book": null
   }
 ]
