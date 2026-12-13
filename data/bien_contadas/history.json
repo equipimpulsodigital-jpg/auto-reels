@@ -1404,7 +1404,13 @@
       "skip_pct": 25.7,
       "finish_pct": 10.1,
       "new_followers": 1
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "La presa era nueva. Por eso nadie tenía miedo."
+    ]
   },
   {
     "date": "2026-11-22",
@@ -6134,6 +6140,159 @@
       "skip_pct": 27.5,
       "finish_pct": 5.8,
       "new_followers": 0
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 93,
+    "format": "personaje_olvidado",
+    "topic": "Eleno/Elena de Céspedes, cirujano del siglo XVI, hijo de una esclava, casado con María del Caño en Yepes (1586), declarado hombre y luego mujer por los médicos; la Inquisición de Toledo lo condena a 200 azotes y diez años en un hospital, donde los enfermos acudían en masa a buscarlo.",
+    "series_title": "Eleno de Céspedes: el cirujano que la Inquisición no supo clasificar",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T11:58:00+01:00",
+        "request_id": "2c75ff050eb6483e96521be81309a98e",
+        "job_id": "357f83fe1ade478da37ff912bb4759b6",
+        "failed": [],
+        "at": "2026-12-13T09:31:24+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T12:58:00+01:00",
+            "job_id": "0b42ab63842943a6a6730a71f93f63fe",
+            "request_id": "0a2bdb37452d4f9889c06af1aef83630"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "format": "punto_inflexion",
+    "topic": "Tragedia de Ribadelago (9-I-1959): rotura de la presa de Vega de Tera, 144 muertos en un pueblo de Sanabria, cuerpos perdidos en el lago y la leyenda del pueblo hundido de Unamuno.",
+    "series_title": "Ribadelago: el pueblo que se tragó el lago",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T16:01:00+01:00",
+        "request_id": "6a6765c4ba0c4c5585c54ab3420f7b3b",
+        "job_id": "5160dfefa8e242f0a7742496bb51b1a7",
+        "failed": [],
+        "at": "2026-12-13T09:41:58+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T17:01:00+01:00",
+            "job_id": "fc20fec3a5cd4c08b6ec16eb7d8288ee",
+            "request_id": "3d60d35a287d4ba6a5d669f7b3c14805"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-22",
+    "book": {
+      "title": "San Manuel Bueno, mártir",
+      "author": "Miguel de Unamuno",
+      "pitch": "La novela breve que imaginó un pueblo hundido bajo el lago de Sanabria, antes de la tragedia.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/4410960-M.jpg",
+      "isbn": "9788469866184"
+    },
+    "number": 94
+  },
+  {
+    "date": "2026-12-13",
+    "number": 95,
+    "format": "crimen_historico",
+    "topic": "Juan Díaz de Garayo, el Sacamantecas de Vitoria: estranguló al menos a seis mujeres en Álava (1870-1879), detenido en 1880, debate sobre su locura, garrote el 11-V-1881 y el mote nacido de un bulo que sigue asustando a niños.",
+    "series_title": "El Sacamantecas: el monstruo que todos conocían",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T18:07:00+01:00",
+        "request_id": "b6c395e606274f9dbb03604c57a9a550",
+        "job_id": "77ed0242f084409f949cec43945907a0",
+        "failed": [],
+        "at": "2026-12-13T09:53:20+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T19:07:00+01:00",
+            "job_id": "73a8e6489bdd40bbbe2cbe3c24544977",
+            "request_id": "0b855b128a0143bbb7cd352be72204cc"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 96,
+    "format": "personaje_olvidado",
+    "topic": "Manuel García, profesor de canto madrileño que en 1854 en París vio sus propias cuerdas vocales con un espejo de dentista y la luz del sol, inventando el laringoscopio; los médicos apenas le hicieron caso y vivió hasta los 101 años (1906).",
+    "series_title": "El espejo de Manuel García: el cantante que inventó el laringoscopio",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T20:59:00+01:00",
+        "request_id": "e4ba3da25ad94ec4b1c6e6c7e04e490c",
+        "job_id": "eb4af4ed24754abb858e01e591d0c345",
+        "failed": [],
+        "at": "2026-12-13T10:07:06+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T21:59:00+01:00",
+            "job_id": "fb2884ee35aa461aafa3481bbec1f0ac",
+            "request_id": "b45e88736dda4d1f9a7c4a7491a5f50c"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 97,
+    "format": "error_historico",
+    "topic": "Muerte del general Sanjurjo en el accidente de la avioneta de Ansaldo en Estoril (20-VII-1936), atribuido al peso de su maleta de uniformes y a la pista corta; sin él, Franco Generalísimo y Mola muerto en otro avión en 1937.",
+    "series_title": "La maleta de Sanjurjo: el peso que le dio el poder a Franco",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T10:12:00+01:00",
+        "request_id": "c000f9e389cc4802a058c0820ec77011",
+        "job_id": "f88cd7d25b4240589b5f7ba57c0d2c33",
+        "failed": [],
+        "at": "2026-12-13T10:21:08+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T11:12:00+01:00",
+            "job_id": "18c3e28d85e4404586e511d304fe53a9",
+            "request_id": "7765442e5e854aa09187b930a1419118"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Franco: caudillo de España",
+      "author": "Paul Preston",
+      "pitch": "La biografía que explica cómo un general secundario acabó con todo el poder.",
+      "looked_up": true
     }
   }
 ]

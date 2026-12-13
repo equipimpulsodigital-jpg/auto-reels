@@ -174,5 +174,41 @@
         "reach": 33
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13T13:30:00+01:00",
+    "topic": "Expresiones populares españolas con origen histórico (Babia, Úbeda, quinto pino, Cuba, Flandes, San Quintín)",
+    "title": "6 expresiones que usas sin saber que son historia",
+    "kicker": "Lo que no te contaron",
+    "subtitle": "Detrás de «estar en Babia» hay reyes, batallas y un imperio entero",
+    "slides": [
+      {
+        "title": "Estar en Babia",
+        "text": "Babia es una comarca real de León. Según la tradición, los reyes leoneses iban allí a descansar y cazar, lejos de los asuntos de la corte. De ahí, estar distraído."
+      },
+      {
+        "title": "Irse por los cerros de Úbeda",
+        "text": "Cuenta la leyenda que en la conquista de Úbeda, en 1233, un caballero llegó tarde a la batalla y se excusó diciendo que se había perdido por los cerros. Nadie le creyó."
+      },
+      {
+        "title": "Estar en el quinto pino",
+        "text": "La explicación más extendida: en el Madrid del siglo XVIII había cinco pinos en fila camino del norte. El quinto quedaba tan lejos que ir allí era ir al fin del mundo."
+      },
+      {
+        "title": "Más se perdió en Cuba",
+        "text": "En 1898 España perdió Cuba, Puerto Rico y Filipinas tras la guerra con Estados Unidos. Fue un golpe tan duro que cualquier desgracia pequeña parecía poca cosa a su lado."
+      },
+      {
+        "title": "Poner una pica en Flandes",
+        "text": "Llevar un soldado con su pica hasta Flandes costaba meses de marcha por el Camino Español y una fortuna. Por eso hoy significa lograr algo dificilísimo."
+      },
+      {
+        "title": "Armarse la de San Quintín",
+        "text": "En 1557 las tropas de Felipe II arrasaron a los franceses en San Quintín. Fue tal la victoria que el rey mandó construir El Escorial para celebrarla. Sí, ese Escorial."
+      }
+    ],
+    "job_id": "32d12faf6d2b41d3bbc9566f1c213de6",
+    "request_id": "c1ef78c7a013466ab53bc46357d91d83"
   }
 ]
