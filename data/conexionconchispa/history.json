@@ -3537,7 +3537,13 @@
       "view_pct": 56.9,
       "finish_pct": 0.0,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Casi todos coinciden en quién atrae. Meses después, ya no."
+    ]
   },
   {
     "date": "2026-11-27",
@@ -8034,5 +8040,212 @@
       "finish_pct": 0.0,
       "new_followers": 0
     }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 126,
+    "format": "debate",
+    "topic": "Debate: cuántas citas antes de la primera noche juntos; Busby, Carroll y Willoughby (2010, 2.035 casados): esperar se asocia a un 22 % más de estabilidad y una intimidad un 15 % mejor; veredicto: no hay número mágico, es cuando los dos queráis",
+    "series_title": "¿Subes o no subes? La primera noche juntos",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T11:38:00+01:00",
+        "request_id": "a4f17d71435a4721895474af7ad06ec9",
+        "job_id": "5bd54cf7dc3a4a77ade94ae539654836",
+        "failed": [],
+        "at": "2026-12-13T09:33:39+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T12:38:00+01:00",
+            "job_id": "a775699215d344faaa8cab141d861c55",
+            "request_id": "0152638be0ea4ba7b67c32f824482220"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 127,
+    "format": "error_comun",
+    "topic": "Cumplido con trampa: «no eres como las demás/los demás» compara hundiendo a otros y hace que quien lo dice parezca presumido (Sezer, Brooks y Norton, Harvard); arreglo: piropo concreto sin comparar",
+    "series_title": "El piropo que en realidad es un insulto",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T13:57:00+01:00",
+        "request_id": "d632fffb7eac446c9a056a83349ba5b6",
+        "job_id": "df923f335a0f43bd83fc05db760d4712",
+        "failed": [],
+        "at": "2026-12-13T09:48:26+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T14:57:00+01:00",
+            "job_id": "c713df94ae7246a79a796dfd952e3f40",
+            "request_id": "1bc735c9b20848898bf13de369b38b6c"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 128,
+    "format": "antes_despues",
+    "topic": "Gustos musicales en una cita: «escucho de todo un poco» frente a decir una canción concreta (Rentfrow y Gosling, 2006: 10 canciones revelan tu personalidad; Boer et al., 2011: compartir música hace sentir valores comunes); truco con el Spotify Wrapped",
+    "series_title": "«De todo un poco»: la respuesta que mata tu cita",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T16:06:00+01:00",
+        "request_id": "d772d839265f43d2910c9a2057f48934",
+        "job_id": "ecc87ac1af114945801a05d4cc5aa9f4",
+        "failed": [],
+        "at": "2026-12-13T10:02:23+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T17:06:00+01:00",
+            "job_id": "b8648454351a4ffeb125b55d471e926f",
+            "request_id": "34dc3c11a0ff49b0a2097f064030c1cb"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 129,
+    "format": "red_flag",
+    "topic": "Red flag: tener pareja y mantener Tinder «solo para mirar»; perfil de personalidad de los usuarios con pareja (Timmermans et al., 2018): menos amabilidad y responsabilidad y más psicopatía; green flag: borrar la app sin que te lo pidan",
+    "series_title": "El Tinder «solo para mirar» de tu pareja",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T17:58:00+01:00",
+        "request_id": "ac00c4bef03b4e209cce9cf2f351211d",
+        "job_id": "fe4442daf8404fbd9af4036909ee4d23",
+        "failed": [],
+        "at": "2026-12-13T10:17:33+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T18:58:00+01:00",
+            "job_id": "9e8b0d209e374c149127857384c17c50",
+            "request_id": "268a171e124d4436a9cfad4a65a70e8b"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "El dilema de la pareja: replanteando la infidelidad",
+      "author": "Esther Perel",
+      "pitch": "La terapeuta que más sabe de infidelidad explica por qué engañamos incluso cuando somos felices.",
+      "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "format": "error_comun",
+    "topic": "Error de descartar a alguien tras una primera cita cómoda por «no sentir chispa»: el atractivo se vuelve personal con el trato (Eastwick y Hunt, 2014; Hunt, Eastwick y Finkel, 2015); truco: proponer una segunda cita concreta",
+    "series_title": "La chispa que te hace descartar a quien no debes",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T19:52:00+01:00",
+        "request_id": "cb8f7d2923584317862ef2317f182d7e",
+        "job_id": "936a9901a57248a4bb7d6495e97f5611",
+        "failed": [],
+        "at": "2026-12-13T10:32:46+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T20:52:00+01:00",
+            "job_id": "b4c8964cbc9e4b9f90b32a617bf4d760",
+            "request_id": "9a60f918a09648a484124edcd827a2d4"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-27",
+    "book": null,
+    "number": 130
+  },
+  {
+    "date": "2026-12-13",
+    "number": 131,
+    "format": "psicologia_atraccion",
+    "topic": "Efecto animadora (Walker y Vul, 2014): la misma cara parece más atractiva en grupo que sola; consejo: primera foto del perfil sola, la de grupo después, y salir con amigos; payoff: lo bautizó Barney Stinson",
+    "series_title": "Por qué en grupo pareces más guapo",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T21:38:00+01:00",
+        "request_id": "8ea9a2e99f53474ebbfbe8d161f0d6e0",
+        "job_id": "96ff08a1ac474942bcdf0730fa9fdaff",
+        "failed": [],
+        "at": "2026-12-13T10:47:02+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T22:38:00+01:00",
+            "job_id": "1403eaba7afb4f1987c0de1471b2048e",
+            "request_id": "3ec49ef5df9c4ea6b86f7ce468560dea"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Romance moderno",
+      "author": "Aziz Ansari y Eric Klinenberg",
+      "pitch": "Un cómico y un sociólogo investigan cómo ligamos de verdad en la era de las apps.",
+      "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 132,
+    "format": "error_comun",
+    "topic": "Error común: usar ChatGPT/IA para escribir los mensajes al ligar; si se sospecha, caes peor (Hohenstein et al., 2023, Cornell) y se percibe menos esfuerzo (Liu et al., 2024, Ohio State); arreglo: escribirlo tú con un detalle compartido",
+    "series_title": "El mensaje perfecto que escribió ChatGPT",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T09:32:00+01:00",
+        "request_id": "36df1d354d3c4b1f8ea3aefe1cd43fe6",
+        "job_id": "8ec9589547bf4713b2557919ea697ad3",
+        "failed": [],
+        "at": "2026-12-13T11:01:35+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T10:32:00+01:00",
+            "job_id": "b691e984a47e42e190f62d8052dd7e98",
+            "request_id": "a6ac9f886621468a88a5efd3d086f16e"
+          }
+        ]
+      }
+    ],
+    "book": null
   }
 ]

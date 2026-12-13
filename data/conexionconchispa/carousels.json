@@ -166,5 +166,41 @@
         "reach": 6
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13T13:30:00+01:00",
+    "topic": "Cómo saber si le gustas: 6 señales en persona y por mensaje",
+    "title": "Cómo saber si le gustas: 6 señales claras",
+    "kicker": "Las claves",
+    "subtitle": "Deja de analizar cada mensaje con tus amigas. La última es la que nunca falla.",
+    "slides": [
+      {
+        "title": "Te pregunta y repregunta",
+        "text": "No solo pregunta: recuerda lo que contaste y vuelve sobre ello. Si te dice «¿al final qué tal la entrevista?», te está escuchando de verdad."
+      },
+      {
+        "title": "Busca tu mirada",
+        "text": "Te mira cuando hablas y, al reírse, te mira a ti. Solemos buscar con los ojos a la persona que nos interesa cuando algo nos hace gracia."
+      },
+      {
+        "title": "Su cuerpo apunta hacia ti",
+        "text": "Pies y torso orientados hacia ti, se inclina al hablar, acorta distancia. Es consejo práctico, no ciencia exacta: fíjate en el conjunto, no en un gesto suelto."
+      },
+      {
+        "title": "Te escribe sin excusa",
+        "text": "Te manda una canción, un meme o un «me he acordado de ti». Nadie inicia conversaciones sin motivo con alguien que le da igual."
+      },
+      {
+        "title": "Hace hueco en su agenda",
+        "text": "«Estoy liadísimo» sin alternativa es un no. «Esta semana no puedo, ¿el sábado?» es un sí. Quien quiere verte busca el día."
+      },
+      {
+        "title": "Propone planes concretos",
+        "text": "La señal que no falla: día, hora y sitio. «A ver si quedamos» es humo; «¿el jueves a las 8 en ese italiano?» es interés real."
+      }
+    ],
+    "job_id": "f0e2957d3fd346ff9fe46b88ee0eaec6",
+    "request_id": "f81854524f8d45b08efeac9a49aeb97d"
   }
 ]
