@@ -56,13 +56,22 @@ def _clean(text: str) -> str:
     return _DROP.sub("", text).strip()
 
 
+def _yt_desc(text: str, limit: int = 4900) -> str:
+    """YouTube cuenta el límite de 5000 en bytes UTF-8 (tildes y emojis ocupan más): recorta por bytes, a final de línea."""
+    b = (text or "").encode("utf-8")
+    if len(b) <= limit:
+        return text
+    cut = b[:limit].decode("utf-8", "ignore")
+    return cut[:cut.rfind("\n")] if "\n" in cut[limit // 2:] else cut
+
+
 def publish_youtube(video: Path, title: str, description: str, tags: list[str], cfg: dict, key: str,
                     scheduled_at: Optional[datetime] = None, thumb: Optional[Path] = None) -> dict:
     """Vídeo largo solo en YouTube (recopilaciones), programado a la hora indicada."""
     pcfg = cfg["publish"]
     ai = "true" if pcfg.get("label_as_ai", False) else "false"
     fields = [("user", cfg["channel"]["profile"]), ("platform[]", "youtube"), ("title", title[:100]),
-              ("youtube_title", title[:100]), ("youtube_description", description[:5000]),
+              ("youtube_title", title[:100]), ("youtube_description", _yt_desc(description)),
               ("privacyStatus", pcfg.get("youtube_privacy", "public")), ("selfDeclaredMadeForKids", "false"),
               ("containsSyntheticMedia", ai), ("defaultLanguage", "es"), ("defaultAudioLanguage", "es"),
               ("external_id", key)]
@@ -198,7 +207,7 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
         if not follow and tag_line:
             follow = f"\n\n▶ {tag_line}"
         desc = f"{_clean(script.youtube_description)}{follow}\n\n{_hashtags(script, brand)}"
-        fields += [("youtube_title", script.youtube_title[:100]), ("youtube_description", desc[:5000]),
+        fields += [("youtube_title", script.youtube_title[:100]), ("youtube_description", _yt_desc(desc)),
                    ("privacyStatus", pcfg.get("youtube_privacy", "public")),
                    ("selfDeclaredMadeForKids", "false"), ("containsSyntheticMedia", ai)]
         fields += [("tags[]", t.lstrip("#")) for t in script.hashtags]
@@ -521,7 +530,7 @@ def ensure_playlist(cfg: dict, fmt: str) -> str:
     if not pid:
         desc = f"{title}. {cfg['channel'].get('tagline', '')} Un vídeo nuevo cada día."
         r = requests.post(f"{API}/uploadposts/youtube/playlists", headers=headers, timeout=60,
-                          json={"user": user, "title": title[:150], "description": desc[:5000],
+                          json={"user": user, "title": title[:150], "description": _yt_desc(desc),
                                 "privacy_status": "public", "default_language": "es"})
         print(f"  lista de YouTube «{title}»: {r.status_code} {r.text[:300]}")
         if r.status_code < 300:
