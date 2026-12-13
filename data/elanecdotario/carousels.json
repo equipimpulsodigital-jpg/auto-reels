@@ -254,5 +254,41 @@
     ],
     "job_id": "18659735f4b44b2fbdcdb150a5ecaad5",
     "request_id": "252dc9376fb647ce9f33b7444e0d64af"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15T13:30:00+01:00",
+    "topic": "El secuestro aéreo de D. B. Cooper (1971) explicado en 6 claves",
+    "title": "D. B. Cooper: el hombre que saltó y desapareció",
+    "kicker": "Caso sin resolver",
+    "subtitle": "Secuestró un avión, cobró 200.000 dólares y se lanzó al vacío. Nadie sabe quién era",
+    "slides": [
+      {
+        "title": "Un pasajero tranquilo",
+        "text": "24 de noviembre de 1971. Un hombre de traje que se hace llamar Dan Cooper sube al vuelo 305 de Northwest Orient, de Portland a Seattle. Pide un bourbon."
+      },
+      {
+        "title": "La nota a la azafata",
+        "text": "Le entrega una nota: lleva una bomba. Abre el maletín y ella ve cables y cilindros rojos. Exige 200.000 dólares y cuatro paracaídas."
+      },
+      {
+        "title": "El canje en Seattle",
+        "text": "En Seattle recibe el dinero y los paracaídas, y libera a los 36 pasajeros. El FBI había fotocopiado los números de serie de los billetes."
+      },
+      {
+        "title": "El salto en la noche",
+        "text": "Ordena volar hacia México a baja altura. Sobre Washington, de noche y con lluvia, abre la escalera trasera del Boeing 727 y salta. Nunca más se le vio."
+      },
+      {
+        "title": "El dinero enterrado",
+        "text": "En 1980, un niño de 8 años encontró 5.800 dólares podridos en una orilla del río Columbia. Los números coincidían. Fue la única pista física del botín."
+      },
+      {
+        "title": "Un caso sin final",
+        "text": "El FBI investigó a cientos de sospechosos y cerró la investigación activa en 2016 sin un nombre. ¿Murió en el salto o vivió con el dinero? Nadie lo sabe."
+      }
+    ],
+    "job_id": "eb5a231fb0f344779b7a635e85d8b0da",
+    "request_id": "656619592e204cfebf6d77ae2829a185"
   }
 ]

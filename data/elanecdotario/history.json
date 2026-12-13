@@ -1114,7 +1114,7 @@
             "reach": 9
           },
           "youtube": {
-            "views": 1119,
+            "views": 1120,
             "likes": 26,
             "comments": 1,
             "shares": 0,
@@ -1126,11 +1126,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1134,
+      "views": 1135,
       "likes": 26,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1119,
+      "youtube_views": 1120,
       "updated": "2026-12-13",
       "skip_pct": 33.3,
       "avg_watch_s": 16.0,
@@ -2225,7 +2225,7 @@
             "view_pct": 59.3
           },
           "tiktok": {
-            "views": 628,
+            "views": 629,
             "likes": 16,
             "comments": 1,
             "shares": 0,
@@ -2239,7 +2239,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1457,
+      "views": 1458,
       "likes": 40,
       "comments": 3,
       "shares": 0,
@@ -2415,7 +2415,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 335,
+            "views": 336,
             "likes": 26,
             "comments": 1,
             "shares": 1,
@@ -2429,7 +2429,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1360,
+      "views": 1361,
       "likes": 40,
       "comments": 3,
       "shares": 1,
@@ -2963,7 +2963,7 @@
             "reach": 99
           },
           "youtube": {
-            "views": 343,
+            "views": 344,
             "likes": 5,
             "comments": 1,
             "shares": 1,
@@ -2985,11 +2985,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1071,
+      "views": 1072,
       "likes": 23,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 343,
+      "youtube_views": 344,
       "updated": "2026-12-13",
       "avg_watch_s": 12.8,
       "skip_pct": 44.4,
@@ -3077,13 +3077,14 @@
         "at": "2026-11-29T01:27:34+00:00",
         "stats": {
           "instagram": {
-            "views": 0,
+            "views": 1,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "skip_pct": 0.0,
+            "avg_watch_s": 2.1,
+            "skip_pct": 100.0,
             "saves": 0,
-            "reach": 0
+            "reach": 1
           },
           "youtube": {
             "views": 367,
@@ -3106,13 +3107,13 @@
     ],
     "book": null,
     "stats": {
-      "views": 575,
+      "views": 576,
       "likes": 18,
       "comments": 3,
       "shares": 0,
       "youtube_views": 367,
       "updated": "2026-12-13",
-      "skip_pct": 0.0,
+      "skip_pct": 100.0,
       "avg_watch_s": 8.5,
       "finish_pct": 10.1,
       "new_followers": 0
@@ -3377,12 +3378,12 @@
         "at": "2026-11-30T01:29:21+00:00",
         "stats": {
           "instagram": {
-            "views": 123,
+            "views": 124,
             "likes": 1,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 11.2,
-            "skip_pct": 31.2,
+            "skip_pct": 30.9,
             "saves": 0,
             "reach": 111
           },
@@ -3409,14 +3410,14 @@
     ],
     "book": null,
     "stats": {
-      "views": 1217,
+      "views": 1218,
       "likes": 39,
       "comments": 3,
       "shares": 0,
       "youtube_views": 902,
       "updated": "2026-12-13",
       "avg_watch_s": 10.6,
-      "skip_pct": 31.2,
+      "skip_pct": 30.9,
       "view_pct": 42.0,
       "finish_pct": 6.7,
       "new_followers": 1
@@ -4381,7 +4382,7 @@
             "likes": 10,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.5,
+            "avg_watch_s": 5.2,
             "finish_pct": 4.1,
             "new_followers": 0,
             "reach": 199
@@ -4404,7 +4405,7 @@
       "shares": 0,
       "youtube_views": 416,
       "updated": "2026-12-13",
-      "avg_watch_s": 7.8,
+      "avg_watch_s": 7.7,
       "skip_pct": 31.5,
       "view_pct": 31.3,
       "finish_pct": 4.1,
@@ -5897,6 +5898,34 @@
             "slot": "2026-12-15T11:12:00+01:00",
             "job_id": "ea91fe1b7ff442699c2ee7080a224955",
             "request_id": "f9528ba41df143d28d8b95678fe54f94"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 100,
+    "format": "caso_famoso",
+    "topic": "La bruja Bell (Adams, Tennessee, 1817-1820): la voz «Kate», la muerte de John Bell con un frasco de veneno y el gato, y que toda la historia procede del libro de Ingram de 1894; película «An American Haunting»",
+    "series_title": "La bruja Bell: el veneno junto a la cama",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T12:02:00+01:00",
+        "request_id": "de286461c83340b492e540168230661e",
+        "job_id": "a21eaa41448c4357ae6d12bf791036d2",
+        "failed": [],
+        "at": "2026-12-13T17:06:58+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T13:02:00+01:00",
+            "job_id": "1b5cc079536e44129a6de38ffecc2ebc",
+            "request_id": "82b90459a13d44dcb6b32b8a30690c93"
           }
         ]
       }
