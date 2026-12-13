@@ -166,5 +166,41 @@
         "reach": 73
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13T13:30:00+01:00",
+    "topic": "Por qué te cuesta decir que no y 6 trucos para hacerlo sin culpa",
+    "title": "Cómo decir que no sin sentirte culpable: 6 trucos",
+    "kicker": "Trucos",
+    "subtitle": "Tu cerebro odia el rechazo. Así lo engañas para poner límites sin drama.",
+    "slides": [
+      {
+        "title": "Por qué te cuesta tanto",
+        "text": "Somos animales sociales: el rechazo activa el miedo a quedar fuera del grupo. Además, sobreestimamos lo mucho que los demás se molestarán por un no."
+      },
+      {
+        "title": "Gana tiempo antes de responder",
+        "text": "Di «déjame mirarlo y te digo». Responder en caliente favorece el sí automático. Con unos minutos, decides tú y no la presión."
+      },
+      {
+        "title": "Usa «no hago» en vez de «no puedo»",
+        "text": "«No puedo» invita a buscar soluciones. «No suelo quedar entre semana» suena a norma personal y se discute menos."
+      },
+      {
+        "title": "Explica poco, no te justifiques",
+        "text": "Cada excusa extra es una puerta para negociar. Basta con un motivo breve o ninguno: «Esta vez no me viene bien»."
+      },
+      {
+        "title": "El sándwich amable",
+        "text": "Agradece, di que no y ofrece algo si quieres: «Gracias por pensar en mí, no llego, pero te paso un contacto». El no se oye más suave."
+      },
+      {
+        "title": "Cada sí es un no a otra cosa",
+        "text": "Si aceptas, ¿qué dejas de hacer? Tu descanso, tu gente, tu tiempo. Ponle nombre y el no deja de sentirse egoísta."
+      }
+    ],
+    "job_id": "bb704fb18a3f4f12be90810df9f48b93",
+    "request_id": "f700acdf6b934687874377d1a09b2cb1"
   }
 ]

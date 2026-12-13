@@ -2742,7 +2742,13 @@
       "view_pct": 65.2,
       "finish_pct": 6.5,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Más de 30 años después, Bárbara Rey ha sacado la cuenta pendiente."
+    ]
   },
   {
     "date": "2026-11-27",
@@ -5430,5 +5436,146 @@
       "finish_pct": 8.2,
       "new_followers": 0
     }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 100,
+    "format": "polemica_redes",
+    "topic": "Laura Matamoros dice en el pódcast «Esto es curro» que ser influencer es «mucho peor» que un horario de oficina; críticas (Dulceida, Pombo), rectificación en Instagram el 11-12-2026 y defensa de Makoke; antes fue dependienta, hizo camas y sirvió",
+    "series_title": "Laura Matamoros: ¿influencer peor que oficina?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T11:58:00+01:00",
+        "request_id": "1cba224d9ee14687809c7f688602227b",
+        "job_id": "590f19e88b7c4aed8ac7fe23b730f573",
+        "failed": [],
+        "at": "2026-12-13T09:29:40+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T12:58:00+01:00",
+            "job_id": "3cf8593fdad44d3a949fd05cc0c8d334",
+            "request_id": "6288f54d32554e3e95d086b964357dd8"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 101,
+    "format": "cotilleo",
+    "topic": "Timberlake reconoce en su docuserie de Apple TV (11-12-2026) que el «fallo de vestuario» de la Super Bowl de 2004 con Janet Jackson era un tirón ensayado (primero la falda, luego el corsé) y que debió «hacer más preguntas»; Janet le defiende: «Él no se lo merecía. Ni yo».",
+    "series_title": "Timberlake confiesa: el tirón a Janet estaba ensayado",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T15:57:00+01:00",
+        "request_id": "c066c07796444da9b7d3d406f7bfb7cb",
+        "job_id": "388617b2e0e443259453006242916887",
+        "failed": [],
+        "at": "2026-12-13T09:41:27+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T16:57:00+01:00",
+            "job_id": "374b3a0f380346eeb9d0414861635167",
+            "request_id": "987b3349aefc4761a8cafbdc9feb0184"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "format": "cotilleo",
+    "topic": "Bárbara Rey carga contra Loles León tras su mitin con Sánchez (24-N-2026) y revela un choque de los 90 en el programa de Raffaella Carrà; Loles no ha respondido",
+    "series_title": "Bárbara Rey contra Loles León: la cuenta pendiente de los 90",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T18:01:00+01:00",
+        "request_id": "45da7cf890a642869322f407a726edbf",
+        "job_id": "84e979f39b4f4f118482f0c01bbabf17",
+        "failed": [],
+        "at": "2026-12-13T09:51:55+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T19:01:00+01:00",
+            "job_id": "b1508ccd87954645985f0deba9f71921",
+            "request_id": "92ce0b36acb84cb8a9138ae579754217"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-27",
+    "book": null,
+    "number": 102
+  },
+  {
+    "date": "2026-12-13",
+    "number": 103,
+    "format": "dicho_vs_dato",
+    "topic": "Dicho vs dato: Puigdemont vuelve a Cataluña (12-12-2026) y dice que «la fórmula existe y sabemos que funciona»; datos: independentismo de 70 a 59 escaños (mayoría 68), CEO 45 % sí y 51 % no, y Aliança Catalana por delante de Junts en cinco encuestas",
+    "series_title": "Puigdemont vuelve: «La fórmula funciona», según los datos",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T21:11:00+01:00",
+        "request_id": "9a99d04d349c48678dfea29de87af1b6",
+        "job_id": "69eb08968b69408f931ba7f19b6e1e3a",
+        "failed": [],
+        "at": "2026-12-13T10:04:30+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T22:11:00+01:00",
+            "job_id": "12f215645c8a48a6a50a047469d24b95",
+            "request_id": "17322039c78044f68750bb40eb81b634"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 104,
+    "format": "cotilleo",
+    "topic": "Mar Flores responde a Carlo Costanzia en Y ahora Sonsoles (10-12-2026): «Vaya titulazo para un libro», le acusa de buscar titulares, dice que reunió sola 100.000 euros cuando él se jugaba la cárcel y que no han vuelto a su cuenta, y que trabaja para llevar a su nieto a Disney",
+    "series_title": "Mar Flores, su hijo y los 100.000 euros",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T10:10:00+01:00",
+        "request_id": "8ff33bd454784ab6be9fa2bd3a46326e",
+        "job_id": "f4098eddf43743a4b6dd3e11dfc0c1bf",
+        "failed": [],
+        "at": "2026-12-13T10:15:14+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T11:10:00+01:00",
+            "job_id": "16a6c4e4d23745539602363bd264b33c",
+            "request_id": "751de0c2d4004c7596be9a3ec5bd6bb5"
+          }
+        ]
+      }
+    ],
+    "book": null
   }
 ]
