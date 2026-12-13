@@ -1004,7 +1004,7 @@
             "reach": 157
           },
           "youtube": {
-            "views": 1005,
+            "views": 1006,
             "likes": 31,
             "comments": 1,
             "shares": 0,
@@ -1021,11 +1021,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1181,
+      "views": 1182,
       "likes": 33,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1005,
+      "youtube_views": 1006,
       "updated": "2026-12-13",
       "avg_watch_s": 11.1,
       "skip_pct": 31.6,
@@ -1467,7 +1467,7 @@
             "reach": 398
           },
           "youtube": {
-            "views": 1051,
+            "views": 1054,
             "likes": 20,
             "comments": 1,
             "shares": 0,
@@ -1489,11 +1489,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2254,
+      "views": 2257,
       "likes": 70,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1051,
+      "youtube_views": 1054,
       "updated": "2026-12-13",
       "avg_watch_s": 13.2,
       "skip_pct": 34.4,
@@ -1729,7 +1729,7 @@
             "view_pct": 41.6
           },
           "tiktok": {
-            "views": 687,
+            "views": 689,
             "likes": 19,
             "comments": 1,
             "shares": 0,
@@ -1743,7 +1743,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1929,
+      "views": 1931,
       "likes": 47,
       "comments": 3,
       "shares": 0,
@@ -2093,7 +2093,7 @@
             "reach": 453
           },
           "youtube": {
-            "views": 345,
+            "views": 346,
             "likes": 10,
             "comments": 2,
             "shares": 0,
@@ -2101,7 +2101,7 @@
             "view_pct": 54.8
           },
           "tiktok": {
-            "views": 1050,
+            "views": 1053,
             "likes": 30,
             "comments": 1,
             "shares": 0,
@@ -2115,11 +2115,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1984,
+      "views": 1988,
       "likes": 49,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 345,
+      "youtube_views": 346,
       "updated": "2026-12-13",
       "avg_watch_s": 13.2,
       "skip_pct": 35.1,
@@ -2225,7 +2225,7 @@
             "view_pct": 59.3
           },
           "tiktok": {
-            "views": 627,
+            "views": 628,
             "likes": 16,
             "comments": 1,
             "shares": 0,
@@ -2239,7 +2239,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1456,
+      "views": 1457,
       "likes": 40,
       "comments": 3,
       "shares": 0,
@@ -2374,7 +2374,13 @@
       "view_pct": 53.1,
       "finish_pct": 3.4,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Lo hicieron todo bien en urgencias. Ese fue el problema."
+    ]
   },
   {
     "date": "2026-11-26",
@@ -2409,7 +2415,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 334,
+            "views": 335,
             "likes": 26,
             "comments": 1,
             "shares": 1,
@@ -2423,7 +2429,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1359,
+      "views": 1360,
       "likes": 40,
       "comments": 3,
       "shares": 1,
@@ -2462,7 +2468,7 @@
             "reach": 137
           },
           "youtube": {
-            "views": 728,
+            "views": 731,
             "likes": 28,
             "comments": 1,
             "shares": 0
@@ -2487,11 +2493,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1080,
+      "views": 1083,
       "likes": 61,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 728,
+      "youtube_views": 731,
       "updated": "2026-12-13",
       "avg_watch_s": 6.9,
       "skip_pct": 30.9,
@@ -2532,7 +2538,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 187,
+            "views": 189,
             "likes": 16,
             "comments": 1,
             "shares": 0,
@@ -2546,7 +2552,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1401,
+      "views": 1403,
       "likes": 37,
       "comments": 3,
       "shares": 0,
@@ -3265,7 +3271,7 @@
             "view_pct": 33.3
           },
           "tiktok": {
-            "views": 225,
+            "views": 226,
             "likes": 7,
             "comments": 1,
             "shares": 0,
@@ -3279,7 +3285,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 563,
+      "views": 564,
       "likes": 13,
       "comments": 3,
       "shares": 0,
@@ -3871,7 +3877,7 @@
             "reach": 103
           },
           "youtube": {
-            "views": 924,
+            "views": 925,
             "likes": 13,
             "comments": 1,
             "shares": 0
@@ -3891,11 +3897,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1268,
+      "views": 1269,
       "likes": 20,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 924,
+      "youtube_views": 925,
       "updated": "2026-12-13",
       "avg_watch_s": 9.6,
       "skip_pct": 35.3,
@@ -4048,7 +4054,7 @@
             "reach": 138
           },
           "youtube": {
-            "views": 1029,
+            "views": 1030,
             "likes": 28,
             "comments": 1,
             "shares": 0,
@@ -4075,11 +4081,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1401,
+      "views": 1402,
       "likes": 35,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1029,
+      "youtube_views": 1030,
       "updated": "2026-12-13",
       "avg_watch_s": 9.6,
       "skip_pct": 28.4,
@@ -4185,7 +4191,7 @@
             "view_pct": 51.6
           },
           "tiktok": {
-            "views": 652,
+            "views": 653,
             "likes": 13,
             "comments": 1,
             "shares": 0,
@@ -4199,7 +4205,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1809,
+      "views": 1810,
       "likes": 33,
       "comments": 4,
       "shares": 0,
@@ -4251,7 +4257,7 @@
             "likes": 12,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 9.2,
+            "avg_watch_s": 8.6,
             "finish_pct": 8.3,
             "new_followers": 0,
             "reach": 206
@@ -4267,7 +4273,7 @@
       "shares": 0,
       "youtube_views": 543,
       "updated": "2026-12-13",
-      "avg_watch_s": 11.6,
+      "avg_watch_s": 11.4,
       "skip_pct": 38.5,
       "view_pct": 34.2,
       "finish_pct": 8.3,
@@ -4313,7 +4319,7 @@
             "likes": 5,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.5,
+            "avg_watch_s": 5.2,
             "finish_pct": 3.7,
             "new_followers": 0,
             "reach": 217
@@ -4329,7 +4335,7 @@
       "shares": 0,
       "youtube_views": 1077,
       "updated": "2026-12-13",
-      "avg_watch_s": 9.8,
+      "avg_watch_s": 9.7,
       "skip_pct": 36.1,
       "view_pct": 44.3,
       "finish_pct": 3.7,
@@ -4363,7 +4369,7 @@
             "reach": 110
           },
           "youtube": {
-            "views": 415,
+            "views": 416,
             "likes": 10,
             "comments": 1,
             "shares": 0,
@@ -4371,7 +4377,7 @@
             "view_pct": 31.3
           },
           "tiktok": {
-            "views": 213,
+            "views": 214,
             "likes": 10,
             "comments": 1,
             "shares": 0,
@@ -4392,11 +4398,11 @@
       "isbn": "9788491991496"
     },
     "stats": {
-      "views": 749,
+      "views": 751,
       "likes": 22,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 415,
+      "youtube_views": 416,
       "updated": "2026-12-13",
       "avg_watch_s": 7.8,
       "skip_pct": 31.5,
@@ -4741,7 +4747,7 @@
             "reach": 122
           },
           "youtube": {
-            "views": 1057,
+            "views": 1058,
             "likes": 20,
             "comments": 1,
             "shares": 0,
@@ -4763,11 +4769,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1217,
+      "views": 1218,
       "likes": 24,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1057,
+      "youtube_views": 1058,
       "updated": "2026-12-13",
       "avg_watch_s": 11.8,
       "skip_pct": 31.7,
@@ -5421,7 +5427,7 @@
             "reach": 22
           },
           "youtube": {
-            "views": 957,
+            "views": 961,
             "likes": 13,
             "comments": 2,
             "shares": 0
@@ -5441,11 +5447,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1604,
+      "views": 1608,
       "likes": 33,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 957,
+      "youtube_views": 961,
       "updated": "2026-12-13",
       "skip_pct": 31.8,
       "avg_watch_s": 5.0,
@@ -5497,7 +5503,7 @@
             "reach": 23
           },
           "youtube": {
-            "views": 295,
+            "views": 296,
             "likes": 15,
             "comments": 1,
             "shares": 0
@@ -5517,11 +5523,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 902,
+      "views": 903,
       "likes": 22,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 295,
+      "youtube_views": 296,
       "updated": "2026-12-13",
       "skip_pct": 34.8,
       "avg_watch_s": 5.9,
@@ -5755,5 +5761,146 @@
       "pitch": "La historiadora que reconstruyó el caso con los papeles del juicio y una pregunta: ¿ella lo sabía?",
       "looked_up": true
     }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 95,
+    "format": "caso_famoso",
+    "topic": "El crimen de Cuenca (1910-1926): dos campesinos confiesan bajo presión el asesinato del pastor «el Cepa», pasan unos 12 años presos y él reaparece vivo en 1926 pidiendo su partida de bautismo para casarse; la película de Pilar Miró (1979) fue secuestrada",
+    "series_title": "El crimen de Cuenca: el muerto que volvió para casarse",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T12:01:00+01:00",
+        "request_id": "aab304715d46427a96df131d338d767b",
+        "job_id": "fbeb44e104c14340aed7b6172f34b15c",
+        "failed": [],
+        "at": "2026-12-13T13:50:50+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T13:01:00+01:00",
+            "job_id": "56979bc33a6d4656823242a3d095427b",
+            "request_id": "f58138d8afdb4eb8b92a9b48af522ff4"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "format": "caso_con_giro",
+    "topic": "Gloria Ramírez (19/2/1994): su sangre enfermó a 23 sanitarios en urgencias; histeria colectiva según Sanidad o DMSO convertido en compuesto tóxico según el laboratorio Livermore",
+    "series_title": "La mujer tóxica de Riverside",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T15:58:00+01:00",
+        "request_id": "8adb2b00db324a3697093bbd55c5da4a",
+        "job_id": "9506118c06fe47e3a5d543c1e133f72f",
+        "failed": [],
+        "at": "2026-12-13T14:05:43+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T16:58:00+01:00",
+            "job_id": "07155806141f454ca5e3f93ddd515363",
+            "request_id": "1ac4ffda8f494aafaa876f4f69f1254f"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-26",
+    "book": null,
+    "number": 96
+  },
+  {
+    "date": "2026-12-13",
+    "number": 97,
+    "format": "ultimo_rastro",
+    "topic": "Desaparición de Glenn Miller sobre el Canal de la Mancha (15/12/1944): la frase de los paracaídas y el testimonio de Fred Shaw sobre las bombas aliadas descargadas en el mar",
+    "series_title": "La última conversación de Glenn Miller",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T18:07:00+01:00",
+        "request_id": "b486b39b972b44879a0ae13a1ce374d6",
+        "job_id": "22dfddbf60e042bcad19e6d27e725ade",
+        "failed": [],
+        "at": "2026-12-13T14:18:28+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T19:07:00+01:00",
+            "job_id": "2dc4a651c57847a1a053bb9a3630afbf",
+            "request_id": "5839c8d4d2fa4e87aba0606bb1225ceb"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 98,
+    "format": "caso_famoso",
+    "topic": "Caso JonBenét Ramsey (Boulder, 26/12/1996): la nota de rescate escrita con el bloc de la casa, los 118.000 $ de la prima del padre, el borrador ensayado, la exculpación por ADN de 2008 y el autor nunca identificado",
+    "series_title": "JonBenét Ramsey: la nota escrita dentro de casa",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T21:06:00+01:00",
+        "request_id": "0af64d3d7b4848a793908e06eeb1661f",
+        "job_id": "1bfb920055cf403cbde97b9c66867587",
+        "failed": [],
+        "at": "2026-12-13T14:30:23+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T22:06:00+01:00",
+            "job_id": "9206c24ff6d046ffb4e87e813c7d38b3",
+            "request_id": "a352dd98e7fb47858b48d1c3770b7b54"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 99,
+    "format": "caso_con_giro",
+    "topic": "Captura de Dennis Rader, el asesino BTK (Wichita, 2005), por los metadatos de un disquete después de que la policía le asegurara en el periódico que no se podía rastrear",
+    "series_title": "BTK: el asesino al que delató su propia pregunta",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T10:12:00+01:00",
+        "request_id": "e561ba9e51af4ea381f5a231876af670",
+        "job_id": "e2d14a737e194e91b4eed1bd5d96edb4",
+        "failed": [],
+        "at": "2026-12-13T14:44:13+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T11:12:00+01:00",
+            "job_id": "ea91fe1b7ff442699c2ee7080a224955",
+            "request_id": "f9528ba41df143d28d8b95678fe54f94"
+          }
+        ]
+      }
+    ],
+    "book": null
   }
 ]

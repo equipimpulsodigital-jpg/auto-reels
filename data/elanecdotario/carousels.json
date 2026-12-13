@@ -218,5 +218,41 @@
     ],
     "job_id": "6b3b9bb85382444cb147dcf959aec02a",
     "request_id": "11ce8055cba94643bab1c2f0cf99c74a"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14T13:30:00+01:00",
+    "topic": "La desaparición de los tres fareros de las islas Flannan (diciembre de 1900) en 6 claves",
+    "title": "Los 3 fareros que se esfumaron en 1900: 6 claves",
+    "kicker": "Caso real",
+    "subtitle": "Un faro apagado, una mesa sin recoger y un impermeable olvidado. Esto es lo que se sabe.",
+    "slides": [
+      {
+        "title": "Una isla en mitad de la nada",
+        "text": "Eilean Mòr, islas Flannan, Escocia. Allí vivían tres fareros: James Ducat, Thomas Marshall y Donald MacArthur. El faro se había encendido por primera vez solo un año antes."
+      },
+      {
+        "title": "15 de diciembre: el faro, apagado",
+        "text": "Esa noche, el vapor Archtor pasó cerca y vio que el faro no estaba encendido. Lo comunicó al llegar a puerto, pero nadie fue a comprobarlo enseguida."
+      },
+      {
+        "title": "El relevo encuentra la isla vacía",
+        "text": "El 26 de diciembre llegó el barco Hesperus. No había bandera, ni nadie esperando en el muelle. Dentro, las camas sin hacer y ni rastro de los tres hombres."
+      },
+      {
+        "title": "El detalle del impermeable",
+        "text": "Faltaban dos impermeables, pero el de MacArthur seguía en su gancho. ¿Por qué salió alguien en pleno invierno escocés sin abrigo? Es la pregunta que más inquieta."
+      },
+      {
+        "title": "La pista del embarcadero oeste",
+        "text": "El superintendente Robert Muirhead halló barandillas dobladas y una caja de cuerdas arrancada a unos 33 metros sobre el mar. Algo muy violento había golpeado allí."
+      },
+      {
+        "title": "La teoría oficial, y lo que falta",
+        "text": "Muirhead concluyó que una ola gigante los arrastró. Las famosas notas del diario sobre llantos y rezos son un invento posterior. Pero nunca se encontró ni un solo cuerpo."
+      }
+    ],
+    "job_id": "18659735f4b44b2fbdcdb150a5ecaad5",
+    "request_id": "252dc9376fb647ce9f33b7444e0d64af"
   }
 ]
