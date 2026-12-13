@@ -1172,7 +1172,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 215,
+            "views": 216,
             "likes": 8,
             "comments": 1,
             "shares": 0,
@@ -1193,7 +1193,7 @@
       "isbn": "9788490323762"
     },
     "stats": {
-      "views": 2705,
+      "views": 2706,
       "likes": 43,
       "comments": 4,
       "shares": 0,
@@ -1435,7 +1435,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 205,
+            "views": 206,
             "likes": 13,
             "comments": 0,
             "shares": 0,
@@ -1449,7 +1449,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1491,
+      "views": 1492,
       "likes": 33,
       "comments": 3,
       "shares": 0,
@@ -2072,7 +2072,7 @@
           },
           "youtube": {
             "views": 1013,
-            "likes": 20,
+            "likes": 19,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 17.0,
@@ -2094,7 +2094,7 @@
     "book": null,
     "stats": {
       "views": 1388,
-      "likes": 22,
+      "likes": 21,
       "comments": 3,
       "shares": 0,
       "youtube_views": 1013,
@@ -2612,7 +2612,13 @@
       "skip_pct": 23.4,
       "finish_pct": 16.6,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Lo primero que te pasaría siendo invisible es lo último que imaginas."
+    ]
   },
   {
     "date": "2026-11-27",
@@ -2836,7 +2842,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 827,
+            "views": 829,
             "likes": 26,
             "comments": 1,
             "shares": 1,
@@ -2850,7 +2856,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 2163,
+      "views": 2165,
       "likes": 40,
       "comments": 3,
       "shares": 1,
@@ -2956,7 +2962,7 @@
             "reach": 180
           },
           "youtube": {
-            "views": 1104,
+            "views": 1105,
             "likes": 9,
             "comments": 1,
             "shares": 0,
@@ -2985,11 +2991,11 @@
       "isbn": "9788449342837"
     },
     "stats": {
-      "views": 1659,
+      "views": 1660,
       "likes": 30,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1104,
+      "youtube_views": 1105,
       "updated": "2026-12-13",
       "avg_watch_s": 12.3,
       "skip_pct": 34.4,
@@ -3161,7 +3167,7 @@
             "reach": 215
           },
           "youtube": {
-            "views": 1399,
+            "views": 1405,
             "likes": 26,
             "comments": 1,
             "shares": 0,
@@ -3190,11 +3196,11 @@
       "isbn": "9788418967832"
     },
     "stats": {
-      "views": 1868,
+      "views": 1874,
       "likes": 38,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1399,
+      "youtube_views": 1405,
       "updated": "2026-12-13",
       "avg_watch_s": 18.1,
       "skip_pct": 22.3,
@@ -3632,7 +3638,7 @@
             "view_pct": 48.0
           },
           "tiktok": {
-            "views": 73,
+            "views": 74,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -3653,7 +3659,7 @@
       "isbn": "9788492422562"
     },
     "stats": {
-      "views": 1249,
+      "views": 1250,
       "likes": 16,
       "comments": 4,
       "shares": 0,
@@ -3760,7 +3766,7 @@
             "reach": 1304
           },
           "youtube": {
-            "views": 1818,
+            "views": 1819,
             "likes": 22,
             "comments": 1,
             "shares": 0,
@@ -3789,11 +3795,11 @@
       "isbn": "9788466314916"
     },
     "stats": {
-      "views": 3701,
+      "views": 3702,
       "likes": 45,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1818,
+      "youtube_views": 1819,
       "updated": "2026-12-13",
       "avg_watch_s": 14.3,
       "skip_pct": 24.1,
@@ -4149,7 +4155,7 @@
             "reach": 1416
           },
           "youtube": {
-            "views": 3613,
+            "views": 3614,
             "likes": 47,
             "comments": 6,
             "shares": 0
@@ -4174,11 +4180,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 5705,
+      "views": 5706,
       "likes": 87,
       "comments": 8,
       "shares": 0,
-      "youtube_views": 3613,
+      "youtube_views": 3614,
       "updated": "2026-12-13",
       "avg_watch_s": 16.2,
       "skip_pct": 27.5,
@@ -4349,7 +4355,7 @@
             "likes": 3,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.3,
+            "avg_watch_s": 10.0,
             "finish_pct": 14.1,
             "new_followers": 0,
             "reach": 220
@@ -4370,7 +4376,7 @@
       "shares": 0,
       "youtube_views": 1034,
       "updated": "2026-12-13",
-      "avg_watch_s": 14.8,
+      "avg_watch_s": 14.7,
       "skip_pct": 25.1,
       "view_pct": 63.4,
       "finish_pct": 14.1,
@@ -4394,12 +4400,12 @@
         "at": "2026-12-02T22:04:32+00:00",
         "stats": {
           "instagram": {
-            "views": 1595,
+            "views": 1596,
             "likes": 29,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 20.9,
-            "skip_pct": 26.9,
+            "skip_pct": 26.8,
             "saves": 1,
             "reach": 1147
           },
@@ -4416,7 +4422,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 12.7,
+            "avg_watch_s": 12.3,
             "finish_pct": 13.8,
             "new_followers": 0,
             "reach": 78
@@ -4426,14 +4432,14 @@
     ],
     "book": null,
     "stats": {
-      "views": 3650,
+      "views": 3651,
       "likes": 64,
       "comments": 4,
       "shares": 0,
       "youtube_views": 1971,
       "updated": "2026-12-13",
-      "avg_watch_s": 18.2,
-      "skip_pct": 26.9,
+      "avg_watch_s": 18.1,
+      "skip_pct": 26.8,
       "view_pct": 56.2,
       "finish_pct": 13.8,
       "new_followers": 0
@@ -5160,7 +5166,7 @@
             "reach": 662
           },
           "youtube": {
-            "views": 2128,
+            "views": 2167,
             "likes": 12,
             "comments": 2,
             "shares": 0
@@ -5179,11 +5185,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2972,
+      "views": 3011,
       "likes": 27,
       "comments": 4,
       "shares": 2,
-      "youtube_views": 2128,
+      "youtube_views": 2167,
       "updated": "2026-12-13",
       "avg_watch_s": 14.5,
       "skip_pct": 30.0,
@@ -5634,10 +5640,11 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 0,
+            "views": 1,
             "likes": 0,
             "comments": 0,
             "shares": 0,
+            "avg_watch_s": 0.5,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 0
@@ -5647,7 +5654,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1104,
+      "views": 1105,
       "likes": 12,
       "comments": 2,
       "shares": 0,
@@ -5709,7 +5716,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 200,
+            "views": 201,
             "likes": 10,
             "comments": 1,
             "shares": 0,
@@ -5728,7 +5735,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1562,
+      "views": 1563,
       "likes": 23,
       "comments": 4,
       "shares": 0,
@@ -5789,12 +5796,12 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 198,
+            "views": 199,
             "likes": 8,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 11.4,
-            "finish_pct": 10.7,
+            "finish_pct": 10.6,
             "new_followers": 0,
             "reach": 196
           }
@@ -5812,7 +5819,7 @@
     },
     "number": 90,
     "stats": {
-      "views": 384,
+      "views": 385,
       "likes": 13,
       "comments": 4,
       "shares": 0,
@@ -5820,7 +5827,7 @@
       "updated": "2026-12-13",
       "avg_watch_s": 13.4,
       "skip_pct": 25.7,
-      "finish_pct": 10.7,
+      "finish_pct": 10.6,
       "new_followers": 0
     }
   },
@@ -5983,5 +5990,161 @@
       "looked_up": true
     },
     "number": 95
+  },
+  {
+    "date": "2026-12-13",
+    "number": 96,
+    "format": "y_si_planeta",
+    "topic": "Qué pasaría segundo a segundo si una roca de 20 m explotara sobre Madrid: un destello más fuerte que el Sol, 30 Hiroshimas a 30 km de altura, calor sin ruido, ventanas que revientan al minuto 2, urgencias llenas de cortes y el giro de Cheliábinsk (2013): 1.500 heridos, casi todos por asomarse a mirar.",
+    "series_title": "¿Y si un meteorito explotara sobre Madrid?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T12:12:00+01:00",
+        "request_id": "a8dc9bb31d5940f197c7b81d47b19ffc",
+        "job_id": "7b0d0a21e23744a08c9bd090cea3b00f",
+        "failed": [],
+        "at": "2026-12-13T13:47:53+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T13:12:00+01:00",
+            "job_id": "3f723adfaf544b2884ba8883be6354cf",
+            "request_id": "265bd24eddcf4ecf8b1b3cd826038bb9"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 97,
+    "format": "y_si_humanidad",
+    "topic": "Qué pasaría si toda la humanidad hibernara de diciembre a marzo: comer como un oso (20.000 kcal), corazón a 10 latidos, nadie vigila las centrales, cuatro meses sin orinar (reciclar la urea), músculos intactos y el giro de los huesos de Atapuerca de hace 430.000 años que parecen de hibernar y enfermaron (Bartsiokas y Arsuaga 2020).",
+    "series_title": "¿Y si los humanos hibernáramos todo el invierno?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T16:12:00+01:00",
+        "request_id": "34868222eb4a4976b56e0f4c9cb45387",
+        "job_id": "ef0c29140f0046e6813b2b056424c14e",
+        "failed": [],
+        "at": "2026-12-13T14:01:59+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T17:12:00+01:00",
+            "job_id": "074cb2250d54496b89623a704dca7807",
+            "request_id": "1eacdb9575d044f3bd9b9069cb3c2d5d"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 98,
+    "format": "y_si_humanidad",
+    "topic": "Qué pasaría si toda la humanidad perdiera la dopamina: el móvil que da igual, no poder levantarse del sofá (como un párkinson), calles en silencio, sed sin ganas de beber y el giro de los ratones sin dopamina que morían de hambre con comida delante pero disfrutaban el azúcar (querer no es gustar; Palmiter 1995, Berridge 1998).",
+    "series_title": "¿Y si toda la humanidad se quedara sin dopamina?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T18:10:00+01:00",
+        "request_id": "53833735abba4b6ab0d2724d301b888e",
+        "job_id": "ea60f74192904833938ffd3189b05196",
+        "failed": [],
+        "at": "2026-12-13T14:15:06+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T19:10:00+01:00",
+            "job_id": "be70f8c350ba42efbe4690ddfeca9d3b",
+            "request_id": "6b7ba4e601174ccf830ecd6c10fb2bca"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Generación dopamina",
+      "author": "Anna Lembke",
+      "pitch": "Una psiquiatra de Stanford explica por qué el placer constante nos deja sin ganas.",
+      "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 99,
+    "format": "cuenta_atras",
+    "topic": "Qué pasaría si los humanos pudieran regenerarse como un ajolote: el dedo cortado con el jamón que vuelve a crecer, la piel sin cicatriz, el blastema, la pierna del abuelo amputado, corazones y médulas que se rehacen y el giro de que los niños regeneran la punta del dedo (Illingworth 1974) y el hígado vuelve a crecer desde un tercio.",
+    "series_title": "¿Y si pudiéramos regenerarnos como un ajolote?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T21:02:00+01:00",
+        "request_id": "2ff7e266ecf74b1891249c573aae7a44",
+        "job_id": "11740f5724c848a49b60bfa219fca8c9",
+        "failed": [],
+        "at": "2026-12-13T14:26:53+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T22:02:00+01:00",
+            "job_id": "70dbb99bb6d241709b8bc0222799b94b",
+            "request_id": "5255485105dc43dc9100fdcf61a2afa3"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "El cuerpo humano",
+      "author": "Bill Bryson",
+      "pitch": "Un viaje divertidísimo por todo lo que tu cuerpo hace sin que te enteres.",
+      "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "format": "y_si_tu",
+    "topic": "Qué te pasaría si despertaras invisible: el pijama que flota, salir desnuda, coches que no frenan, la comida visible en el estómago y el giro de que un ojo transparente no ve: estarías ciego.",
+    "series_title": "¿Y si despertaras invisible?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T09:56:00+01:00",
+        "request_id": "9d27bafaf6cc4d73b10f760d4d53b4a3",
+        "job_id": "bc75932ac4d34aa69f405817339ad2aa",
+        "failed": [],
+        "at": "2026-12-13T14:37:46+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T10:56:00+01:00",
+            "job_id": "cf6c6c6186174bfda5b0a3888c4a5243",
+            "request_id": "72c26f4b5bbc4caab34832ccefcb421b"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-27",
+    "book": {
+      "title": "¿Qué pasaría si...?",
+      "author": "Randall Munroe",
+      "pitch": "Respuestas científicas, serias y divertidísimas a las preguntas más absurdas que te hayas hecho.",
+      "looked_up": true
+    },
+    "number": 100
   }
 ]

@@ -208,5 +208,45 @@
     ],
     "job_id": "a8a361e38f98455bb7b5217def77eba9",
     "request_id": "768a2c0cf198475c95ea3af644b5e7b6"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "2026-12-14T13:30:00+01:00",
+    "topic": "¿Y si dejaras de beber agua? Lo que le pasa a tu cuerpo hora a hora y día a día",
+    "title": "¿Y si dejaras de beber agua? Esto le pasa a tu cuerpo",
+    "kicker": "Día a día",
+    "subtitle": "Tu cuerpo es un 60 % agua. Mira qué ocurre cuando deja de entrar.",
+    "slides": [
+      {
+        "title": "Hora 0: empieza la cuenta atrás",
+        "text": "Cada día pierdes unos 2 a 2,5 litros de agua al respirar, sudar y orinar. Sin reponerla, el balance pasa a negativo desde el primer momento."
+      },
+      {
+        "title": "Pierdes un 1-2 %: aparece la sed",
+        "text": "Con solo un 1-2 % menos de agua corporal ya tienes sed. Y con un 2 % la concentración y el rendimiento físico empiezan a bajar."
+      },
+      {
+        "title": "Día 1: tus riñones ahorran",
+        "text": "La hormona antidiurética ordena a los riñones retener agua. Orinas menos y la orina se vuelve oscura. Llegan el dolor de cabeza y el cansancio."
+      },
+      {
+        "title": "Día 2: la sangre se espesa",
+        "text": "Baja el volumen de sangre, así que el corazón late más rápido para compensar. Te mareas al levantarte, la piel pierde elasticidad y la boca se seca."
+      },
+      {
+        "title": "Pierdes un 10 %: zona peligrosa",
+        "text": "Llega la confusión, el pulso débil y casi no orinas. Sin agua para sudar, la temperatura corporal sube. Esto ya es una urgencia médica."
+      },
+      {
+        "title": "Día 3 o más: el límite",
+        "text": "La regla general es que aguantas unos 3 días, aunque con calor puede ser mucho menos y en reposo algo más. Los riñones fallan y el cuerpo colapsa."
+      },
+      {
+        "title": "Sin comida aguantas semanas",
+        "text": "Lo sorprendente: sin comer se puede sobrevivir varias semanas gracias a la grasa y el músculo. Pero el agua no se puede almacenar. Por eso es lo primero que te falta."
+      }
+    ],
+    "job_id": "7f73e74e16f5495ab86041e72af7a7aa",
+    "request_id": "72c612a2aa4246d48e52dd00f00ba37a"
   }
 ]
