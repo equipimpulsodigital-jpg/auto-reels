@@ -44,7 +44,7 @@
         "reach": 3
       },
       "tiktok": {
-        "views": 12,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -100,7 +100,7 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -238,5 +238,45 @@
     ],
     "job_id": "0cabce3bbca64fe9817bc67f1b94715c",
     "request_id": "c2448f0fef824e7dbd6d96320cb494c8"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "2026-12-15T13:30:00+01:00",
+    "topic": "Cómo pedir una segunda cita sin que sea incómodo, paso a paso",
+    "title": "Cómo pedir la segunda cita sin que sea incómodo",
+    "kicker": "Guía rápida",
+    "subtitle": "Del final de la primera al «¿quedamos el jueves?», paso a paso",
+    "slides": [
+      {
+        "title": "Siembra en la primera cita",
+        "text": "Si salió un tema que os encanta, apúntalo. «Tienes que probar ese ramen» es la excusa perfecta para volver a quedar."
+      },
+      {
+        "title": "Dilo en la despedida",
+        "text": "Un simple «Me lo he pasado muy bien, repetimos» en persona vale más que diez mensajes. Así ya sabe que hay interés."
+      },
+      {
+        "title": "Escribe el mismo día o al siguiente",
+        "text": "Nada de esperar tres días para parecer interesante. Un mensaje corto esa noche o al día siguiente transmite seguridad."
+      },
+      {
+        "title": "Propón un plan concreto",
+        "text": "«¿Quedamos algún día?» se queda en el aire. «¿Te apetece ir al mercado el sábado por la mañana?» es fácil de aceptar."
+      },
+      {
+        "title": "Dale dos opciones de día",
+        "text": "«¿Jueves o domingo?» le pone las cosas fáciles y evita el ping-pong de agendas que mata cualquier plan."
+      },
+      {
+        "title": "Si dice que no, cierra con elegancia",
+        "text": "«Sin problema, me alegro de haberte conocido.» Sin insistir ni reprochar. Respetar un no también dice mucho de ti."
+      },
+      {
+        "title": "La clave: que la segunda suba de nivel",
+        "text": "Si la primera fue un café, la segunda puede ser una actividad: museo, paseo, cocinar juntos. Hacer cosas nuevas juntos une más que otra charla."
+      }
+    ],
+    "job_id": "11bb5cd757ff483bad495b74d99b1404",
+    "request_id": "9485f8b70e974815ba95035ea524ecbb"
   }
 ]

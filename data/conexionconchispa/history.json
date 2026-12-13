@@ -2065,7 +2065,7 @@
             "view_pct": 72.5
           },
           "tiktok": {
-            "views": 21,
+            "views": 23,
             "likes": 1,
             "comments": 1,
             "shares": 0,
@@ -2086,7 +2086,7 @@
       "isbn": "9788466314916"
     },
     "stats": {
-      "views": 2312,
+      "views": 2314,
       "likes": 42,
       "comments": 3,
       "shares": 1,
@@ -3061,7 +3061,7 @@
             "reach": 1210
           },
           "youtube": {
-            "views": 1062,
+            "views": 1063,
             "likes": 24,
             "comments": 1,
             "shares": 0,
@@ -3087,11 +3087,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2516,
+      "views": 2517,
       "likes": 37,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1062,
+      "youtube_views": 1063,
       "updated": "2026-12-13",
       "avg_watch_s": 15.0,
       "skip_pct": 18.5,
@@ -4402,7 +4402,13 @@
       "view_pct": 73.9,
       "finish_pct": 0.0,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "37 culturas eligieron lo mismo antes que la belleza."
+    ]
   },
   {
     "date": "2026-11-29",
@@ -5072,7 +5078,7 @@
             "view_pct": 50.3
           },
           "tiktok": {
-            "views": 1,
+            "views": 2,
             "likes": 1,
             "comments": 1,
             "shares": 0,
@@ -5091,7 +5097,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2256,
+      "views": 2257,
       "likes": 29,
       "comments": 3,
       "shares": 0,
@@ -5961,7 +5967,7 @@
             "reach": 1108
           },
           "youtube": {
-            "views": 1113,
+            "views": 1116,
             "likes": 12,
             "comments": 2,
             "shares": 0,
@@ -5983,11 +5989,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2590,
+      "views": 2593,
       "likes": 23,
       "comments": 4,
       "shares": 3,
-      "youtube_views": 1113,
+      "youtube_views": 1116,
       "updated": "2026-12-13",
       "avg_watch_s": 20.1,
       "skip_pct": 30.4,
@@ -6286,11 +6292,11 @@
             "view_pct": 100.0
           },
           "tiktok": {
-            "views": 1,
+            "views": 3,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 4.4,
+            "avg_watch_s": 4.0,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 1
@@ -6300,7 +6306,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1930,
+      "views": 1932,
       "likes": 16,
       "comments": 4,
       "shares": 3,
@@ -6352,7 +6358,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 0.9,
+            "avg_watch_s": 0.5,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 1
@@ -6730,7 +6736,7 @@
             "reach": 1189
           },
           "youtube": {
-            "views": 476,
+            "views": 477,
             "likes": 8,
             "comments": 1,
             "shares": 0,
@@ -6751,11 +6757,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1879,
+      "views": 1880,
       "likes": 21,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 476,
+      "youtube_views": 477,
       "updated": "2026-12-13",
       "avg_watch_s": 16.6,
       "skip_pct": 27.7,
@@ -8002,14 +8008,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1336,
+            "views": 1337,
             "likes": 11,
             "comments": 1,
             "shares": 2,
             "avg_watch_s": 14.4,
             "skip_pct": 32.4,
             "saves": 8,
-            "reach": 1079
+            "reach": 1081
           },
           "youtube": {
             "views": 0,
@@ -8034,7 +8040,7 @@
     "book": null,
     "number": 125,
     "stats": {
-      "views": 1337,
+      "views": 1338,
       "likes": 11,
       "comments": 4,
       "shares": 2,
@@ -8069,10 +8075,50 @@
             "job_id": "a775699215d344faaa8cab141d861c55",
             "request_id": "0152638be0ea4ba7b67c32f824482220"
           }
-        ]
+        ],
+        "stats": {
+          "instagram": {
+            "views": 1381,
+            "likes": 16,
+            "comments": 1,
+            "shares": 2,
+            "avg_watch_s": 14.8,
+            "skip_pct": 26.7,
+            "saves": 0,
+            "reach": 1150
+          },
+          "youtube": {
+            "views": 469,
+            "likes": 5,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 81,
+            "likes": 3,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 8.5,
+            "finish_pct": 8.3,
+            "new_followers": 0,
+            "reach": 0
+          }
+        }
       }
     ],
-    "book": null
+    "book": null,
+    "stats": {
+      "views": 1931,
+      "likes": 24,
+      "comments": 3,
+      "shares": 2,
+      "youtube_views": 469,
+      "updated": "2026-12-13",
+      "avg_watch_s": 11.7,
+      "skip_pct": 26.7,
+      "finish_pct": 8.3,
+      "new_followers": 0
+    }
   },
   {
     "date": "2026-12-13",
@@ -8464,5 +8510,41 @@
       "pitch": "El investigador que predice rupturas explica cómo discutir sin destruiros.",
       "looked_up": true
     }
+  },
+  {
+    "date": "2026-12-13",
+    "format": "psicologia_atraccion",
+    "topic": "Regla del camarero en una cita + Buss (1989, 37 culturas): la amabilidad, por delante de la belleza; red flag: ser borde con el camarero; consejo: fijarte en tu cita y en cómo lo tratas tú",
+    "series_title": "Mira cómo trata al camarero",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-15",
+        "slot": "2026-12-15T11:41:00+01:00",
+        "request_id": "442008bcdacf4ad8a8c8341bd14ec3c2",
+        "job_id": "4e16386c88ef497281dc9d8440de5ca9",
+        "failed": [],
+        "at": "2026-12-13T17:06:21+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-15T12:41:00+01:00",
+            "job_id": "40ca5e84731b4dbcaee8d233bbb7f821",
+            "request_id": "7b090c2d8b0c4c18b4f155b4610b534f"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-29",
+    "book": {
+      "title": "La evolución del deseo",
+      "author": "David M. Buss",
+      "pitch": "El estudio en 37 culturas que reveló qué buscamos de verdad en una pareja.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/5258649-M.jpg",
+      "isbn": "9788420656472"
+    },
+    "number": 140
   }
 ]

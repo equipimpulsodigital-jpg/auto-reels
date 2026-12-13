@@ -1,6 +1,6 @@
 {
   "queue": [],
-  "last_published": "2026-12-13T14:49:05+00:00",
+  "last_published": "2026-12-13T17:06:21+00:00",
   "scheduled": [
     "2026-12-13T11:38:00+01:00",
     "2026-12-13T13:57:00+01:00",
@@ -15,9 +15,10 @@
     "2026-12-14T17:56:00+01:00",
     "2026-12-14T20:00:00+01:00",
     "2026-12-14T21:56:00+01:00",
-    "2026-12-15T09:35:00+01:00"
+    "2026-12-15T09:35:00+01:00",
+    "2026-12-15T11:41:00+01:00"
   ],
-  "since_recycle": 4,
+  "since_recycle": 0,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -130,6 +131,22 @@
       "post_id": "ZlIBmlR33JM",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_ecfedb8cd59e1dc4",
       "ok": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "¿Subes o no subes? La primera noche juntos",
+      "platform": "tiktok",
+      "post_id": "7718735445357563149",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_ef83bd0e04a2b1e3",
+      "ok": true
+    },
+    {
+      "date": "2026-12-13",
+      "title": "¿Subes o no subes? La primera noche juntos",
+      "platform": "youtube",
+      "post_id": "vgs6dnHe9mc",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_8b929092696d4dc3",
+      "ok": true
     }
   ],
   "carousels": [
@@ -137,6 +154,7 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ]
 }
