@@ -168,5 +168,45 @@
         "reach": 18
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "2026-12-13T13:30:00+01:00",
+    "topic": "¿Y si el Sol se apagara? Consecuencias del minuto 0 a millones de años",
+    "title": "¿Y si el Sol se apagara ahora mismo?",
+    "kicker": "Minuto a minuto",
+    "subtitle": "Durante 8 minutos no te enterarías. Lo que viene después es peor.",
+    "slides": [
+      {
+        "title": "Minuto 0: no notas nada",
+        "text": "La luz del Sol tarda unos 8 minutos y 20 segundos en llegar a la Tierra. Durante ese rato seguirías viendo un Sol que ya no existe."
+      },
+      {
+        "title": "Minuto 8: se hace de noche",
+        "text": "El cielo se apaga de golpe. La Luna también desaparece: no brilla por sí misma, solo refleja la luz del Sol. Seguirías viendo las estrellas."
+      },
+      {
+        "title": "La Tierra sale disparada",
+        "text": "La gravedad también viaja a la velocidad de la luz. A los 8 minutos dejamos de orbitar y seguimos en línea recta hacia el espacio, a unos 30 km/s."
+      },
+      {
+        "title": "Primera semana: bajo cero",
+        "text": "Sin luz, la fotosíntesis se detiene. Las plantas pequeñas mueren en días y la temperatura media de la superficie cae por debajo de 0 °C en una semana."
+      },
+      {
+        "title": "Primer año: -70 °C",
+        "text": "Según los cálculos más citados, en un año la superficie rondaría los -73 °C. Los océanos se congelan por arriba, pero el hielo aísla el agua de debajo."
+      },
+      {
+        "title": "Miles de años: aire congelado",
+        "text": "Con el tiempo, la Tierra se enfría tanto que el nitrógeno y el oxígeno del aire acabarían condensándose y cayendo al suelo como escarcha."
+      },
+      {
+        "title": "La vida que resistiría",
+        "text": "Bajo el hielo, el calor interno de la Tierra mantendría líquido el fondo del mar. Los microbios de las fuentes hidrotermales seguirían vivos millones de años."
+      }
+    ],
+    "job_id": "a8a361e38f98455bb7b5217def77eba9",
+    "request_id": "768a2c0cf198475c95ea3af644b5e7b6"
   }
 ]

@@ -2171,7 +2171,13 @@
       "view_pct": 89.7,
       "finish_pct": 15.8,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-13"
+    ],
+    "recycled_hooks": [
+      "Los edificios no se caerían. Eso es justo lo preocupante."
+    ]
   },
   {
     "date": "2026-11-26",
@@ -5817,5 +5823,165 @@
       "finish_pct": 10.7,
       "new_followers": 0
     }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 91,
+    "format": "y_si_humanidad",
+    "topic": "Qué pasaría si desapareciera todo el alcohol del planeta en plena época de cenas de Navidad: copas vacías, temblores a las 6 horas, delirium tremens al día 2 y hospitales desbordados, 2,6 millones de muertes menos al año (OMS 2024) y el giro de la mutación ADH4 de hace 10 millones de años (fruta fermentada, Carrigan 2014).",
+    "series_title": "¿Y si mañana desapareciera todo el alcohol?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T12:09:00+01:00",
+        "request_id": "5b5c0013b62f41349d085c6cb2fa697d",
+        "job_id": "d630e153536c4431a0f1d6f01c892e76",
+        "failed": [],
+        "at": "2026-12-13T09:31:48+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T13:09:00+01:00",
+            "job_id": "47823ee2cb864a969e7190c2fc3a5b60",
+            "request_id": "bb2685acaea147f3bb19229009c8d4ad"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 92,
+    "format": "y_si_humanidad",
+    "topic": "Qué pasaría si toda la humanidad envejeciera 50 años de golpe: el hijo de 8 años con cuerpo de 58, la madre de 120, 2.000 millones por encima de los 100, la mujer más joven con 50 (menopausia, ni un bebé más) y el giro de los embriones congelados a -196 °C que no envejecen (España guarda cientos de miles).",
+    "series_title": "¿Y si toda la humanidad envejeciera 50 años esta noche?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T16:05:00+01:00",
+        "request_id": "de8f625ca9cd4443aae13d1a8856df2e",
+        "job_id": "6e75f442c8ba4470b4177115e176c732",
+        "failed": [],
+        "at": "2026-12-13T09:48:18+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T17:05:00+01:00",
+            "job_id": "b519e31c229d4af98182c19bb63822e7",
+            "request_id": "ff6f67e4043a409eb9c6fe36300ed522"
+          }
+        ]
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 93,
+    "format": "cuenta_atras",
+    "topic": "Qué te pasaría hora a hora si tu sistema inmunitario se apagara entero: bacterias de la boca en la sangre, infección sin fiebre (la fiebre la fabrican las defensas), hongos el día 3, el intestino que te invade el día 7, la varicela que despierta y el giro de David Vetter, el niño de la burbuja (Houston, 1971-1984), al que su madre tocó por primera vez 15 días antes de morir.",
+    "series_title": "¿Y si tu sistema inmunitario se apagara?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T17:59:00+01:00",
+        "request_id": "744841484bf3443a81e8f3d2d3fd7de4",
+        "job_id": "ec2e3d8472f742838f4653b82e66a3db",
+        "failed": [],
+        "at": "2026-12-13T10:03:18+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T18:59:00+01:00",
+            "job_id": "3ce4eedf9fb94cbc914f87bc319da757",
+            "request_id": "b3b7482a5c834253a10d2e93a1723264"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Inmune",
+      "author": "Philipp Dettmer",
+      "pitch": "El creador de Kurzgesagt explica la guerra secreta que tu cuerpo libra cada segundo.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/14363489-M.jpg",
+      "isbn": "9788423433537"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "number": 94,
+    "format": "y_si_humanidad",
+    "topic": "Qué pasaría si desaparecieran todos los hongos del planeta: euforia sin moho ni pie de atleta, pan que no sube, Navidad sin cava ni roscón, adiós a la penicilina, plantas que pasan hambre sin micorrizas, madera que no se pudre y el giro del carbón del Carbonífero (Floudas 2012).",
+    "series_title": "¿Y si desaparecieran todos los hongos?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-13",
+        "slot": "2026-12-13T20:57:00+01:00",
+        "request_id": "574845a7418345688d9577fa0d3ea25b",
+        "job_id": "6c9bc90079a3465887c64fab6d158ffc",
+        "failed": [],
+        "at": "2026-12-13T10:15:47+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-13T21:57:00+01:00",
+            "job_id": "a1d44d5d21f14db2a32aaf4db5270fee",
+            "request_id": "1037ce50f43b4a3ca7e0069749fe0a40"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "La red oculta de la vida",
+      "author": "Merlin Sheldrake",
+      "pitch": "El biólogo que demuestra que los hongos sostienen bosques, comidas y hasta nuestra mente.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/13589955-M.jpg",
+      "isbn": "9788408235316"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "format": "y_si_planeta",
+    "topic": "Qué pasaría si todo el oxígeno de la Tierra desapareciera 5 segundos: oídos que revientan (presión de 2.000 m), llamas y motores que se apagan, el mito viral del hormigón desmontado y el giro de que el ozono también desaparece y el Sol quema sin filtro durante semanas.",
+    "series_title": "¿Y si la Tierra perdiera el oxígeno 5 segundos?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-14",
+        "slot": "2026-12-14T09:54:00+01:00",
+        "request_id": "96ebe0d4fe024d7b9c0ac228e6fdf4cb",
+        "job_id": "80d4d060f9004ca897689b6ff172f1c1",
+        "failed": [],
+        "at": "2026-12-13T10:26:52+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-14T10:54:00+01:00",
+            "job_id": "88a39fc6771749019fd2fad2670513a3",
+            "request_id": "cb3613fc739c4a059764316aeeef25d1"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-26",
+    "book": {
+      "title": "¿Y si...? Respuestas científicas serias a preguntas hipotéticas absurdas",
+      "author": "Randall Munroe",
+      "pitch": "Un exingeniero de la NASA responde con física real a las preguntas más locas que se te ocurran.",
+      "looked_up": true
+    },
+    "number": 95
   }
 ]
