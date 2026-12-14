@@ -298,5 +298,45 @@
     ],
     "job_id": "9da4dbf381b34751b9a763a3d31a259c",
     "request_id": "8a012dea12fb42529a6ccd8397d776a5"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16T13:30:00+01:00",
+    "topic": "7 trucos de psicología para causar buena primera impresión",
+    "title": "7 trucos para causar buena primera impresión",
+    "kicker": "Trucos de psicología",
+    "subtitle": "La gente te juzga en segundos. Esto es lo que se queda grabado.",
+    "slides": [
+      {
+        "title": "Todo empieza en segundos",
+        "text": "Un estudio de Willis y Todorov (Princeton, 2006) vio que juzgamos la confianza de una cara en una décima de segundo. Lo bueno: esa impresión se puede trabajar."
+      },
+      {
+        "title": "Llega con una sonrisa real",
+        "text": "Sonríe con los ojos, no solo con la boca. Una sonrisa auténtica se lee como cercanía y hace que el otro se relaje y te la devuelva."
+      },
+      {
+        "title": "Di su nombre una vez",
+        "text": "Repite su nombre al saludar: «Encantada, Laura». Suena atento y te ayuda a recordarlo. Una vez basta; más parece de vendedor."
+      },
+      {
+        "title": "Pregunta y deja hablar",
+        "text": "A la gente le gusta hablar de sí misma. Haz preguntas abiertas («¿Cómo acabaste en eso?») y escucha de verdad. Saldrán pensando que eres encantador."
+      },
+      {
+        "title": "Cuerpo abierto, móvil guardado",
+        "text": "Brazos sin cruzar, mirada a la cara y el móvil fuera de la mesa. Solo tenerlo a la vista transmite que hay algo más importante que esa persona."
+      },
+      {
+        "title": "Encuentra algo en común",
+        "text": "Tendemos a confiar en quien se nos parece. Busca un punto compartido (un sitio, una afición, un gusto) y menciónalo con naturalidad, sin forzar."
+      },
+      {
+        "title": "El final pesa más",
+        "text": "Por el efecto de recencia recordamos mejor lo último. Despídete con calidez y algo concreto: «Me ha encantado lo de tu viaje». Eso es lo que se llevan."
+      }
+    ],
+    "job_id": "cc9082c0fdda44d7afaeef6f9beb8d55",
+    "request_id": "76bef5c563384553b36ed9d0e4300055"
   }
 ]
