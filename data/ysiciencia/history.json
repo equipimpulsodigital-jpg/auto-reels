@@ -2842,7 +2842,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 833,
+            "views": 836,
             "likes": 26,
             "comments": 1,
             "shares": 1,
@@ -2856,7 +2856,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 2169,
+      "views": 2172,
       "likes": 40,
       "comments": 3,
       "shares": 1,
@@ -3309,7 +3309,7 @@
             "reach": 120
           },
           "youtube": {
-            "views": 1070,
+            "views": 1071,
             "likes": 32,
             "comments": 1,
             "shares": 0,
@@ -3331,11 +3331,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1397,
+      "views": 1398,
       "likes": 45,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 1070,
+      "youtube_views": 1071,
       "updated": "2026-12-14",
       "avg_watch_s": 13.2,
       "skip_pct": 48.7,
@@ -4424,7 +4424,7 @@
             "view_pct": 56.2
           },
           "tiktok": {
-            "views": 84,
+            "views": 85,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -4438,7 +4438,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 3653,
+      "views": 3654,
       "likes": 64,
       "comments": 4,
       "shares": 0,
@@ -5172,7 +5172,7 @@
             "reach": 662
           },
           "youtube": {
-            "views": 2243,
+            "views": 2244,
             "likes": 12,
             "comments": 2,
             "shares": 0
@@ -5191,11 +5191,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 3087,
+      "views": 3088,
       "likes": 27,
       "comments": 4,
       "shares": 2,
-      "youtube_views": 2243,
+      "youtube_views": 2244,
       "updated": "2026-12-14",
       "avg_watch_s": 14.5,
       "skip_pct": 30.0,
@@ -5722,11 +5722,11 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 201,
+            "views": 202,
             "likes": 10,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.3,
+            "avg_watch_s": 10.2,
             "finish_pct": 9.3,
             "new_followers": 0,
             "reach": 188
@@ -5741,13 +5741,13 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1563,
+      "views": 1564,
       "likes": 23,
       "comments": 4,
       "shares": 0,
       "youtube_views": 1180,
       "updated": "2026-12-14",
-      "avg_watch_s": 12.9,
+      "avg_watch_s": 12.8,
       "skip_pct": 33.3,
       "finish_pct": 9.3,
       "new_followers": 0
@@ -5881,7 +5881,7 @@
             "reach": 167
           },
           "youtube": {
-            "views": 1434,
+            "views": 1437,
             "likes": 35,
             "comments": 2,
             "shares": 0
@@ -5901,11 +5901,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1817,
+      "views": 1820,
       "likes": 43,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 1434,
+      "youtube_views": 1437,
       "updated": "2026-12-14",
       "avg_watch_s": 12.1,
       "skip_pct": 25.3,
@@ -5939,27 +5939,26 @@
               "instagram": {
                 "views": 0,
                 "likes": 0,
-                "comments": 1,
-                "shares": 0,
-                "reach": 0
+                "comments": 0,
+                "shares": 0
               }
             }
           }
         ],
         "stats": {
           "instagram": {
-            "views": 201,
+            "views": 224,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 18.0,
-            "skip_pct": 26.9,
+            "avg_watch_s": 18.3,
+            "skip_pct": 28.7,
             "saves": 0,
-            "reach": 151
+            "reach": 173
           },
           "youtube": {
-            "views": 1407,
-            "likes": 17,
+            "views": 1448,
+            "likes": 18,
             "comments": 5,
             "shares": 0
           },
@@ -5978,14 +5977,14 @@
     ],
     "book": null,
     "stats": {
-      "views": 1816,
-      "likes": 19,
+      "views": 1880,
+      "likes": 20,
       "comments": 9,
       "shares": 0,
-      "youtube_views": 1407,
+      "youtube_views": 1448,
       "updated": "2026-12-14",
-      "avg_watch_s": 13.7,
-      "skip_pct": 26.9,
+      "avg_watch_s": 13.8,
+      "skip_pct": 28.7,
       "finish_pct": 8.7,
       "new_followers": 0
     }
@@ -6016,23 +6015,22 @@
               "instagram": {
                 "views": 0,
                 "likes": 0,
-                "comments": 1,
-                "shares": 0,
-                "reach": 0
+                "comments": 0,
+                "shares": 0
               }
             }
           }
         ],
         "stats": {
           "instagram": {
-            "views": 554,
-            "likes": 2,
+            "views": 1211,
+            "likes": 8,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 14.5,
-            "skip_pct": 29.5,
+            "avg_watch_s": 15.8,
+            "skip_pct": 31.5,
             "saves": 0,
-            "reach": 374
+            "reach": 942
           },
           "youtube": {
             "views": 891,
@@ -6062,14 +6060,14 @@
       "isbn": "9788423433537"
     },
     "stats": {
-      "views": 1656,
-      "likes": 19,
+      "views": 2313,
+      "likes": 25,
       "comments": 2,
       "shares": 0,
       "youtube_views": 891,
       "updated": "2026-12-14",
-      "avg_watch_s": 11.3,
-      "skip_pct": 29.5,
+      "avg_watch_s": 11.9,
+      "skip_pct": 31.5,
       "finish_pct": 5.7,
       "new_followers": 0
     }
@@ -6109,17 +6107,17 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1403,
+            "views": 1405,
             "likes": 24,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 13.6,
-            "skip_pct": 21.6,
+            "skip_pct": 21.7,
             "saves": 0,
-            "reach": 1108
+            "reach": 1112
           },
           "youtube": {
-            "views": 1026,
+            "views": 1025,
             "likes": 14,
             "comments": 1,
             "shares": 0
@@ -6146,14 +6144,14 @@
       "isbn": "9788408235316"
     },
     "stats": {
-      "views": 2627,
+      "views": 2628,
       "likes": 44,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1026,
+      "youtube_views": 1025,
       "updated": "2026-12-14",
       "avg_watch_s": 11.8,
-      "skip_pct": 21.6,
+      "skip_pct": 21.7,
       "finish_pct": 10.7,
       "new_followers": 0
     }
@@ -6178,9 +6176,46 @@
             "kind": "story",
             "slot": "2026-12-14T10:54:00+01:00",
             "job_id": "88a39fc6771749019fd2fad2670513a3",
-            "request_id": "cb3613fc739c4a059764316aeeef25d1"
+            "request_id": "cb3613fc739c4a059764316aeeef25d1",
+            "stats": {
+              "instagram": {
+                "views": 0,
+                "likes": 0,
+                "comments": 1,
+                "shares": 0,
+                "reach": 0
+              }
+            }
           }
-        ]
+        ],
+        "stats": {
+          "instagram": {
+            "views": 229,
+            "likes": 1,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 14.7,
+            "skip_pct": 33.5,
+            "saves": 0,
+            "reach": 167
+          },
+          "youtube": {
+            "views": 0,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 207,
+            "likes": 2,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 7.0,
+            "finish_pct": 9.6,
+            "new_followers": 0,
+            "reach": 0
+          }
+        }
       }
     ],
     "recycled_from": "2026-11-26",
@@ -6190,7 +6225,19 @@
       "pitch": "Un exingeniero de la NASA responde con física real a las preguntas más locas que se te ocurran.",
       "looked_up": true
     },
-    "number": 95
+    "number": 95,
+    "stats": {
+      "views": 436,
+      "likes": 3,
+      "comments": 3,
+      "shares": 0,
+      "youtube_views": 0,
+      "updated": "2026-12-14",
+      "avg_watch_s": 10.8,
+      "skip_pct": 33.5,
+      "finish_pct": 9.6,
+      "new_followers": 0
+    }
   },
   {
     "date": "2026-12-13",
@@ -6215,10 +6262,50 @@
             "job_id": "3f723adfaf544b2884ba8883be6354cf",
             "request_id": "265bd24eddcf4ecf8b1b3cd826038bb9"
           }
-        ]
+        ],
+        "stats": {
+          "instagram": {
+            "views": 20,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 11.5,
+            "skip_pct": 46.7,
+            "saves": 0,
+            "reach": 16
+          },
+          "youtube": {
+            "views": 1061,
+            "likes": 12,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 225,
+            "likes": 2,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 6.3,
+            "finish_pct": 3.3,
+            "new_followers": 0,
+            "reach": 0
+          }
+        }
       }
     ],
-    "book": null
+    "book": null,
+    "stats": {
+      "views": 1306,
+      "likes": 14,
+      "comments": 3,
+      "shares": 0,
+      "youtube_views": 1061,
+      "updated": "2026-12-14",
+      "skip_pct": 46.7,
+      "avg_watch_s": 6.3,
+      "finish_pct": 3.3,
+      "new_followers": 0
+    }
   },
   {
     "date": "2026-12-13",
@@ -6512,5 +6599,39 @@
       "looked_up": true
     },
     "number": 105
+  },
+  {
+    "date": "2026-12-14",
+    "number": 106,
+    "format": "y_si_humanidad",
+    "topic": "Qué pasaría si a las 9:14 toda la humanidad cambiara de cuerpo al azar: tus manos ajenas, uno de cada tres en India o China, tu madre que no habla español, una mujer de 80 años en el cuerpo de tu hija, uno de cada diez en la miseria y el giro del sorteo de nacer (el país explica más de la mitad de tu sueldo, Milanović 2015).",
+    "series_title": "¿Y si toda la humanidad cambiara de cuerpo?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-16",
+        "slot": "2026-12-16T12:10:00+01:00",
+        "request_id": "3c415560f9e54b38bf9b2b2bc98ff3bf",
+        "job_id": "685763ae8a5c4f4a908913c0b2952085",
+        "failed": [],
+        "at": "2026-12-14T18:28:12+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-16T13:10:00+01:00",
+            "job_id": "aec50eb401164286a351009f7ee0f0a5",
+            "request_id": "c738f050f540418da367fb620ec5197e"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Desigualdad mundial. Un nuevo enfoque para la era de la globalización",
+      "author": "Branko Milanović",
+      "pitch": "El economista que calculó cuánto de tu vida decide el lugar donde naces.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/13928458-M.jpg"
+    }
   }
 ]

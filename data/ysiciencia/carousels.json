@@ -304,5 +304,45 @@
     ],
     "job_id": "a29ba6dd25b44760827206eb85619b62",
     "request_id": "0d3a6a38cfed4a81afc2a3c967d04eb1"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16T13:30:00+01:00",
+    "topic": "¿Y si salieras al espacio sin traje? Lo que le pasa a tu cuerpo segundo a segundo",
+    "title": "¿Y si salieras al espacio sin traje?",
+    "kicker": "Segundo a segundo",
+    "subtitle": "Spoiler: no explotas. Lo que de verdad pasa es más raro",
+    "slides": [
+      {
+        "title": "Segundo 0: suelta el aire",
+        "text": "Si aguantas la respiración, el aire de tus pulmones se expande y puede romperlos. Lo primero para sobrevivir es exhalar."
+      },
+      {
+        "title": "Segundos 1-5: te hierve la saliva",
+        "text": "Sin presión, el agua hierve a la temperatura del cuerpo. La saliva y la humedad de los ojos burbujean, aunque no estén calientes."
+      },
+      {
+        "title": "Segundos 5-10: te hinchas",
+        "text": "Se forma vapor bajo la piel y puedes hincharte hasta el doble. Pero tu piel es elástica y resiste: no explotas como en las películas."
+      },
+      {
+        "title": "Segundos 10-15: apagón",
+        "text": "Tu sangre ya no lleva oxígeno al cerebro. En 1966, el técnico de la NASA Jim LeBlanc sufrió esto en una cámara de vacío y se desmayó en unos 14 segundos."
+      },
+      {
+        "title": "El frío no te congela",
+        "text": "El vacío no transmite calor, así que no te congelas al instante. Al sol, en cambio, te quemarías: la radiación ultravioleta llega sin filtro."
+      },
+      {
+        "title": "Minuto 1-2: la cuenta atrás",
+        "text": "Experimentos con animales en los años 60 indican que con presión de vuelta en unos 90 segundos se puede sobrevivir. Pasados unos 2 minutos, el daño es fatal."
+      },
+      {
+        "title": "El final feliz: LeBlanc vivió",
+        "text": "Le devolvieron la presión en segundos y despertó. Su último recuerdo: notar la saliva burbujeando en la lengua. Tuvo secuelas mínimas."
+      }
+    ],
+    "job_id": "ea631ea08dec44b9bd38e7463e92cdf9",
+    "request_id": "0f86feb3c06247e79cc4edfc7902e8c1"
   }
 ]
