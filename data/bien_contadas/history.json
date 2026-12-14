@@ -559,7 +559,7 @@
             "reach": 130
           },
           "youtube": {
-            "views": 513,
+            "views": 516,
             "likes": 12,
             "comments": 0,
             "shares": 0,
@@ -586,11 +586,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2460,
+      "views": 2463,
       "likes": 54,
       "comments": 0,
       "shares": 0,
-      "youtube_views": 1674,
+      "youtube_views": 1677,
       "updated": "2026-12-14",
       "avg_watch_s": 12.2,
       "skip_pct": 49.4,
@@ -919,7 +919,7 @@
             "reach": 120
           },
           "youtube": {
-            "views": 1201,
+            "views": 1202,
             "likes": 32,
             "comments": 2,
             "shares": 0,
@@ -941,11 +941,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1489,
+      "views": 1490,
       "likes": 52,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1201,
+      "youtube_views": 1202,
       "updated": "2026-12-14",
       "avg_watch_s": 18.3,
       "skip_pct": 26.7,
@@ -2878,7 +2878,13 @@
       "view_pct": 48.3,
       "finish_pct": 3.8,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-14"
+    ],
+    "recycled_hooks": [
+      "Resistieron 337 días por una guerra que ya habían perdido."
+    ]
   },
   {
     "date": "2026-11-27",
@@ -3169,7 +3175,7 @@
             "reach": 1117
           },
           "youtube": {
-            "views": 206,
+            "views": 207,
             "likes": 3,
             "comments": 1,
             "shares": 0,
@@ -3196,11 +3202,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2008,
+      "views": 2009,
       "likes": 59,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 206,
+      "youtube_views": 207,
       "updated": "2026-12-14",
       "avg_watch_s": 17.0,
       "skip_pct": 30.7,
@@ -4129,7 +4135,7 @@
             "view_pct": 46.5
           },
           "tiktok": {
-            "views": 196,
+            "views": 197,
             "likes": 3,
             "comments": 1,
             "shares": 0,
@@ -4150,7 +4156,7 @@
       "cover": "https://covers.openlibrary.org/b/id/14052155-M.jpg"
     },
     "stats": {
-      "views": 716,
+      "views": 717,
       "likes": 11,
       "comments": 3,
       "shares": 0,
@@ -4575,7 +4581,7 @@
             "view_pct": 34.5
           },
           "tiktok": {
-            "views": 179,
+            "views": 180,
             "likes": 4,
             "comments": 1,
             "shares": 0,
@@ -4589,7 +4595,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 534,
+      "views": 535,
       "likes": 11,
       "comments": 2,
       "shares": 0,
@@ -5128,14 +5134,14 @@
         "at": "2026-12-04T01:39:53+00:00",
         "stats": {
           "instagram": {
-            "views": 2244,
+            "views": 2245,
             "likes": 18,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 19.4,
             "skip_pct": 23.9,
             "saves": 1,
-            "reach": 1693
+            "reach": 1695
           },
           "youtube": {
             "views": 1086,
@@ -5158,7 +5164,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 3544,
+      "views": 3545,
       "likes": 40,
       "comments": 4,
       "shares": 0,
@@ -5338,7 +5344,7 @@
             "likes": 6,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.2,
+            "avg_watch_s": 9.7,
             "finish_pct": 12.7,
             "new_followers": 0,
             "reach": 202
@@ -5354,7 +5360,7 @@
       "shares": 0,
       "youtube_views": 1226,
       "updated": "2026-12-14",
-      "avg_watch_s": 13.0,
+      "avg_watch_s": 12.8,
       "skip_pct": 25.5,
       "view_pct": 41.1,
       "finish_pct": 12.7,
@@ -5415,7 +5421,7 @@
             "likes": 17,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 9.5,
+            "avg_watch_s": 8.8,
             "finish_pct": 8.6,
             "new_followers": 1,
             "reach": 224
@@ -5431,7 +5437,7 @@
       "shares": 0,
       "youtube_views": 350,
       "updated": "2026-12-14",
-      "avg_watch_s": 10.8,
+      "avg_watch_s": 10.5,
       "skip_pct": 40.5,
       "finish_pct": 8.6,
       "new_followers": 1
@@ -5491,7 +5497,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 1.4,
+            "avg_watch_s": 1.0,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 2
@@ -5567,7 +5573,6 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 21.0,
             "finish_pct": 100.0,
             "new_followers": 0,
             "reach": 0
@@ -5648,7 +5653,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 8.3,
+            "avg_watch_s": 7.7,
             "finish_pct": 4.0,
             "new_followers": 0,
             "reach": 91
@@ -5664,7 +5669,7 @@
       "shares": 0,
       "youtube_views": 1027,
       "updated": "2026-12-14",
-      "avg_watch_s": 12.5,
+      "avg_watch_s": 12.2,
       "skip_pct": 28.8,
       "finish_pct": 4.0,
       "new_followers": 0
@@ -5724,7 +5729,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 35.0,
+            "avg_watch_s": 34.5,
             "finish_pct": 50.0,
             "new_followers": 0,
             "reach": 1
@@ -5862,14 +5867,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2504,
+            "views": 2508,
             "likes": 27,
             "comments": 4,
             "shares": 0,
-            "avg_watch_s": 21.7,
-            "skip_pct": 21.7,
+            "avg_watch_s": 21.8,
+            "skip_pct": 21.6,
             "saves": 8,
-            "reach": 1845
+            "reach": 1855
           },
           "youtube": {
             "views": 1,
@@ -5900,14 +5905,14 @@
     },
     "number": 89,
     "stats": {
-      "views": 2505,
+      "views": 2509,
       "likes": 27,
       "comments": 7,
       "shares": 0,
       "youtube_views": 1,
       "updated": "2026-12-14",
-      "avg_watch_s": 21.7,
-      "skip_pct": 21.7,
+      "avg_watch_s": 21.8,
+      "skip_pct": 21.6,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -6032,7 +6037,7 @@
             "reach": 759
           },
           "youtube": {
-            "views": 181,
+            "views": 182,
             "likes": 1,
             "comments": 1,
             "shares": 0
@@ -6059,11 +6064,11 @@
       "isbn": "9788490623497"
     },
     "stats": {
-      "views": 1380,
+      "views": 1381,
       "likes": 18,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 181,
+      "youtube_views": 182,
       "updated": "2026-12-14",
       "avg_watch_s": 13.1,
       "skip_pct": 30.3,
@@ -6198,8 +6203,8 @@
             "reach": 1188
           },
           "youtube": {
-            "views": 1210,
-            "likes": 26,
+            "views": 1266,
+            "likes": 27,
             "comments": 2,
             "shares": 0
           },
@@ -6218,11 +6223,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2975,
-      "likes": 43,
+      "views": 3031,
+      "likes": 44,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 1210,
+      "youtube_views": 1266,
       "updated": "2026-12-14",
       "avg_watch_s": 15.1,
       "skip_pct": 23.4,
@@ -6263,14 +6268,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1910,
+            "views": 1912,
             "likes": 19,
             "comments": 1,
             "shares": 1,
             "avg_watch_s": 17.6,
             "skip_pct": 32.2,
             "saves": 3,
-            "reach": 1464
+            "reach": 1468
           },
           "youtube": {
             "views": 0,
@@ -6279,11 +6284,11 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 208,
+            "views": 209,
             "likes": 11,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 7.9,
+            "avg_watch_s": 7.8,
             "finish_pct": 7.4,
             "new_followers": 0,
             "reach": 0
@@ -6302,13 +6307,13 @@
     },
     "number": 94,
     "stats": {
-      "views": 2118,
+      "views": 2121,
       "likes": 30,
       "comments": 4,
       "shares": 1,
       "youtube_views": 0,
       "updated": "2026-12-14",
-      "avg_watch_s": 12.8,
+      "avg_watch_s": 12.7,
       "skip_pct": 32.2,
       "finish_pct": 7.4,
       "new_followers": 0
@@ -6358,7 +6363,7 @@
             "reach": 1046
           },
           "youtube": {
-            "views": 974,
+            "views": 971,
             "likes": 13,
             "comments": 1,
             "shares": 0
@@ -6378,11 +6383,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2555,
+      "views": 2552,
       "likes": 34,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 974,
+      "youtube_views": 971,
       "updated": "2026-12-14",
       "avg_watch_s": 10.6,
       "skip_pct": 36.3,
@@ -6414,11 +6419,10 @@
             "request_id": "b45e88736dda4d1f9a7c4a7491a5f50c",
             "stats": {
               "instagram": {
-                "views": 3,
+                "views": 0,
                 "likes": 0,
-                "comments": 1,
-                "shares": 0,
-                "reach": 0
+                "comments": 0,
+                "shares": 0
               }
             }
           }
@@ -6502,18 +6506,18 @@
         ],
         "stats": {
           "instagram": {
-            "views": 237,
+            "views": 246,
             "likes": 6,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 12.1,
-            "skip_pct": 33.6,
+            "avg_watch_s": 11.9,
+            "skip_pct": 34.2,
             "saves": 0,
-            "reach": 212
+            "reach": 220
           },
           "youtube": {
-            "views": 674,
-            "likes": 16,
+            "views": 811,
+            "likes": 18,
             "comments": 1,
             "shares": 0
           },
@@ -6537,14 +6541,14 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1130,
-      "likes": 31,
+      "views": 1276,
+      "likes": 33,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 674,
+      "youtube_views": 811,
       "updated": "2026-12-14",
       "avg_watch_s": 10.4,
-      "skip_pct": 33.6,
+      "skip_pct": 34.2,
       "finish_pct": 9.1,
       "new_followers": 0
     }
@@ -6570,33 +6574,42 @@
             "kind": "story",
             "slot": "2026-12-14T13:02:00+01:00",
             "job_id": "973b75d191b247a199dff686885170bc",
-            "request_id": "afcc822f112048a8b5ce7df4a30b523f"
+            "request_id": "afcc822f112048a8b5ce7df4a30b523f",
+            "stats": {
+              "instagram": {
+                "views": 2,
+                "likes": 0,
+                "comments": 1,
+                "shares": 0,
+                "reach": 0
+              }
+            }
           }
         ],
         "stats": {
           "instagram": {
-            "views": 164,
+            "views": 165,
             "likes": 0,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 8.7,
-            "skip_pct": 41.5,
+            "skip_pct": 42.0,
             "saves": 0,
-            "reach": 142
+            "reach": 143
           },
           "youtube": {
-            "views": 656,
+            "views": 758,
             "likes": 13,
             "comments": 1,
             "shares": 0
           },
           "tiktok": {
-            "views": 232,
+            "views": 233,
             "likes": 15,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 10.1,
-            "finish_pct": 12.2,
+            "finish_pct": 12.1,
             "new_followers": 0,
             "reach": 0
           }
@@ -6612,15 +6625,15 @@
       "isbn": "9788489779686"
     },
     "stats": {
-      "views": 1052,
+      "views": 1156,
       "likes": 28,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 656,
+      "youtube_views": 758,
       "updated": "2026-12-14",
       "avg_watch_s": 9.4,
-      "skip_pct": 41.5,
-      "finish_pct": 12.2,
+      "skip_pct": 42.0,
+      "finish_pct": 12.1,
       "new_followers": 0
     }
   },
@@ -6646,12 +6659,52 @@
             "job_id": "2e90374a24f44fafbcae2519e9e313c3",
             "request_id": "8039bf0c8f514054969be42c4ff6b590"
           }
-        ]
+        ],
+        "stats": {
+          "instagram": {
+            "views": 13,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 7.3,
+            "skip_pct": 40.0,
+            "saves": 0,
+            "reach": 9
+          },
+          "youtube": {
+            "views": 815,
+            "likes": 9,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 220,
+            "likes": 3,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 8.2,
+            "finish_pct": 5.7,
+            "new_followers": 0,
+            "reach": 0
+          }
+        }
       }
     ],
     "recycled_from": "2026-11-22",
     "book": null,
-    "number": 99
+    "number": 99,
+    "stats": {
+      "views": 1048,
+      "likes": 12,
+      "comments": 3,
+      "shares": 0,
+      "youtube_views": 815,
+      "updated": "2026-12-14",
+      "skip_pct": 40.0,
+      "avg_watch_s": 8.2,
+      "finish_pct": 5.7,
+      "new_followers": 0
+    }
   },
   {
     "date": "2026-12-13",
@@ -6940,6 +6993,76 @@
       "pitch": "La biografía que retrata al Goya más oscuro, del sordo de la Quinta al exilio en Burdeos.",
       "looked_up": true,
       "cover": "https://covers.openlibrary.org/b/id/75126-M.jpg"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "format": "error_historico",
+    "topic": "Sitio de Baler (1898-1899): unos 50 españoles resisten 337 días en una iglesia de Filipinas sin creer que España ya había firmado la paz; Martín Cerezo cree impostor al teniente coronel Aguilar y se rinde al leer en un periódico el destino a Málaga de un amigo.",
+    "series_title": "Los últimos de Filipinas: la guerra que no sabían perdida",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-16",
+        "slot": "2026-12-16T15:53:00+01:00",
+        "request_id": "82b00612ed27459fa2a43902cf706662",
+        "job_id": "61a41e60ae73434aa7bc392f554cac0e",
+        "failed": [],
+        "at": "2026-12-14T21:44:33+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-16T16:53:00+01:00",
+            "job_id": "8e47779d9b824cbfb6102c114a052819",
+            "request_id": "fb9cdf80f7cf47489d884b7987488c10"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-11-26",
+    "book": {
+      "title": "El sitio de Baler",
+      "author": "Saturnino Martín Cerezo",
+      "pitch": "Las memorias del teniente que resistió 337 días sin creer que la guerra había terminado.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/13448113-M.jpg",
+      "isbn": "9788494518409"
+    },
+    "number": 109
+  },
+  {
+    "date": "2026-12-14",
+    "number": 110,
+    "format": "punto_inflexion",
+    "topic": "Ley para la Reforma Política: las Cortes franquistas aprueban su propia disolución (18-XI-1976, 425 sí, 59 no, 13 abstenciones), el secuestro de Oriol por los GRAPO (11-XII) y el referéndum del 15-XII-1976 (94 % sí); Suárez había sido secretario general del Movimiento.",
+    "series_title": "El harakiri de las Cortes de Franco",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-16",
+        "slot": "2026-12-16T17:55:00+01:00",
+        "request_id": "530d76f40e40488aa6624b55661c41a0",
+        "job_id": "eda88bf79f2745afb786944d4a035405",
+        "failed": [],
+        "at": "2026-12-14T21:57:22+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-16T18:55:00+01:00",
+            "job_id": "2b87a924abf446ea9082d542f4856f7f",
+            "request_id": "07664567e68545d89364702d2c65d03f"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Así se hizo la Transición",
+      "author": "Victoria Prego",
+      "pitch": "La crónica minuciosa de cómo se desmontó una dictadura sin romper sus leyes.",
+      "looked_up": true,
+      "isbn": "9788401451416"
     }
   }
 ]
