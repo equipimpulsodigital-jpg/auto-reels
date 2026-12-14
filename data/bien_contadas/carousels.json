@@ -223,7 +223,7 @@
         "likes": 21,
         "comments": 0,
         "shares": 2,
-        "avg_watch_s": 12.7,
+        "avg_watch_s": 12.6,
         "finish_pct": 18.1,
         "new_followers": 0,
         "reach": 0
@@ -301,5 +301,41 @@
     ],
     "job_id": "e08ec6c9f5d64e369ccbd8242d927b1b",
     "request_id": "0337154365874d589c4165464fa867e5"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16T13:30:00+01:00",
+    "topic": "Origen de las 12 uvas de Nochevieja y las campanadas de la Puerta del Sol",
+    "title": "Por qué tomamos 12 uvas en Nochevieja",
+    "kicker": "La historia en 6 pasos",
+    "subtitle": "Empezó como una burla madrileña y acabó en todas las casas de España",
+    "slides": [
+      {
+        "title": "Una moda importada de Francia",
+        "text": "A finales del siglo XIX, la burguesía madrileña imitaba a la francesa: despedía el año con champán y uvas en cenas elegantes."
+      },
+      {
+        "title": "La burla de la Puerta del Sol",
+        "text": "Hacia 1880, grupos de madrileños se reunieron en la Puerta del Sol para comer uvas con las campanadas. Era una parodia de los ricos."
+      },
+      {
+        "title": "El reloj que lo cambió todo",
+        "text": "El reloj de la Real Casa de Correos, regalado por el relojero José Rodríguez Losada, se inauguró en 1866. Su campana marcaba el ritmo perfecto."
+      },
+      {
+        "title": "1909: una cosecha que sobraba",
+        "text": "Ese año hubo excedente de uva en la zona de Alicante. La prensa difundió las «uvas de la suerte» y la costumbre se extendió por toda España."
+      },
+      {
+        "title": "La tele lo hizo nacional",
+        "text": "TVE retransmitió las campanadas desde la Puerta del Sol a partir de los años 60. Desde entonces, medio país mira el mismo reloj a la vez."
+      },
+      {
+        "title": "El truco: no comas en los cuartos",
+        "text": "Antes de las 12 campanadas suenan los cuartos, cuatro dobles toques. Espera a que acaben. Luego tienes unos 3 segundos por uva: pélalas antes."
+      }
+    ],
+    "job_id": "4fe9893a28d04e09a961c7cf8a0377c1",
+    "request_id": "8052967ee25d4ae9bab58fef92debb45"
   }
 ]
