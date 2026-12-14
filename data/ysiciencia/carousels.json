@@ -267,7 +267,27 @@
       }
     ],
     "job_id": "7f73e74e16f5495ab86041e72af7a7aa",
-    "request_id": "72c612a2aa4246d48e52dd00f00ba37a"
+    "request_id": "72c612a2aa4246d48e52dd00f00ba37a",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 230,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 13.6,
+        "finish_pct": 17.8,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-15",
