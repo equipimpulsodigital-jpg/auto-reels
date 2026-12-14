@@ -1,6 +1,6 @@
 {
   "queue": [],
-  "last_published": "2026-12-13T19:59:18+00:00",
+  "last_published": "2026-12-14T14:48:21+00:00",
   "scheduled": [
     "2026-12-13T11:58:00+01:00",
     "2026-12-13T15:57:00+01:00",
@@ -10,9 +10,12 @@
     "2026-12-14T11:59:00+01:00",
     "2026-12-14T16:05:00+01:00",
     "2026-12-14T18:10:00+01:00",
-    "2026-12-14T20:57:00+01:00"
+    "2026-12-14T20:57:00+01:00",
+    "2026-12-15T09:54:00+01:00",
+    "2026-12-15T11:53:00+01:00",
+    "2026-12-15T16:11:00+01:00"
   ],
-  "since_recycle": 1,
+  "since_recycle": 4,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -124,6 +127,22 @@
       "platform": "youtube",
       "post_id": "TWB3gpEGT1A",
       "monitor_id": "jboix14@gmail.com_lacabezapordentro_6b2fc02c39c5a205",
+      "ok": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Puigdemont vuelve: «La fórmula funciona», según los datos",
+      "platform": "tiktok",
+      "post_id": "7718883634010246414",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_aa4521a3f04d4856",
+      "ok": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Puigdemont vuelve: «La fórmula funciona», según los datos",
+      "platform": "youtube",
+      "post_id": "Fuqm1hwqNnE",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_0dc5012d8417e9d2",
       "ok": true
     }
   ],
