@@ -112,7 +112,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.9,
+        "avg_watch_s": 7.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -228,7 +228,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 598,
+        "views": 600,
         "likes": 12,
         "comments": 0,
         "shares": 0,
@@ -273,7 +273,26 @@
       }
     ],
     "job_id": "18659735f4b44b2fbdcdb150a5ecaad5",
-    "request_id": "252dc9376fb647ce9f33b7444e0d64af"
+    "request_id": "252dc9376fb647ce9f33b7444e0d64af",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-15",
