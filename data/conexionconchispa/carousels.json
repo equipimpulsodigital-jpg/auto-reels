@@ -44,7 +44,7 @@
         "reach": 3
       },
       "tiktok": {
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -217,7 +217,7 @@
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 6.0,
-        "finish_pct": 2.5,
+        "finish_pct": 2.4,
         "new_followers": 0,
         "reach": 0
       }
@@ -298,5 +298,41 @@
     ],
     "job_id": "11bb5cd757ff483bad495b74d99b1404",
     "request_id": "9485f8b70e974815ba95035ea524ecbb"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "2026-12-16T13:30:00+01:00",
+    "topic": "Cómo mejorar tu perfil de app de citas para conseguir más matches: 6 cambios",
+    "title": "6 cambios en tu perfil para tener más matches",
+    "kicker": "Trucos de perfil",
+    "subtitle": "Se hacen en 10 minutos y el último es el que casi nadie aplica",
+    "slides": [
+      {
+        "title": "Primera foto: tu cara, con luz",
+        "text": "Sin gafas de sol, sin grupo y con luz natural. Es la foto que decide si siguen mirando, así que que se te vea bien y sonriendo."
+      },
+      {
+        "title": "Fuera las fotos de grupo",
+        "text": "Si tienen que adivinar quién eres, pasan. Deja como mucho una con amigos y que no sea de las primeras."
+      },
+      {
+        "title": "Enseña lo que haces, no solo tu cara",
+        "text": "Una foto cocinando, de excursión o tocando la guitarra da tema de conversación. Le estás regalando el primer mensaje."
+      },
+      {
+        "title": "Bio concreta, no «me gusta viajar»",
+        "text": "A todo el mundo le gusta viajar. Mejor: «Busco la mejor tortilla de Madrid, llevo 14 probadas». Lo concreto se recuerda."
+      },
+      {
+        "title": "Nada de listas de lo que no quieres",
+        "text": "«No quiero dramas ni gente falsa» suena a enfado. Habla de lo que te ilusiona: atrae más y dice más de ti."
+      },
+      {
+        "title": "Deja una pregunta fácil de contestar",
+        "text": "Termina la bio con algo como «¿Playa o montaña? Te leo». Así quien te dé like sabe qué escribirte y la charla arranca sola."
+      }
+    ],
+    "job_id": "594e7741ea5440fd9debf694ab694f07",
+    "request_id": "51e4465443284a7fa791649560666731"
   }
 ]
