@@ -112,7 +112,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.9,
+        "avg_watch_s": 7.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -172,7 +172,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 0.8,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -228,14 +227,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 600,
+        "views": 604,
         "likes": 12,
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 4.7,
         "finish_pct": 2.1,
         "new_followers": 0,
-        "reach": 0
+        "reach": 542
       }
     }
   },
@@ -284,10 +283,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
+        "avg_watch_s": 0.6,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
@@ -328,7 +328,27 @@
       }
     ],
     "job_id": "eb5a231fb0f344779b7a635e85d8b0da",
-    "request_id": "656619592e204cfebf6d77ae2829a185"
+    "request_id": "656619592e204cfebf6d77ae2829a185",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 215,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 5.4,
+        "finish_pct": 2.2,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-16",
@@ -365,5 +385,41 @@
     ],
     "job_id": "4d7f74d87a9e493f85efcf50fd0883cc",
     "request_id": "f980b97b228146199ad65f140193326d"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17T13:30:00+01:00",
+    "topic": "La señal Wow! captada por el radiotelescopio Big Ear en 1977, explicada en 6 claves",
+    "title": "La señal Wow!: 72 segundos que nadie ha explicado",
+    "kicker": "Caso abierto",
+    "subtitle": "En 1977 un telescopio captó algo del espacio. Nunca volvió a sonar.",
+    "slides": [
+      {
+        "title": "15 de agosto de 1977, Ohio",
+        "text": "El radiotelescopio Big Ear, de la Universidad Estatal de Ohio, escaneaba el cielo buscando señales artificiales. Esa noche registró un pico enorme durante 72 segundos."
+      },
+      {
+        "title": "Un astrónomo escribe «Wow!»",
+        "text": "Días después, el voluntario Jerry Ehman revisaba las impresiones. Vio la secuencia 6EQUJ5, la rodeó con bolígrafo rojo y anotó al margen: «Wow!»."
+      },
+      {
+        "title": "Qué significa 6EQUJ5",
+        "text": "Cada carácter es la intensidad de la señal. Los números van del 1 al 9 y las letras siguen subiendo: la U indica una señal unas 30 veces más fuerte que el ruido de fondo."
+      },
+      {
+        "title": "La frecuencia más sospechosa",
+        "text": "Llegó cerca de los 1420 MHz, la línea del hidrógeno. Es una banda protegida y la que, según muchos científicos, usaría una civilización para hacerse oír."
+      },
+      {
+        "title": "Nunca volvió a sonar",
+        "text": "Venía de la constelación de Sagitario. Ehman y su equipo apuntaron allí durante semanas, y otros telescopios lo intentaron después. Silencio total."
+      },
+      {
+        "title": "La explicación que llegó en 2024",
+        "text": "Descartada la teoría del cometa, un equipo con datos de Arecibo propuso que una nube de hidrógeno brilló de golpe por una fuente intensa. Es una hipótesis, no un cierre. El caso sigue abierto."
+      }
+    ],
+    "job_id": "81ee81629c974b558fccc0e7df8e32b3",
+    "request_id": "a8f21ac271ff40fba616046a1224bdb1"
   }
 ]
