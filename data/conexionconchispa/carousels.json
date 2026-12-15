@@ -48,10 +48,10 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 15.2,
-        "finish_pct": 20.0,
+        "avg_watch_s": 11.0,
+        "finish_pct": 12.5,
         "new_followers": 0,
-        "reach": 10
+        "reach": 14
       }
     }
   },
@@ -100,14 +100,14 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 16,
+        "views": 17,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.2,
+        "avg_watch_s": 4.7,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 5
+        "reach": 6
       }
     }
   },
@@ -160,7 +160,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.0,
+        "avg_watch_s": 0.5,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 6
@@ -219,7 +219,7 @@
         "avg_watch_s": 6.0,
         "finish_pct": 2.4,
         "new_followers": 0,
-        "reach": 0
+        "reach": 32
       }
     }
   },
@@ -317,7 +317,26 @@
       }
     ],
     "job_id": "11bb5cd757ff483bad495b74d99b1404",
-    "request_id": "9485f8b70e974815ba95035ea524ecbb"
+    "request_id": "9485f8b70e974815ba95035ea524ecbb",
+    "stats": {
+      "instagram": {
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 2
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-16",
@@ -354,5 +373,41 @@
     ],
     "job_id": "594e7741ea5440fd9debf694ab694f07",
     "request_id": "51e4465443284a7fa791649560666731"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17T13:30:00+01:00",
+    "topic": "Qué hacer si te quedas en blanco en una cita: 6 salvavidas para silencios incómodos",
+    "title": "Te quedas en blanco en la cita: 6 trucos para salir",
+    "kicker": "Salvavidas",
+    "subtitle": "El silencio incómodo tiene arreglo. El último truco lo cambia todo.",
+    "slides": [
+      {
+        "title": "Primero: respira y no lo dramatices",
+        "text": "Un silencio de unos segundos parece eterno solo para ti. Bebe un sorbo, sonríe y sigue. La otra persona casi seguro está igual de nerviosa."
+      },
+      {
+        "title": "Usa lo que tienes delante",
+        "text": "Comenta algo del sitio: la música, la carta, la gente. «¿Tú qué pedirías aquí si no fuera lo de siempre?» abre conversación sin esfuerzo."
+      },
+      {
+        "title": "Vuelve a algo que dijo antes",
+        "text": "«Oye, antes dijiste que habías vivido en Lisboa, ¿cómo fue?» Retomar un detalle demuestra que escuchas y te da tema para un buen rato."
+      },
+      {
+        "title": "Pregunta por historias, no datos",
+        "text": "Cambia «¿tienes hermanos?» por «¿cuál es la mayor liada que habéis hecho de pequeños?». Las historias se alargan solas; los datos se acaban en una palabra."
+      },
+      {
+        "title": "Ten tres comodines guardados",
+        "text": "Lleva pensadas tres preguntas fáciles: un viaje pendiente, el mejor plan de su semana, algo que esté aprendiendo. Saber que las tienes ya te quita presión."
+      },
+      {
+        "title": "El mejor truco: dilo en voz alta",
+        "text": "«Vale, me he quedado en blanco, culpa tuya por distraerme.» Reírte del silencio lo rompe al instante y te hace parecer segura. La sinceridad con humor gana."
+      }
+    ],
+    "job_id": "5367060d914947bc81d38e356eb5223d",
+    "request_id": "e272892178554b4d812f6c4d0a776e4b"
   }
 ]
