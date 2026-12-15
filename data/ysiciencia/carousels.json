@@ -162,7 +162,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.8,
+        "avg_watch_s": 5.5,
         "finish_pct": 5.3,
         "new_followers": 0,
         "reach": 18
@@ -225,7 +225,7 @@
         "avg_watch_s": 21.9,
         "finish_pct": 14.4,
         "new_followers": 0,
-        "reach": 0
+        "reach": 205
       }
     }
   },
@@ -278,12 +278,12 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 231,
+        "views": 233,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 13.6,
-        "finish_pct": 17.8,
+        "avg_watch_s": 13.5,
+        "finish_pct": 17.6,
         "new_followers": 0,
         "reach": 0
       }
@@ -323,7 +323,26 @@
       }
     ],
     "job_id": "a29ba6dd25b44760827206eb85619b62",
-    "request_id": "0d3a6a38cfed4a81afc2a3c967d04eb1"
+    "request_id": "0d3a6a38cfed4a81afc2a3c967d04eb1",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-16",
@@ -364,5 +383,45 @@
     ],
     "job_id": "ea631ea08dec44b9bd38e7463e92cdf9",
     "request_id": "0f86feb3c06247e79cc4edfc7902e8c1"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17T13:30:00+01:00",
+    "topic": "¿Y si dejaras de comer? Lo que le pasa a tu cuerpo hora a hora y día a día",
+    "title": "¿Y si dejaras de comer? Tu cuerpo, día a día",
+    "kicker": "Día a día",
+    "subtitle": "Bebiendo agua, pero sin un solo bocado. Así se las apaña tu cuerpo para sobrevivir.",
+    "slides": [
+      {
+        "title": "Horas 0-8: todavía vas lleno",
+        "text": "Tu cuerpo usa la glucosa de la última comida. La insulina baja poco a poco y empiezas a tirar de reservas."
+      },
+      {
+        "title": "Hora 24: se acaba el glucógeno",
+        "text": "El hígado guarda unos 100 gramos de glucógeno. En torno a un día se agota y el hambre aprieta: la hormona grelina sube en oleadas."
+      },
+      {
+        "title": "Días 2-3: modo cetosis",
+        "text": "Empiezas a quemar grasa y el hígado fabrica cuerpos cetónicos. Tu cerebro, que antes solo usaba glucosa, se adapta a usarlos como combustible."
+      },
+      {
+        "title": "Día 4: el hambre se calma",
+        "text": "Curiosamente, muchas personas en ayuno notan que el hambre baja tras los primeros días. Pero llegan el mareo, el frío y el cansancio."
+      },
+      {
+        "title": "Semanas 1-3: te comes a ti mismo",
+        "text": "El metabolismo se ralentiza para ahorrar energía. El cuerpo empieza a degradar proteínas, también de los músculos, y el sistema inmune se debilita."
+      },
+      {
+        "title": "Semanas 6-10: el límite",
+        "text": "Cuando se agota la grasa, el cuerpo consume el músculo del corazón. En la huelga de hambre de 1981, Bobby Sands murió tras 66 días."
+      },
+      {
+        "title": "El récord: 382 días sin comer",
+        "text": "Angus Barbieri, un escocés de 207 kilos, ayunó 382 días en 1965-66 con supervisión médica, agua y vitaminas. Perdió 125 kilos. No lo intentes."
+      }
+    ],
+    "job_id": "ee29bf80d9f24f7d802677bdf74941c1",
+    "request_id": "2b2dc9aa21ff46aa91dd5c8a5aec15d4"
   }
 ]
