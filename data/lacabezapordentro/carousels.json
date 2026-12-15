@@ -104,7 +104,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.9,
+        "avg_watch_s": 2.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -160,7 +160,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 3.6,
+        "avg_watch_s": 3.3,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 73
@@ -219,7 +219,7 @@
         "avg_watch_s": 3.6,
         "finish_pct": 2.2,
         "new_followers": 0,
-        "reach": 0
+        "reach": 81
       }
     }
   },
@@ -261,7 +261,27 @@
       }
     ],
     "job_id": "d94bc9de391c42679d21579c33101459",
-    "request_id": "1b5ede8c2bcd42a08d10de89dfa4fb22"
+    "request_id": "1b5ede8c2bcd42a08d10de89dfa4fb22",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 80,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 4.4,
+        "finish_pct": 2.4,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-15",
@@ -297,7 +317,26 @@
       }
     ],
     "job_id": "9da4dbf381b34751b9a763a3d31a259c",
-    "request_id": "8a012dea12fb42529a6ccd8397d776a5"
+    "request_id": "8a012dea12fb42529a6ccd8397d776a5",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-16",
@@ -338,5 +377,41 @@
     ],
     "job_id": "cc9082c0fdda44d7afaeef6f9beb8d55",
     "request_id": "76bef5c563384553b36ed9d0e4300055"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17T13:30:00+01:00",
+    "topic": "Por qué perdemos los papeles en una discusión y 6 trucos para mantener la calma",
+    "title": "6 trucos para no perder los papeles en una discusión",
+    "kicker": "Trucos de calma",
+    "subtitle": "Tu cerebro entra en modo alarma en segundos. Así recuperas el control.",
+    "slides": [
+      {
+        "title": "Tu cerebro cree que es un ataque",
+        "text": "Cuando te sientes atacado, la amígdala activa la respuesta de lucha o huida. Sube el pulso y la parte racional pierde fuerza. Por eso dices cosas que luego lamentas."
+      },
+      {
+        "title": "Ponle nombre a lo que sientes",
+        "text": "Di por dentro «estoy muy enfadado». Estudios de Matthew Lieberman muestran que etiquetar la emoción reduce la activación de la amígdala."
+      },
+      {
+        "title": "Respira más largo de lo que inspiras",
+        "text": "Inspira en 4 segundos y suelta el aire en 6 u 8. Alargar la exhalación ayuda a frenar el pulso y a bajar revoluciones."
+      },
+      {
+        "title": "Pide una pausa con fecha",
+        "text": "«Necesito 20 minutos y seguimos». No es huir: es dar tiempo a que baje la activación. La clave es volver de verdad a la hora dicha."
+      },
+      {
+        "title": "Cambia «tú siempre» por «yo siento»",
+        "text": "«Tú nunca escuchas» suena a ataque y provoca defensa. «Me siento ignorado cuando...» habla de ti y deja espacio para que el otro escuche."
+      },
+      {
+        "title": "Repite lo que te han dicho",
+        "text": "Antes de responder, resume: «Entonces te molesta que...». La otra persona se siente escuchada y baja el tono. Y tú ganas segundos para pensar."
+      }
+    ],
+    "job_id": "98b8abcd540a4466819ce1456008c97a",
+    "request_id": "c697b4f995f64d47906579e8dfc2c84b"
   }
 ]
