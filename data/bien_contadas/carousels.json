@@ -107,7 +107,7 @@
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 10.1,
+        "avg_watch_s": 9.4,
         "finish_pct": 14.3,
         "new_followers": 0,
         "reach": 45
@@ -167,7 +167,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 4.4,
+        "avg_watch_s": 4.2,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 33
@@ -226,7 +226,7 @@
         "avg_watch_s": 12.6,
         "finish_pct": 18.1,
         "new_followers": 0,
-        "reach": 0
+        "reach": 528
       }
     }
   },
@@ -320,7 +320,27 @@
       }
     ],
     "job_id": "e08ec6c9f5d64e369ccbd8242d927b1b",
-    "request_id": "0337154365874d589c4165464fa867e5"
+    "request_id": "0337154365874d589c4165464fa867e5",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 1.7,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-16",
@@ -357,5 +377,45 @@
     ],
     "job_id": "4fe9893a28d04e09a961c7cf8a0377c1",
     "request_id": "8052967ee25d4ae9bab58fef92debb45"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "2026-12-17T13:30:00+01:00",
+    "topic": "El golpe de Estado del 23-F (1981) explicado hora a hora",
+    "title": "El 23-F hora a hora: las 18 horas que pararon España",
+    "kicker": "Hora a hora",
+    "subtitle": "De los disparos en el Congreso al pacto del capó. Así se frenó el golpe.",
+    "slides": [
+      {
+        "title": "18:23: «¡Quieto todo el mundo!»",
+        "text": "23 de febrero de 1981. Se vota la investidura de Calvo-Sotelo. El teniente coronel Tejero entra en el Congreso con unos 200 guardias civiles y dispara al techo."
+      },
+      {
+        "title": "Tres hombres no se agacharon",
+        "text": "Casi todos los diputados se tiran al suelo. Adolfo Suárez, Gutiérrez Mellado y Santiago Carrillo siguen sentados. La cámara de TVE lo graba todo."
+      },
+      {
+        "title": "Tanques en las calles de Valencia",
+        "text": "Esa misma tarde, el general Milans del Bosch declara el estado de excepción en Valencia y saca los carros de combate a la calle."
+      },
+      {
+        "title": "La noche de los teléfonos",
+        "text": "Desde La Zarzuela, el rey Juan Carlos llama uno a uno a los capitanes generales. Mientras, un gobierno provisional de subsecretarios asume el poder civil."
+      },
+      {
+        "title": "1:14: el rey sale en televisión",
+        "text": "Vestido de capitán general, el rey pide en TVE mantener el orden constitucional. Para muchos, ese mensaje marcó el principio del fin del golpe."
+      },
+      {
+        "title": "El golpe dentro del golpe",
+        "text": "El general Armada entra en el Congreso con su propio plan: un gobierno presidido por él. Tejero lo rechaza. Los golpistas ni siquiera estaban de acuerdo entre sí."
+      },
+      {
+        "title": "El pacto firmado sobre un coche",
+        "text": "Al mediodía del 24, Tejero se rinde. Las condiciones se firman sobre el capó de un vehículo: el «pacto del capó». Los diputados salen libres tras casi 18 horas."
+      }
+    ],
+    "job_id": "99abe36e42c9451595378f5bc8ad273e",
+    "request_id": "c1a479a4f4e542b2bdbb495caaadbf6e"
   }
 ]
