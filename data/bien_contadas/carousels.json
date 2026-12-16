@@ -167,7 +167,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 4.2,
+        "avg_watch_s": 4.4,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 33
@@ -226,7 +226,7 @@
         "avg_watch_s": 12.6,
         "finish_pct": 18.1,
         "new_followers": 0,
-        "reach": 528
+        "reach": 539
       }
     }
   },
@@ -282,7 +282,7 @@
         "avg_watch_s": 4.9,
         "finish_pct": 3.3,
         "new_followers": 0,
-        "reach": 0
+        "reach": 215
       }
     }
   },

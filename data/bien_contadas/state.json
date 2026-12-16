@@ -1,6 +1,6 @@
 {
   "queue": [],
-  "last_published": "2026-12-15T22:33:31+00:00",
+  "last_published": "2026-12-16T01:02:13+00:00",
   "scheduled": [
     "2026-12-14T10:12:00+01:00",
     "2026-12-14T12:02:00+01:00",
@@ -20,9 +20,10 @@
     "2026-12-17T10:12:00+01:00",
     "2026-12-17T11:59:00+01:00",
     "2026-12-17T16:05:00+01:00",
-    "2026-12-17T18:11:00+01:00"
+    "2026-12-17T18:11:00+01:00",
+    "2026-12-17T21:12:00+01:00"
   ],
-  "since_recycle": 1,
+  "since_recycle": 2,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -182,6 +183,22 @@
       "platform": "youtube",
       "post_id": "W0sP1_QeqSE",
       "monitor_id": "jboix14@gmail.com_bien_contadas_5003c5176cd9b9c1",
+      "ok": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Ali Bey: el espía de Barcelona que entró en La Meca",
+      "platform": "tiktok",
+      "post_id": "7719450813898312993",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_27543e084ce08175",
+      "ok": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Ali Bey: el espía de Barcelona que entró en La Meca",
+      "platform": "youtube",
+      "post_id": "U0yhlGHznlQ",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_67f48301015e8de5",
       "ok": true
     }
   ],
