@@ -2274,7 +2274,7 @@
             "view_pct": 63.1
           },
           "tiktok": {
-            "views": 93,
+            "views": 95,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -2288,7 +2288,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1885,
+      "views": 1887,
       "likes": 47,
       "comments": 3,
       "shares": 0,
@@ -4154,7 +4154,13 @@
       "view_pct": 71.9,
       "finish_pct": 9.1,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-16"
+    ],
+    "recycled_hooks": [
+      "Un millón de casas: hay que construir más del doble que en el mejor año."
+    ]
   },
   {
     "date": "2026-12-02",
@@ -5194,7 +5200,7 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 72,
+            "views": 73,
             "likes": 2,
             "comments": 1,
             "shares": 0,
@@ -5208,7 +5214,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 3315,
+      "views": 3316,
       "likes": 17,
       "comments": 6,
       "shares": 1,
@@ -5498,7 +5504,7 @@
             "reach": 1207
           },
           "youtube": {
-            "views": 990,
+            "views": 991,
             "likes": 7,
             "comments": 2,
             "shares": 0
@@ -5518,11 +5524,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2596,
+      "views": 2597,
       "likes": 10,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 990,
+      "youtube_views": 991,
       "updated": "2026-12-16",
       "avg_watch_s": 11.3,
       "skip_pct": 26.5,
@@ -5945,19 +5951,19 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1359,
+            "views": 1360,
             "likes": 13,
             "comments": 5,
             "shares": 0,
             "avg_watch_s": 19.2,
             "skip_pct": 29.7,
             "saves": 0,
-            "reach": 1096
+            "reach": 1097
           },
           "youtube": {
-            "views": 682,
-            "likes": 8,
-            "comments": 4,
+            "views": 688,
+            "likes": 9,
+            "comments": 6,
             "shares": 0
           },
           "tiktok": {
@@ -5975,11 +5981,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2132,
-      "likes": 21,
-      "comments": 10,
+      "views": 2139,
+      "likes": 22,
+      "comments": 12,
       "shares": 0,
-      "youtube_views": 682,
+      "youtube_views": 688,
       "updated": "2026-12-16",
       "avg_watch_s": 14.0,
       "skip_pct": 29.7,
@@ -6108,7 +6114,7 @@
             "reach": 123
           },
           "youtube": {
-            "views": 1003,
+            "views": 1007,
             "likes": 7,
             "comments": 1,
             "shares": 0
@@ -6128,11 +6134,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1148,
+      "views": 1152,
       "likes": 7,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1003,
+      "youtube_views": 1007,
       "updated": "2026-12-16",
       "avg_watch_s": 10.6,
       "skip_pct": 28.7,
@@ -6184,7 +6190,7 @@
             "reach": 284
           },
           "youtube": {
-            "views": 311,
+            "views": 320,
             "likes": 3,
             "comments": 1,
             "shares": 0
@@ -6204,11 +6210,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 635,
+      "views": 644,
       "likes": 3,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 311,
+      "youtube_views": 320,
       "updated": "2026-12-16",
       "avg_watch_s": 13.0,
       "skip_pct": 28.0,
@@ -6326,14 +6332,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 164,
+            "views": 165,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 11.6,
-            "skip_pct": 28.7,
+            "avg_watch_s": 11.7,
+            "skip_pct": 28.5,
             "saves": 0,
-            "reach": 142
+            "reach": 144
           },
           "youtube": {
             "views": 626,
@@ -6342,12 +6348,12 @@
             "shares": 0
           },
           "tiktok": {
-            "views": 80,
+            "views": 82,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.1,
-            "finish_pct": 4.8,
+            "avg_watch_s": 6.0,
+            "finish_pct": 4.7,
             "new_followers": 0,
             "reach": 0
           }
@@ -6356,15 +6362,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 870,
+      "views": 873,
       "likes": 5,
       "comments": 3,
       "shares": 0,
       "youtube_views": 626,
       "updated": "2026-12-16",
       "avg_watch_s": 8.8,
-      "skip_pct": 28.7,
-      "finish_pct": 4.8,
+      "skip_pct": 28.5,
+      "finish_pct": 4.7,
       "new_followers": 0
     }
   },
@@ -6402,14 +6408,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 191,
+            "views": 193,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.6,
-            "skip_pct": 27.4,
+            "avg_watch_s": 10.5,
+            "skip_pct": 27.1,
             "saves": 0,
-            "reach": 165
+            "reach": 167
           },
           "youtube": {
             "views": 1,
@@ -6434,14 +6440,14 @@
     "book": null,
     "number": 112,
     "stats": {
-      "views": 213,
+      "views": 215,
       "likes": 0,
       "comments": 3,
       "shares": 0,
       "youtube_views": 1,
       "updated": "2026-12-16",
-      "avg_watch_s": 10.6,
-      "skip_pct": 27.4,
+      "avg_watch_s": 10.5,
+      "skip_pct": 27.1,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -6481,17 +6487,17 @@
         ],
         "stats": {
           "instagram": {
-            "views": 697,
-            "likes": 3,
+            "views": 1027,
+            "likes": 5,
             "comments": 1,
             "shares": 1,
-            "avg_watch_s": 12.9,
-            "skip_pct": 25.9,
+            "avg_watch_s": 13.3,
+            "skip_pct": 25.1,
             "saves": 1,
-            "reach": 567
+            "reach": 820
           },
           "youtube": {
-            "views": 625,
+            "views": 628,
             "likes": 2,
             "comments": 1,
             "shares": 0
@@ -6518,14 +6524,14 @@
       "isbn": "9788445019580"
     },
     "stats": {
-      "views": 1695,
-      "likes": 6,
+      "views": 2028,
+      "likes": 8,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 625,
+      "youtube_views": 628,
       "updated": "2026-12-16",
-      "avg_watch_s": 8.5,
-      "skip_pct": 25.9,
+      "avg_watch_s": 8.7,
+      "skip_pct": 25.1,
       "finish_pct": 1.3,
       "new_followers": 0
     }
@@ -6553,10 +6559,50 @@
             "job_id": "572e49f07bcb49f98849352f33b20097",
             "request_id": "fc0438a860eb4767910b882976cf56ea"
           }
-        ]
+        ],
+        "stats": {
+          "instagram": {
+            "views": 156,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 85.7,
+            "skip_pct": 19.8,
+            "saves": 0,
+            "reach": 132
+          },
+          "youtube": {
+            "views": 443,
+            "likes": 12,
+            "comments": 1,
+            "shares": 0
+          },
+          "tiktok": {
+            "views": 74,
+            "likes": 0,
+            "comments": 1,
+            "shares": 0,
+            "avg_watch_s": 8.4,
+            "finish_pct": 6.7,
+            "new_followers": 0,
+            "reach": 0
+          }
+        }
       }
     ],
-    "book": null
+    "book": null,
+    "stats": {
+      "views": 673,
+      "likes": 12,
+      "comments": 3,
+      "shares": 0,
+      "youtube_views": 443,
+      "updated": "2026-12-16",
+      "avg_watch_s": 47.1,
+      "skip_pct": 19.8,
+      "finish_pct": 6.7,
+      "new_followers": 0
+    }
   },
   {
     "date": "2026-12-15",
@@ -6754,5 +6800,34 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2026-12-16",
+    "format": "dicho_vs_dato",
+    "topic": "Dicho vs dato: tras el 29-N se hace viral que Feijóo niega haber prometido un millón de viviendas, pero fue un error de transcripción de Politico (faltaba «públicas», Verificat 1-12-2026). El dato: el millón supone unas 250.000 al año y en 2024 se terminaron 100.980, el máximo en doce años (Ministerio de Vivienda).",
+    "series_title": "Feijóo, el millón de viviendas y la palabra que faltaba",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-17",
+        "slot": "2026-12-17T17:59:00+01:00",
+        "request_id": "e68590644cf24bd3849c2dd6e23fb559",
+        "job_id": "94c4ab99337c4fb5901aa3594f42120e",
+        "failed": [],
+        "at": "2026-12-16T15:57:12+00:00",
+        "extras": [
+          {
+            "kind": "story",
+            "slot": "2026-12-17T18:59:00+01:00",
+            "job_id": "06be0193b57a453eb03c52bd51a30bd9",
+            "request_id": "fb6f27093f4745be84e077c03264ec3f"
+          }
+        ]
+      }
+    ],
+    "recycled_from": "2026-12-02",
+    "book": null,
+    "number": 122
   }
 ]
