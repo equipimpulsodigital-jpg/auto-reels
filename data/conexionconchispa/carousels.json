@@ -160,7 +160,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 0.5,
+        "avg_watch_s": 1.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 6
@@ -212,11 +212,11 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 73,
+        "views": 74,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 6.0,
+        "avg_watch_s": 5.9,
         "finish_pct": 2.4,
         "new_followers": 0,
         "reach": 73

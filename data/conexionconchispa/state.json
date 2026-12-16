@@ -1,6 +1,6 @@
 {
   "queue": [],
-  "last_published": "2026-12-15T22:42:20+00:00",
+  "last_published": "2026-12-16T01:21:42+00:00",
   "scheduled": [
     "2026-12-14T09:32:00+01:00",
     "2026-12-14T11:50:00+01:00",
@@ -27,9 +27,11 @@
     "2026-12-17T11:40:00+01:00",
     "2026-12-17T13:52:00+01:00",
     "2026-12-17T16:08:00+01:00",
-    "2026-12-17T18:04:00+01:00"
+    "2026-12-17T18:04:00+01:00",
+    "2026-12-17T20:12:00+01:00",
+    "2026-12-17T21:46:00+01:00"
   ],
-  "since_recycle": 2,
+  "since_recycle": 4,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -189,6 +191,22 @@
       "platform": "youtube",
       "post_id": "GQG2w8GRTig",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_1512caea52d91808",
+      "ok": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Por qué todos parecen más guapos cuando cierra el bar",
+      "platform": "tiktok",
+      "post_id": "7719516217718967566",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_342a058b115cda22",
+      "ok": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Por qué todos parecen más guapos cuando cierra el bar",
+      "platform": "youtube",
+      "post_id": "Bdw2hjn_usQ",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_d9dadc01af592fc9",
       "ok": true
     }
   ],
