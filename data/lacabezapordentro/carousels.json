@@ -160,7 +160,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 3.6,
+        "avg_watch_s": 3.3,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 73
@@ -320,12 +320,12 @@
     "request_id": "8a012dea12fb42529a6ccd8397d776a5",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 0,
