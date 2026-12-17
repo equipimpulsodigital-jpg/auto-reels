@@ -1,9 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-16T16:15:23+00:00",
+  "last_published": "2026-12-17T02:09:12+00:00",
   "scheduled": [
-    "2026-12-14T17:56:00+01:00",
-    "2026-12-14T21:03:00+01:00",
     "2026-12-15T09:52:00+01:00",
     "2026-12-15T12:03:00+01:00",
     "2026-12-15T15:53:00+01:00",
@@ -20,9 +18,12 @@
     "2026-12-17T18:11:00+01:00",
     "2026-12-17T21:12:00+01:00",
     "2026-12-18T10:00:00+01:00",
-    "2026-12-18T12:10:00+01:00"
+    "2026-12-18T12:10:00+01:00",
+    "2026-12-18T16:04:00+01:00",
+    "2026-12-18T18:06:00+01:00",
+    "2026-12-18T20:58:00+01:00"
   ],
-  "since_recycle": 4,
+  "since_recycle": 2,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -199,6 +200,22 @@
       "post_id": "U0yhlGHznlQ",
       "monitor_id": "jboix14@gmail.com_bien_contadas_67f48301015e8de5",
       "ok": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Jaca, 1930: el capitán que no quiso esperar",
+      "platform": "tiktok",
+      "post_id": "7719204577010011431",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_b3e6bfc7ce096cb2",
+      "ok": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Jaca, 1930: el capitán que no quiso esperar",
+      "platform": "youtube",
+      "post_id": "lrd_AL0ktaM",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_9f53b16c6f7abf60",
+      "ok": true
     }
   ],
   "carousels": [
@@ -209,6 +226,7 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ]
 }

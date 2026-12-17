@@ -376,7 +376,27 @@
       }
     ],
     "job_id": "4fe9893a28d04e09a961c7cf8a0377c1",
-    "request_id": "8052967ee25d4ae9bab58fef92debb45"
+    "request_id": "8052967ee25d4ae9bab58fef92debb45",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 30.5,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-17",
@@ -417,5 +437,41 @@
     ],
     "job_id": "99abe36e42c9451595378f5bc8ad273e",
     "request_id": "c1a479a4f4e542b2bdbb495caaadbf6e"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18T13:30:00+01:00",
+    "topic": "Mitos de la historia de España que casi todos se creen y lo que pasó de verdad",
+    "title": "6 mitos de la historia de España que te creíste",
+    "kicker": "Mitos desmontados",
+    "subtitle": "Del colegio a la sobremesa: lo que se cuenta y lo que pasó de verdad",
+    "slides": [
+      {
+        "title": "Colón no demostró que era redonda",
+        "text": "En 1492 cualquier sabio sabía que la Tierra era esférica. La discusión era su tamaño: Colón la calculó mucho más pequeña, y se equivocaba. Le salvó toparse con América."
+      },
+      {
+        "title": "Isabel no empeñó sus joyas",
+        "text": "Es una leyenda bonita, pero no hay prueba. El viaje se pagó sobre todo con un préstamo que gestionó Luis de Santángel, financiero de la Corona de Aragón, más aportaciones privadas."
+      },
+      {
+        "title": "La camisa que nunca se cambió",
+        "text": "Dicen que Isabel juró no cambiarse de camisa hasta tomar Granada. No hay ningún documento que lo diga: es una anécdota que se repite sin fuente, a veces atribuida a otras reinas."
+      },
+      {
+        "title": "La siesta no es invento español",
+        "text": "La palabra viene del latín «sexta», la hora sexta romana, hacia el mediodía. Descansar tras comer en las horas de más calor es costumbre mediterránea desde la Antigüedad."
+      },
+      {
+        "title": "No eran «reyes de España»",
+        "text": "Isabel y Fernando unieron sus coronas, pero Castilla y Aragón siguieron con leyes, cortes y fronteras propias. Fue una unión dinástica, no un Estado único como el de hoy."
+      },
+      {
+        "title": "El Cid no ganó estando muerto",
+        "text": "La imagen del Cid cadáver atado a su caballo para asustar al enemigo aparece en crónicas escritas mucho después. Murió en Valencia en 1099, y su viuda Jimena defendió la ciudad."
+      }
+    ],
+    "job_id": "3b12c597da464b9faac955ae7476d8aa",
+    "request_id": "7c969755a03a4abc8463315e98ca288f"
   }
 ]
