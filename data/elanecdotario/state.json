@@ -1,9 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-16T16:01:27+00:00",
+  "last_published": "2026-12-17T02:02:54+00:00",
   "scheduled": [
-    "2026-12-14T18:07:00+01:00",
-    "2026-12-14T21:06:00+01:00",
     "2026-12-15T10:12:00+01:00",
     "2026-12-15T12:02:00+01:00",
     "2026-12-15T15:54:00+01:00",
@@ -20,9 +18,12 @@
     "2026-12-17T17:57:00+01:00",
     "2026-12-17T21:09:00+01:00",
     "2026-12-18T10:05:00+01:00",
-    "2026-12-18T12:04:00+01:00"
+    "2026-12-18T12:04:00+01:00",
+    "2026-12-18T16:01:00+01:00",
+    "2026-12-18T18:02:00+01:00",
+    "2026-12-18T20:58:00+01:00"
   ],
-  "since_recycle": 4,
+  "since_recycle": 2,
   "reply_monitors": [
     {
       "date": "2026-12-05",
@@ -199,6 +200,22 @@
       "post_id": "p1E-6Mtzis4",
       "monitor_id": "jboix14@gmail.com_elanecdotario_3d08b335f8fb8352",
       "ok": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "La bruja Bell: el veneno junto a la cama",
+      "platform": "tiktok",
+      "post_id": "7719484441172741409",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_915229f833f4e0f8",
+      "ok": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "La bruja Bell: el veneno junto a la cama",
+      "platform": "youtube",
+      "post_id": "yLqVvEkKyM8",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_c593663a63e41d50",
+      "ok": true
     }
   ],
   "carousels": [
@@ -209,6 +226,7 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ]
 }

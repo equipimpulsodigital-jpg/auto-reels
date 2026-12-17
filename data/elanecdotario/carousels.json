@@ -384,7 +384,27 @@
       }
     ],
     "job_id": "4d7f74d87a9e493f85efcf50fd0883cc",
-    "request_id": "f980b97b228146199ad65f140193326d"
+    "request_id": "f980b97b228146199ad65f140193326d",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 5.1,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-17",
@@ -421,5 +441,45 @@
     ],
     "job_id": "81ee81629c974b558fccc0e7df8e32b3",
     "request_id": "a8f21ac271ff40fba616046a1224bdb1"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18T13:30:00+01:00",
+    "topic": "Los asesinatos de la granja de Hinterkaifeck (Baviera, 1922) explicados en 6 claves",
+    "title": "Hinterkaifeck: el crimen sin resolver en 6 claves",
+    "kicker": "Caso sin resolver",
+    "subtitle": "Alguien vivió en la granja días después de matar a seis personas. Nunca supimos quién.",
+    "slides": [
+      {
+        "title": "Una granja aislada en Baviera",
+        "text": "Hinterkaifeck era una granja apartada al norte de Múnich. Allí vivían Andreas Gruber, su mujer, su hija viuda Viktoria y los dos hijos pequeños de ella."
+      },
+      {
+        "title": "Huellas que solo iban hacia dentro",
+        "text": "Días antes del crimen, Andreas vio en la nieve pisadas que salían del bosque hacia la granja. Ninguna volvía. También oyó pasos en el desván y le faltaban unas llaves."
+      },
+      {
+        "title": "La criada que se fue asustada",
+        "text": "La anterior criada había dejado el trabajo meses antes: decía que en la casa se oían ruidos extraños. La nueva, Maria Baumgartner, llegó el mismo día de la matanza."
+      },
+      {
+        "title": "La noche del 31 de marzo de 1922",
+        "text": "Los cuatro adultos fueron atraídos uno a uno al granero y asesinados. Después el asesino entró en la casa y mató a la criada y al niño de dos años."
+      },
+      {
+        "title": "Alguien se quedó a vivir allí",
+        "text": "Los cuerpos no se descubrieron hasta el 4 de abril. En esos días alguien dio de comer al ganado, encendió la chimenea y comió de la despensa. El humo salía de la casa."
+      },
+      {
+        "title": "Por qué sigue sin respuesta",
+        "text": "El arma, un azadón, apareció al derribar la casa en 1923. Hubo decenas de sospechosos y ninguno fue condenado. Las pruebas se perdieron en la Segunda Guerra Mundial."
+      },
+      {
+        "title": "El sospechoso que nunca se nombró",
+        "text": "En 2007, alumnos de una academia de policía alemana revisaron el caso. Dijeron tener un sospechoso muy probable, pero no lo publicaron para no señalar a sus familiares vivos."
+      }
+    ],
+    "job_id": "f747490e0b0f44eea23bcd5d3c4cdf90",
+    "request_id": "ffa978dbf130415d9302c7ce15571199"
   }
 ]
