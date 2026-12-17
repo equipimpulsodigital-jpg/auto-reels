@@ -376,7 +376,26 @@
       }
     ],
     "job_id": "cc9082c0fdda44d7afaeef6f9beb8d55",
-    "request_id": "76bef5c563384553b36ed9d0e4300055"
+    "request_id": "76bef5c563384553b36ed9d0e4300055",
+    "stats": {
+      "instagram": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-17",
@@ -413,5 +432,45 @@
     ],
     "job_id": "98b8abcd540a4466819ce1456008c97a",
     "request_id": "c697b4f995f64d47906579e8dfc2c84b"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18T13:30:00+01:00",
+    "topic": "Por qué coges el móvil sin querer y 6 trucos psicológicos para soltarlo",
+    "title": "Por qué coges el móvil sin querer y 6 trucos para soltarlo",
+    "kicker": "Trucos mentales",
+    "subtitle": "No es falta de voluntad: tu cerebro está entrenado. Así lo desentrenas.",
+    "slides": [
+      {
+        "title": "Tu cerebro juega a la tragaperras",
+        "text": "Nunca sabes si habrá un mensaje nuevo. Esa recompensa variable es la que más engancha, la misma que usan las máquinas de apuestas. Por eso lo miras sin pensar."
+      },
+      {
+        "title": "Pon la pantalla en blanco y negro",
+        "text": "Los colores vivos de los iconos están pensados para llamarte. En escala de grises el móvil se vuelve aburrido. Lo tienes en Accesibilidad, en tu configuración."
+      },
+      {
+        "title": "Aléjalo de tu vista",
+        "text": "Un estudio de la Universidad de Texas vio que tener el móvil sobre la mesa, aunque esté apagado, resta atención. Déjalo en otra habitación cuando necesites concentrarte."
+      },
+      {
+        "title": "Añade fricción a lo que te atrapa",
+        "text": "Saca las apps adictivas de la pantalla de inicio o cierra sesión. Cada paso extra te da un segundo para preguntarte: ¿de verdad quiero abrir esto?"
+      },
+      {
+        "title": "Silencia todo lo que no es persona",
+        "text": "Deja solo avisos de gente real: llamadas y mensajes. Las notificaciones de apps son anzuelos. Menos avisos, menos impulsos de mirar."
+      },
+      {
+        "title": "Fuera del dormitorio por la noche",
+        "text": "Cómprate un despertador barato y carga el móvil fuera. Así no es lo último que ves al dormir ni lo primero al despertar, y cortas el hábito en su raíz."
+      },
+      {
+        "title": "Cambia el gesto, no lo prohíbas",
+        "text": "El hábito necesita algo que lo sustituya. Cuando notes el impulso, respira tres veces o coge un libro. Repetido, tu mano aprenderá un camino nuevo."
+      }
+    ],
+    "job_id": "2ab0743759d4458998a6bc5033639ad3",
+    "request_id": "16a6cee8f4ef43469b06c4f297605b7d"
   }
 ]
