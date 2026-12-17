@@ -1,10 +1,7 @@
 {
   "queue": [],
-  "last_published": "2026-12-16T16:06:46+00:00",
+  "last_published": "2026-12-17T02:37:27+00:00",
   "scheduled": [
-    "2026-12-14T17:56:00+01:00",
-    "2026-12-14T20:00:00+01:00",
-    "2026-12-14T21:56:00+01:00",
     "2026-12-15T09:35:00+01:00",
     "2026-12-15T11:41:00+01:00",
     "2026-12-15T14:06:00+01:00",
@@ -27,7 +24,12 @@
     "2026-12-17T20:12:00+01:00",
     "2026-12-17T21:46:00+01:00",
     "2026-12-18T09:28:00+01:00",
-    "2026-12-18T11:54:00+01:00"
+    "2026-12-18T11:54:00+01:00",
+    "2026-12-18T13:53:00+01:00",
+    "2026-12-18T16:03:00+01:00",
+    "2026-12-18T17:52:00+01:00",
+    "2026-12-18T20:01:00+01:00",
+    "2026-12-18T21:41:00+01:00"
   ],
   "since_recycle": 1,
   "reply_monitors": [
@@ -206,6 +208,22 @@
       "post_id": "Bdw2hjn_usQ",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_d9dadc01af592fc9",
       "ok": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "¿Tu pareja es tu mejor amigo o tu único amigo?",
+      "platform": "tiktok",
+      "post_id": "7719816017702161677",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_d9d51c0bb1197b34",
+      "ok": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "¿Tu pareja es tu mejor amigo o tu único amigo?",
+      "platform": "youtube",
+      "post_id": "yoF03dF3CMg",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_e07acbca78f6707c",
+      "ok": true
     }
   ],
   "carousels": [
@@ -216,6 +234,7 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ]
 }

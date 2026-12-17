@@ -373,7 +373,27 @@
       }
     ],
     "job_id": "594e7741ea5440fd9debf694ab694f07",
-    "request_id": "51e4465443284a7fa791649560666731"
+    "request_id": "51e4465443284a7fa791649560666731",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 20,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 5.0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-17",
@@ -410,5 +430,45 @@
     ],
     "job_id": "5367060d914947bc81d38e356eb5223d",
     "request_id": "e272892178554b4d812f6c4d0a776e4b"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18T13:30:00+01:00",
+    "topic": "Cómo decir que no quieres seguir quedando con respeto, sin ghosting, paso a paso",
+    "title": "Cómo decir «no quiero seguir quedando» sin ser cruel",
+    "kicker": "Guía sin ghosting",
+    "subtitle": "El mensaje exacto para cerrar con elegancia y sin dejar a nadie en visto",
+    "slides": [
+      {
+        "title": "Primero, tenlo claro tú",
+        "text": "Si dudas, espera una cita más. Pero si ya sabes que no, alargarlo solo crea ilusiones. Decidir pronto también es cuidar a la otra persona."
+      },
+      {
+        "title": "No desaparezcas sin más",
+        "text": "El ghosting deja a la otra persona preguntándose qué hizo mal. Un mensaje de 30 segundos le ahorra días de dudas. Y a ti, cruzártela con mal cuerpo."
+      },
+      {
+        "title": "Elige el canal según las citas",
+        "text": "Tras una o dos citas, un mensaje basta. Si lleváis semanas quedando, mejor una llamada o en persona. Cuanto más compartido, más cara a cara."
+      },
+      {
+        "title": "Agradece, sé clara y cierra",
+        "text": "La fórmula: algo bonito + la decisión + buenos deseos. «Me lo pasé genial contigo, pero no siento que vaya a más. Te deseo mucha suerte.»"
+      },
+      {
+        "title": "Nada de excusas inventadas",
+        "text": "«Estoy muy liada» invita a insistir. «No eres tú, soy yo» suena a guion. Lo honesto y breve es lo más amable: no hace falta dar una lista de motivos."
+      },
+      {
+        "title": "Si responde mal, no entres",
+        "text": "Puede que se enfade o pida explicaciones. Contesta una vez con calma, «lo entiendo, pero lo tengo claro», y deja de responder. No le debes un debate."
+      },
+      {
+        "title": "Lo que nadie te cuenta",
+        "text": "Un no claro ayuda a pasar página antes que el silencio. Cerrar bien no te hace la mala: te hace alguien con quien da gusto haber quedado."
+      }
+    ],
+    "job_id": "08189c6ed2ad4a69852bee0ea0169b24",
+    "request_id": "afefd0ce53d04a3d96d3c834167c8fde"
   }
 ]
