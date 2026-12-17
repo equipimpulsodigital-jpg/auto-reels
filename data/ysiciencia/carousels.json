@@ -382,7 +382,26 @@
       }
     ],
     "job_id": "ea631ea08dec44b9bd38e7463e92cdf9",
-    "request_id": "0f86feb3c06247e79cc4edfc7902e8c1"
+    "request_id": "0f86feb3c06247e79cc4edfc7902e8c1",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-17",
@@ -423,5 +442,41 @@
     ],
     "job_id": "ee29bf80d9f24f7d802677bdf74941c1",
     "request_id": "2b2dc9aa21ff46aa91dd5c8a5aec15d4"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "2026-12-18T13:30:00+01:00",
+    "topic": "¿Y si cayeras en un agujero negro? Lo que sentirías y verías paso a paso",
+    "title": "¿Y si cayeras en un agujero negro?",
+    "kicker": "Paso a paso",
+    "subtitle": "Lo que sentirías, lo que verías y lo que vería quien te mira desde fuera",
+    "slides": [
+      {
+        "title": "Elige bien tu agujero negro",
+        "text": "Uno pequeño, de unas 10 masas solares, te destroza antes de llegar al borde. Uno gigante, como Sagitario A* (4 millones de soles), te deja cruzar entero."
+      },
+      {
+        "title": "El estirón: espaguetificación",
+        "text": "La gravedad tira mucho más fuerte de tus pies que de tu cabeza. En un agujero pequeño te estiraría como un espagueti a cientos de kilómetros del borde."
+      },
+      {
+        "title": "Ves tu propia nuca",
+        "text": "Cerca de la esfera de fotones, a 1,5 veces el radio del horizonte, la luz da vueltas al agujero. En teoría, mirando de lado podrías ver tu espalda."
+      },
+      {
+        "title": "Desde fuera, te congelas",
+        "text": "Un amigo que te observa lejos te vería ir cada vez más lento, rojizo y apagado. Por la dilatación del tiempo, nunca te vería cruzar el borde."
+      },
+      {
+        "title": "Cruzas el horizonte sin notarlo",
+        "text": "En uno supermasivo no hay muro ni alarma: pasas el horizonte de sucesos sin sentir nada especial. Pero desde ese instante, ni la luz puede sacarte de ahí."
+      },
+      {
+        "title": "Un minuto hasta el final",
+        "text": "Dentro, todo camino lleva a la singularidad, igual que el futuro. En Sagitario A* tendrías como máximo un minuto antes de que la gravedad te deshiciera."
+      }
+    ],
+    "job_id": "8c4130f785514af791934288ba6fa22d",
+    "request_id": "bc055a54a12541e08ac392d9e35f0600"
   }
 ]
