@@ -227,14 +227,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 609,
+        "views": 610,
         "likes": 12,
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 4.7,
         "finish_pct": 2.1,
         "new_followers": 0,
-        "reach": 546
+        "reach": 552
       }
     }
   },
@@ -290,7 +290,7 @@
         "avg_watch_s": 0.6,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -339,14 +339,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 219,
+        "views": 223,
         "likes": 5,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.3,
-        "finish_pct": 2.2,
+        "avg_watch_s": 5.2,
+        "finish_pct": 2.1,
         "new_followers": 0,
-        "reach": 0
+        "reach": 203
       }
     }
   },
@@ -395,14 +395,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.1,
+        "avg_watch_s": 2.7,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -440,7 +440,27 @@
       }
     ],
     "job_id": "81ee81629c974b558fccc0e7df8e32b3",
-    "request_id": "a8f21ac271ff40fba616046a1224bdb1"
+    "request_id": "a8f21ac271ff40fba616046a1224bdb1",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 0.7,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-18",
@@ -481,5 +501,41 @@
     ],
     "job_id": "f747490e0b0f44eea23bcd5d3c4cdf90",
     "request_id": "ffa978dbf130415d9302c7ce15571199"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19T13:30:00+01:00",
+    "topic": "La colonia perdida de Roanoke (1587-1590) y la palabra CROATOAN, en 6 claves",
+    "title": "Roanoke: 115 colonos desaparecidos y una sola palabra",
+    "kicker": "Caso real",
+    "subtitle": "En 1590 solo quedaba CROATOAN tallado en un poste. Esto es lo que se sabe.",
+    "slides": [
+      {
+        "title": "1587: llegan a la isla",
+        "text": "Unos 115 colonos ingleses se instalan en la isla de Roanoke, en la actual Carolina del Norte. Los dirige John White, pintor y gobernador de la colonia."
+      },
+      {
+        "title": "Nace Virginia Dare",
+        "text": "El 18 de agosto de 1587 nace la nieta de White, Virginia Dare: la primera niña inglesa nacida en América. Días después, White vuelve a Inglaterra a por suministros."
+      },
+      {
+        "title": "Una guerra lo retrasa todo",
+        "text": "La guerra con España y la Armada Invencible de 1588 obligan a retener los barcos. White no consigue regresar hasta agosto de 1590: tres años después."
+      },
+      {
+        "title": "Nadie. Ni un cuerpo",
+        "text": "White encuentra el poblado vacío y las casas desmontadas. No hay restos humanos ni señales de lucha. Habían pactado tallar una cruz si se iban en peligro: no había ninguna."
+      },
+      {
+        "title": "CROATOAN tallado en un poste",
+        "text": "En la empalizada aparece la palabra CROATOAN, y CRO en un árbol. Era el nombre de una isla cercana y de un pueblo nativo aliado. Una tormenta impidió a White ir a buscarlos."
+      },
+      {
+        "title": "Lo que sigue sin explicación",
+        "text": "La teoría más aceptada: se integraron con los croatoan y otros pueblos. Excavaciones en Hatteras han hallado objetos ingleses, pero ninguna prueba definitiva. 400 años después, nadie lo sabe."
+      }
+    ],
+    "job_id": "d2e1a7776c9c4de0b5dd3f223baf4f63",
+    "request_id": "859dde923fa04fe2a957bd76e05a5941"
   }
 ]
