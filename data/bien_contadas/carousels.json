@@ -338,7 +338,7 @@
         "avg_watch_s": 1.7,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -387,14 +387,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 30.5,
+        "avg_watch_s": 15.6,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -436,7 +436,27 @@
       }
     ],
     "job_id": "99abe36e42c9451595378f5bc8ad273e",
-    "request_id": "c1a479a4f4e542b2bdbb495caaadbf6e"
+    "request_id": "c1a479a4f4e542b2bdbb495caaadbf6e",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 41,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 7.8,
+        "finish_pct": 12.2,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-18",
@@ -473,5 +493,41 @@
     ],
     "job_id": "3b12c597da464b9faac955ae7476d8aa",
     "request_id": "7c969755a03a4abc8463315e98ca288f"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19T13:30:00+01:00",
+    "topic": "Palabras cotidianas del español que vienen del árabe y su origen",
+    "title": "6 palabras que dices cada día y vienen del árabe",
+    "kicker": "Lo que no te contaron",
+    "subtitle": "Ocho siglos de al-Ándalus siguen vivos en tu boca. La última te va a sorprender.",
+    "slides": [
+      {
+        "title": "Unas 4.000 palabras árabes",
+        "text": "Se suele calcular que el español tiene unas 4.000 palabras de origen árabe, contando derivados. Es la mayor herencia del idioma después del latín. Muchas empiezan por «al-», el artículo árabe."
+      },
+      {
+        "title": "Aceite: del olivo a tu cocina",
+        "text": "Viene de «az-zayt», que significa jugo de aceituna. Y aceituna también es árabe: «az-zaytuna». El latín nos dejó «olivo», así que en tu tostada conviven dos culturas."
+      },
+      {
+        "title": "Almohada: duermes en árabe",
+        "text": "Viene de «al-mujadda», derivada de «jadd», mejilla. Literalmente, el sitio donde apoyas la mejilla. Pocas palabras describen mejor lo que hacen."
+      },
+      {
+        "title": "Alcalde: un juez de al-Ándalus",
+        "text": "Procede de «al-qadi», el juez. En al-Ándalus el cadí impartía justicia, y los reinos cristianos adoptaron el nombre para su autoridad local."
+      },
+      {
+        "title": "Ajedrez y cero: juego y números",
+        "text": "Ajedrez viene de «ash-shitranj», un juego llegado de la India por Persia. Y «sifr», vacío, dio cifra y cero. Los números que usas entraron en Europa por esta vía."
+      },
+      {
+        "title": "Ojalá: dices una invocación",
+        "text": "Viene de «law sha'a Allah», si Dios quiere. Cada vez que dices «ojalá llegue el viernes», repites una fórmula de hace más de mil años sin darte cuenta."
+      }
+    ],
+    "job_id": "d26a8984b35f4f9793b8b09c2900448d",
+    "request_id": "a5fec746eb71452ca2b501fb43e77bdf"
   }
 ]
