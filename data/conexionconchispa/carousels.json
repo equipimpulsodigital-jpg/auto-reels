@@ -44,7 +44,7 @@
         "reach": 3
       },
       "tiktok": {
-        "views": 19,
+        "views": 21,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -104,7 +104,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 4.4,
+        "avg_watch_s": 6.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 7
@@ -212,14 +212,14 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 74,
+        "views": 76,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.9,
-        "finish_pct": 2.4,
+        "avg_watch_s": 5.7,
+        "finish_pct": 2.3,
         "new_followers": 0,
-        "reach": 73
+        "reach": 74
       }
     }
   },
@@ -275,7 +275,7 @@
         "avg_watch_s": 0.6,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -328,14 +328,14 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 101.9,
-        "finish_pct": 100.0,
+        "avg_watch_s": 51.4,
+        "finish_pct": 50.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -384,14 +384,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 20,
+        "views": 26,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.0,
+        "avg_watch_s": 3.8,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 19
       }
     }
   },
@@ -429,7 +429,27 @@
       }
     ],
     "job_id": "5367060d914947bc81d38e356eb5223d",
-    "request_id": "e272892178554b4d812f6c4d0a776e4b"
+    "request_id": "e272892178554b4d812f6c4d0a776e4b",
+    "stats": {
+      "instagram": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 40.1,
+        "finish_pct": 100.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-18",
@@ -470,5 +490,41 @@
     ],
     "job_id": "08189c6ed2ad4a69852bee0ea0169b24",
     "request_id": "afefd0ce53d04a3d96d3c834167c8fde"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "2026-12-19T13:30:00+01:00",
+    "topic": "Cómo empezar a hablar con alguien en persona sin apps, paso a paso",
+    "title": "Cómo hablar con alguien que te gusta sin apps",
+    "kicker": "Guía rápida",
+    "subtitle": "6 pasos para pasar de mirarle de reojo a tener su número",
+    "slides": [
+      {
+        "title": "Busca contacto visual primero",
+        "text": "Mírale, sonríe y sostén la mirada un segundo. Si te la devuelve o sonríe, tienes luz verde. Si aparta la vista y no vuelve, no insistas."
+      },
+      {
+        "title": "Empieza por lo que compartís",
+        "text": "Comenta algo del momento: la cola eterna, el libro que lleva, la música del bar. Un comentario sobre el entorno es mucho menos violento que un piropo."
+      },
+      {
+        "title": "Haz una pregunta abierta",
+        "text": "Remata con algo que no se conteste con sí o no: «¿Qué tal está? Lo tengo pendiente». Así le das pie a seguir sin presión."
+      },
+      {
+        "title": "Lee si quiere seguir",
+        "text": "Respuestas largas, te mira, te pregunta algo de vuelta: va bien. Monosílabos y móvil en mano: despídete con una sonrisa y ya está."
+      },
+      {
+        "title": "Preséntate con tu nombre",
+        "text": "Tras un par de minutos de charla, di «Por cierto, soy Lucía» y ofrece la mano o dos besos según el ambiente. Convierte a un desconocido en alguien."
+      },
+      {
+        "title": "Pide el contacto con un plan",
+        "text": "No pidas «tu número» a secas: «Me ha encantado hablar contigo, ¿te apetece un café esta semana?». Si dice que no, «sin problema, encantada» y te vas con la cabeza alta."
+      }
+    ],
+    "job_id": "f203ae6dd47d4d76827915f320680577",
+    "request_id": "66477d9db48e4c0394ca4f29855dccb4"
   }
 ]
