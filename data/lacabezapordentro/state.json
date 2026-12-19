@@ -2,10 +2,6 @@
   "queue": [],
   "last_published": "2026-12-18T11:03:17+00:00",
   "scheduled": [
-    "2026-12-16T12:07:00+01:00",
-    "2026-12-16T16:07:00+01:00",
-    "2026-12-16T18:03:00+01:00",
-    "2026-12-16T20:53:00+01:00",
     "2026-12-17T10:03:00+01:00",
     "2026-12-17T11:57:00+01:00",
     "2026-12-17T15:52:00+01:00",
@@ -211,6 +207,22 @@
       "platform": "youtube",
       "post_id": "HxyMMEbSxjs",
       "monitor_id": "jboix14@gmail.com_lacabezapordentro_c44d628e08da4859",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Felipe González, en el punto de mira de su propio partido",
+      "platform": "tiktok",
+      "post_id": "7719481629248457997",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_32af41edcef133e8",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Felipe González, en el punto de mira de su propio partido",
+      "platform": "youtube",
+      "post_id": "-f4U-QhLe5A",
+      "monitor_id": "jboix14@gmail.com_lacabezapordentro_1cc753fea7dab316",
       "ok": true
     }
   ],
