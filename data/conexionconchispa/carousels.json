@@ -48,10 +48,10 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 9.4,
-        "finish_pct": 10.5,
+        "avg_watch_s": 8.6,
+        "finish_pct": 9.5,
         "new_followers": 0,
-        "reach": 17
+        "reach": 19
       }
     }
   },
@@ -219,7 +219,7 @@
         "avg_watch_s": 5.7,
         "finish_pct": 2.3,
         "new_followers": 0,
-        "reach": 74
+        "reach": 75
       }
     }
   },
@@ -320,12 +320,12 @@
     "request_id": "9485f8b70e974815ba95035ea524ecbb",
     "stats": {
       "instagram": {
-        "views": 5,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 2
+        "reach": 3
       },
       "tiktok": {
         "views": 2,
@@ -391,7 +391,7 @@
         "avg_watch_s": 3.8,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 19
+        "reach": 26
       }
     }
   },
@@ -432,12 +432,12 @@
     "request_id": "e272892178554b4d812f6c4d0a776e4b",
     "stats": {
       "instagram": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 1
+        "reach": 2
       },
       "tiktok": {
         "views": 1,
@@ -447,7 +447,7 @@
         "avg_watch_s": 40.1,
         "finish_pct": 100.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -489,7 +489,26 @@
       }
     ],
     "job_id": "08189c6ed2ad4a69852bee0ea0169b24",
-    "request_id": "afefd0ce53d04a3d96d3c834167c8fde"
+    "request_id": "afefd0ce53d04a3d96d3c834167c8fde",
+    "stats": {
+      "instagram": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-19",

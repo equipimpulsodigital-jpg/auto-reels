@@ -2,13 +2,6 @@
   "queue": [],
   "last_published": "2026-12-18T03:18:00+00:00",
   "scheduled": [
-    "2026-12-16T09:29:00+01:00",
-    "2026-12-16T11:47:00+01:00",
-    "2026-12-16T14:10:00+01:00",
-    "2026-12-16T16:08:00+01:00",
-    "2026-12-16T18:07:00+01:00",
-    "2026-12-16T20:00:00+01:00",
-    "2026-12-16T21:41:00+01:00",
     "2026-12-17T09:31:00+01:00",
     "2026-12-17T11:40:00+01:00",
     "2026-12-17T13:52:00+01:00",
@@ -239,6 +232,22 @@
       "platform": "youtube",
       "post_id": "gyUsNT5F8Gg",
       "monitor_id": "jboix14@gmail.com_conexionconchispa_2ad66cf0ae0d2cb4",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Tu pareja quiere cambiarte: ¿red flag o green flag?",
+      "platform": "tiktok",
+      "post_id": "7720220860468038925",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_252ebf42cb3ecd12",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Tu pareja quiere cambiarte: ¿red flag o green flag?",
+      "platform": "youtube",
+      "post_id": "CVg7aKMNv4Y",
+      "monitor_id": "jboix14@gmail.com_conexionconchispa_fb78bf5231f7f206",
       "ok": true
     }
   ],
