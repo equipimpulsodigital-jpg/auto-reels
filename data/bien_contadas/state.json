@@ -2,11 +2,6 @@
   "queue": [],
   "last_published": "2026-12-18T02:44:07+00:00",
   "scheduled": [
-    "2026-12-16T09:56:00+01:00",
-    "2026-12-16T12:07:00+01:00",
-    "2026-12-16T15:53:00+01:00",
-    "2026-12-16T17:55:00+01:00",
-    "2026-12-16T20:59:00+01:00",
     "2026-12-17T10:12:00+01:00",
     "2026-12-17T11:59:00+01:00",
     "2026-12-17T16:05:00+01:00",
@@ -231,6 +226,22 @@
       "platform": "youtube",
       "post_id": "Ve_THZUc764",
       "monitor_id": "jboix14@gmail.com_bien_contadas_1f5846830b4f4630",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Francesc Boix: el preso que robó las fotos a los nazis",
+      "platform": "tiktok",
+      "post_id": "7720198213113793825",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_4cf348533f93e3e1",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Francesc Boix: el preso que robó las fotos a los nazis",
+      "platform": "youtube",
+      "post_id": "IqrUtERmOO0",
+      "monitor_id": "jboix14@gmail.com_bien_contadas_7c148451834427f9",
       "ok": true
     }
   ],
