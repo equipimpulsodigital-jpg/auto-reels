@@ -61,5 +61,40 @@
     ],
     "request_id": "645f060a72b54799936c689f82ed147f",
     "job_id": "1f2f3a7ac7ed4664b22967842a989280"
+  },
+  {
+    "week": "2026-W51",
+    "slot": "2026-12-20T11:00:00+01:00",
+    "title": "¿Y si...? 26 escenarios imposibles explicados con ciencia",
+    "stories": [
+      "¿Y si un meteorito explotara sobre Madrid?",
+      "¿Y si los humanos hibernáramos todo el invierno?",
+      "¿Y si toda la humanidad se quedara sin dopamina?",
+      "¿Y si pudiéramos regenerarnos como un ajolote?",
+      "¿Y si despertaras invisible?",
+      "¿Y si te tragara una ballena?",
+      "¿Y si Betelgeuse explotara esta noche?",
+      "¿Y si desapareciera todo el hierro?",
+      "¿Y si los humanos pusiéramos huevos?",
+      "¿Y si hoy llegara una señal extraterrestre?",
+      "¿Y si toda la humanidad cambiara de cuerpo?",
+      "¿Y si tu avión cayera en los Andes?",
+      "¿Y si una cucharadita de estrella de neutrones cayera en tu cocina?",
+      "¿Y si toda la humanidad hiciera hoy un test de ADN de paternidad?",
+      "¿Y si cayeras en un agujero negro?",
+      "¿Y si toda la humanidad tuviera sangre fría?",
+      "¿Y si despertaras viéndolo todo al revés?",
+      "¿Y si la Tierra se congelara entera esta noche?",
+      "¿Y si desapareciera el nitrógeno del aire?",
+      "¿Y si la Tierra girara tumbada como Urano?",
+      "¿Y si cada humano apareciera duplicado?",
+      "¿Y si mañana no reconocieras ninguna cara?",
+      "¿Y si se escapara una bacteria espejo?",
+      "¿Y si las máquinas hicieran todos los trabajos?",
+      "¿Y si el apagón no volviera en una semana?",
+      "¿Y si nadie volviera a sentir deseo sexual?"
+    ],
+    "request_id": "61a4de7000c84a91bf4cad3580f0c7d7",
+    "job_id": "cf193e8aae8f4a1ea750f18f40e039e4"
   }
 ]
