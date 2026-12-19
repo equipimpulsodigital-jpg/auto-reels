@@ -2,11 +2,6 @@
   "queue": [],
   "last_published": "2026-12-18T02:39:49+00:00",
   "scheduled": [
-    "2026-12-16T09:59:00+01:00",
-    "2026-12-16T12:10:00+01:00",
-    "2026-12-16T16:12:00+01:00",
-    "2026-12-16T18:03:00+01:00",
-    "2026-12-16T21:10:00+01:00",
     "2026-12-17T09:57:00+01:00",
     "2026-12-17T12:05:00+01:00",
     "2026-12-17T16:10:00+01:00",
@@ -231,6 +226,22 @@
       "platform": "youtube",
       "post_id": "48x254kMUC4",
       "monitor_id": "jboix14@gmail.com_elanecdotario_07a21a360c5492d6",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "«Un dingo se llevó a mi bebé»: la madre a la que nadie creyó",
+      "platform": "tiktok",
+      "post_id": "7719948606454648103",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_edcadb14cdd822f4",
+      "ok": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "«Un dingo se llevó a mi bebé»: la madre a la que nadie creyó",
+      "platform": "youtube",
+      "post_id": "3fw0kcCDE6c",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_fa544548ca0761da",
       "ok": true
     }
   ],
