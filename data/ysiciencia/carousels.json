@@ -393,10 +393,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
+        "avg_watch_s": 0.1,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
@@ -515,7 +516,7 @@
         "avg_watch_s": 7.3,
         "finish_pct": 5.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 226
       }
     }
   },
@@ -553,6 +554,101 @@
       }
     ],
     "job_id": "71023fb6d3374f31823843157870df72",
-    "request_id": "f458df1d950d48e8aa5d06be7fa0937b"
+    "request_id": "f458df1d950d48e8aa5d06be7fa0937b",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20T13:30:00+01:00",
+    "topic": "¿Y si bajaras al fondo de la Fosa de las Marianas? Lo que pasa metro a metro",
+    "title": "¿Y si bajaras al fondo de la Fosa de las Marianas?",
+    "kicker": "Metro a metro",
+    "subtitle": "11 kilómetros de agua encima. Esto pasa en cada tramo del descenso",
+    "slides": [
+      {
+        "title": "10 metros: ya pesa el doble",
+        "text": "Cada 10 metros de agua suman 1 atmósfera. A solo 10 m soportas el doble de presión que en la superficie y el aire de tus pulmones ocupa la mitad."
+      },
+      {
+        "title": "20 metros: adiós al color rojo",
+        "text": "El agua absorbe primero la luz roja. Por debajo de unos 20 m, la sangre de un corte se ve verdosa y todo se vuelve azul."
+      },
+      {
+        "title": "214 metros: el límite humano",
+        "text": "Es el récord de apnea sin límites, de Herbert Nitsch. Más abajo, sin un vehículo blindado, tus pulmones y tu cuerpo no aguantarían."
+      },
+      {
+        "title": "1.000 metros: oscuridad total",
+        "text": "Aquí no llega ni un rayo de sol. La presión es de unas 100 atmósferas y la única luz es la que fabrican los animales: bioluminiscencia."
+      },
+      {
+        "title": "3.800 metros: el Titanic",
+        "text": "Pasas junto a los restos del Titanic. Hace entre 1 y 4 °C y la presión ya supera las 380 atmósferas."
+      },
+      {
+        "title": "8.300 metros: el último pez",
+        "text": "En 2023 se filmó un pez caracol a unos 8.336 m, el más profundo jamás visto. Más abajo, los peces no pueden sobrevivir a la presión."
+      },
+      {
+        "title": "10.935 metros: el fondo",
+        "text": "Challenger Deep. Más de 1.000 atmósferas: como tener más de una tonelada sobre cada centímetro cuadrado. Si metieras el Everest aquí, aún le sobrarían 2 km de agua."
+      }
+    ],
+    "job_id": "90aa8594ad2249af95e89cb1ed2fb7b0",
+    "request_id": "aa7eb0c4aaa34ba59783a99a3ae2eee2"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T13:30:00+01:00",
+    "topic": "¿Y si subieras al Everest sin oxígeno? Lo que le pasa a tu cuerpo metro a metro",
+    "title": "¿Y si subieras al Everest sin oxígeno?",
+    "kicker": "Metro a metro",
+    "subtitle": "De los 2.500 a los 8.849 metros: así reacciona tu cuerpo cuando falta el aire",
+    "slides": [
+      {
+        "title": "2.500 m: llega el mal de altura",
+        "text": "La presión del aire ya es un 25% menor y cada respiración trae menos oxígeno. Dolor de cabeza, náuseas y cansancio: es el mal agudo de montaña."
+      },
+      {
+        "title": "4.000 m: el corazón se dispara",
+        "text": "Respiras más rápido y el pulso sube para compensar. Por la noche la respiración se vuelve irregular, con pausas: dormir se convierte en un suplicio."
+      },
+      {
+        "title": "5.364 m: campo base, la mitad de aire",
+        "text": "Aquí cada bocanada lleva casi la mitad de oxígeno que a nivel del mar. Ninguna ciudad del mundo está más alta: la más elevada, La Rinconada (Perú), ronda los 5.100 m."
+      },
+      {
+        "title": "7.000 m: agua en los pulmones",
+        "text": "La falta de oxígeno estrecha los vasos del pulmón y el líquido se filtra dentro. Es el edema pulmonar de altura: tos, ahogo y, sin bajar, puede matar."
+      },
+      {
+        "title": "8.000 m: la zona de la muerte",
+        "text": "Tu cuerpo se consume más rápido de lo que se recupera. El cerebro puede hincharse: confusión, alucinaciones y decisiones absurdas. Cada hora aquí cuenta."
+      },
+      {
+        "title": "8.849 m: un tercio del aire",
+        "text": "En la cima la presión es un tercio de la del mar. Sin aclimatar, perderías el conocimiento en minutos. Messner y Habeler lo lograron en 1978 tras semanas adaptándose."
+      }
+    ],
+    "job_id": "94420ac4bd494b1bbf8ed52dc846187b",
+    "request_id": "bbe1a0a521b04d819db64855da9b649a"
   }
 ]
