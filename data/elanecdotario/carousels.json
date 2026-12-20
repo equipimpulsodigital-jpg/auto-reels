@@ -227,7 +227,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 610,
+        "views": 611,
         "likes": 12,
         "comments": 0,
         "shares": 0,
@@ -402,7 +402,7 @@
         "avg_watch_s": 3.2,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 1
+        "reach": 3
       }
     }
   },
@@ -511,14 +511,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 226,
+        "views": 228,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 2.4,
-        "finish_pct": 2.2,
+        "finish_pct": 2.1,
         "new_followers": 0,
-        "reach": 0
+        "reach": 217
       }
     }
   },
@@ -556,6 +556,106 @@
       }
     ],
     "job_id": "d2e1a7776c9c4de0b5dd3f223baf4f63",
-    "request_id": "859dde923fa04fe2a957bd76e05a5941"
+    "request_id": "859dde923fa04fe2a957bd76e05a5941",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 741,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 3.9,
+        "finish_pct": 0.5,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20T13:30:00+01:00",
+    "topic": "La mujer de Isdal, el cadáver sin identidad hallado en Bergen (Noruega, 1970), en 6 claves",
+    "title": "La mujer de Isdal: 6 claves de un caso sin nombre",
+    "kicker": "Caso sin resolver",
+    "subtitle": "Llevaba 9 identidades falsas, notas en clave y ninguna etiqueta en la ropa",
+    "slides": [
+      {
+        "title": "Un cuerpo quemado en el valle",
+        "text": "El 29 de noviembre de 1970, un hombre y sus hijas encuentran a una mujer calcinada en Isdalen, cerca de Bergen. Lo llamaban «el valle de la muerte» por sus suicidios."
+      },
+      {
+        "title": "Pastillas y monóxido de carbono",
+        "text": "La autopsia halló decenas de pastillas de somnífero (fenobarbital) en su cuerpo y monóxido en la sangre. Seguía viva cuando empezó el fuego."
+      },
+      {
+        "title": "Dos maletas en la estación",
+        "text": "Días después, la policía encontró sus maletas en la estación de Bergen. Dentro: pelucas, dinero de varios países y ropa con todas las etiquetas arrancadas."
+      },
+      {
+        "title": "Nueve identidades falsas",
+        "text": "Se registró en hoteles de Noruega con al menos 9 nombres y pasaportes falsos. Cambiaba de habitación a menudo y hablaba varios idiomas."
+      },
+      {
+        "title": "Una nota escrita en clave",
+        "text": "Entre sus cosas había una libreta con letras y números. Se descifró: eran fechas y lugares de sus viajes. Muchos coincidían con pruebas de misiles noruegos."
+      },
+      {
+        "title": "Lo que reveló la ciencia en 2016",
+        "text": "La cadena NRK reabrió el caso. El análisis de isótopos de sus dientes indicó que nació hacia 1930, probablemente cerca de Núremberg, y se crió en Francia o Bélgica."
+      },
+      {
+        "title": "¿Espía, fugitiva o suicida?",
+        "text": "La policía lo cerró como suicidio. Pero nadie la reclamó y su nombre sigue sin conocerse. La enterraron en 1971 en un ataúd de zinc, por si algún día la identificaban."
+      }
+    ],
+    "job_id": "cea997bded37448493f1c255c608eac3",
+    "request_id": "b158e2e751d44a8dbdbc19afa36e690c"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T13:30:00+01:00",
+    "topic": "La desaparición del vuelo MH370 de Malaysia Airlines (marzo de 2014) explicada en 6 claves",
+    "title": "El vuelo MH370: cómo desaparece un avión en 6 claves",
+    "kicker": "Caso abierto",
+    "subtitle": "239 personas, un Boeing 777 y un océano entero. Lo que se sabe y lo que no.",
+    "slides": [
+      {
+        "title": "Un vuelo nocturno sin más",
+        "text": "8 de marzo de 2014. Un Boeing 777 despega de Kuala Lumpur rumbo a Pekín a las 0:42. A bordo van 239 personas. Todo parece normal."
+      },
+      {
+        "title": "«Buenas noches, Malaysian 370»",
+        "text": "A la 1:19 la cabina se despide del control malasio. Es la última voz que se oye. Minutos después, el transpondedor deja de emitir y el avión desaparece del radar civil."
+      },
+      {
+        "title": "El giro que nadie esperaba",
+        "text": "El radar militar lo siguió: en vez de ir a Pekín, dio media vuelta, cruzó la península malaya y se perdió sobre el mar de Andamán, hacia el oeste."
+      },
+      {
+        "title": "Siete «pings» a un satélite",
+        "text": "El avión siguió conectándose a un satélite de Inmarsat unas seis horas más. Analizando esas señales, se calculó que acabó en el sur del océano Índico, lejos de todo."
+      },
+      {
+        "title": "Un trozo de ala en la playa",
+        "text": "En julio de 2015 apareció un flaperón en la isla de la Reunión, confirmado del MH370. Después llegaron más restos a costas de África. El avión cayó al mar, pero ¿dónde?"
+      },
+      {
+        "title": "La búsqueda más cara de la historia",
+        "text": "Se rastrearon unos 120.000 km² de fondo marino hasta 2017, y Ocean Infinity buscó en 2018. Nada. En 2025 se aprobó una nueva búsqueda con el lema «sin hallazgo, no se cobra»."
+      },
+      {
+        "title": "Lo que sigue sin explicación",
+        "text": "El informe oficial de 2018 no logró determinar la causa. Admitió que los controles del avión probablemente se manejaron de forma deliberada, pero sin poder decir quién lo hizo ni por qué."
+      }
+    ],
+    "job_id": "f8895b61a8024005991ac7ecac9a41c9",
+    "request_id": "d0d40799d0284c38bdbdd9bd7f2e49d3"
   }
 ]
