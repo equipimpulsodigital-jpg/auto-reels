@@ -44,14 +44,10 @@
         "reach": 3
       },
       "tiktok": {
-        "views": 21,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 8.6,
-        "finish_pct": 9.5,
-        "new_followers": 0,
-        "reach": 19
+        "shares": 0
       }
     }
   },
@@ -100,14 +96,10 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 18,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 6.0,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 7
+        "shares": 0
       }
     }
   },
@@ -156,14 +148,10 @@
         "reach": 4
       },
       "tiktok": {
-        "views": 6,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 0.5,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 6
+        "shares": 0
       }
     }
   },
@@ -212,14 +200,10 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 76,
-        "likes": 1,
+        "views": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 5.7,
-        "finish_pct": 2.3,
-        "new_followers": 0,
-        "reach": 75
+        "shares": 0
       }
     }
   },
@@ -268,14 +252,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 0.6,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 1
+        "shares": 0
       }
     }
   },
@@ -328,14 +308,10 @@
         "reach": 3
       },
       "tiktok": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 51.4,
-        "finish_pct": 50.0,
-        "new_followers": 0,
-        "reach": 1
+        "shares": 0
       }
     }
   },
@@ -384,14 +360,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 26,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 3.8,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 26
+        "shares": 0
       }
     }
   },
@@ -432,7 +404,7 @@
     "request_id": "e272892178554b4d812f6c4d0a776e4b",
     "stats": {
       "instagram": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -440,14 +412,10 @@
         "reach": 2
       },
       "tiktok": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 40.5,
-        "finish_pct": 100.0,
-        "new_followers": 0,
-        "reach": 1
+        "shares": 0
       }
     }
   },
@@ -500,14 +468,10 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 1.4,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 0
+        "shares": 0
       }
     }
   },
@@ -545,6 +509,22 @@
       }
     ],
     "job_id": "f203ae6dd47d4d76827915f320680577",
-    "request_id": "66477d9db48e4c0394ca4f29855dccb4"
+    "request_id": "66477d9db48e4c0394ca4f29855dccb4",
+    "stats": {
+      "instagram": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   }
 ]
