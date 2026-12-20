@@ -211,15 +211,15 @@
     "request_id": "c1ef78c7a013466ab53bc46357d91d83",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
-        "views": 581,
+        "views": 582,
         "likes": 21,
         "comments": 0,
         "shares": 2,
@@ -267,12 +267,12 @@
     "request_id": "f120b2c1ec9948ac822cb0ae54778e2b",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 236,
@@ -323,12 +323,12 @@
     "request_id": "0337154365874d589c4165464fa867e5",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 1,
@@ -379,12 +379,12 @@
     "request_id": "8052967ee25d4ae9bab58fef92debb45",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 2
       },
       "tiktok": {
         "views": 3,
@@ -394,7 +394,7 @@
         "avg_watch_s": 10.9,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 1
+        "reach": 2
       }
     }
   },
@@ -439,15 +439,15 @@
     "request_id": "c1a479a4f4e542b2bdbb495caaadbf6e",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
-        "views": 42,
+        "views": 43,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -495,12 +495,12 @@
     "request_id": "7c969755a03a4abc8463315e98ca288f",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 86,
@@ -510,7 +510,7 @@
         "avg_watch_s": 6.3,
         "finish_pct": 7.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 74
       }
     }
   },
@@ -548,6 +548,102 @@
       }
     ],
     "job_id": "d26a8984b35f4f9793b8b09c2900448d",
-    "request_id": "a5fec746eb71452ca2b501fb43e77bdf"
+    "request_id": "a5fec746eb71452ca2b501fb43e77bdf",
+    "stats": {
+      "instagram": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 259,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 9.8,
+        "finish_pct": 16.4,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20T13:30:00+01:00",
+    "topic": "El levantamiento del Dos de Mayo de 1808 en Madrid, explicado hora a hora",
+    "title": "El Dos de Mayo de 1808: el día que Madrid dijo basta",
+    "kicker": "Hora a hora",
+    "subtitle": "De un carruaje en Palacio a los fusilamientos que pintó Goya, en 6 momentos",
+    "slides": [
+      {
+        "title": "Por la mañana: el carruaje de Palacio",
+        "text": "Las tropas francesas de Murat van a sacar de Madrid al infante Francisco de Paula, el último de la familia real. Ante el Palacio Real, una multitud intenta impedirlo."
+      },
+      {
+        "title": "Los primeros disparos",
+        "text": "Murat responde enviando soldados, que disparan contra la gente congregada. La noticia corre por las calles y Madrid entero se lanza contra los franceses."
+      },
+      {
+        "title": "La carga en la Puerta del Sol",
+        "text": "Vecinos con navajas y palos contra la caballería, incluidos los mamelucos egipcios de Napoleón. Es la escena que Goya pintaría en «La carga de los mamelucos»."
+      },
+      {
+        "title": "Monteleón: Daoíz y Velarde",
+        "text": "En el Parque de Artillería, los capitanes Luis Daoíz y Pedro Velarde desobedecen la orden de no intervenir y resisten con civiles. Ambos mueren allí. Entre los caídos, la joven Manuela Malasaña."
+      },
+      {
+        "title": "La tarde: el bando de Móstoles",
+        "text": "Mientras Murat recupera el control, los alcaldes de Móstoles firman un bando llamando a socorrer la capital. Se difunde de pueblo en pueblo y prende la chispa en toda España."
+      },
+      {
+        "title": "La noche: los fusilamientos",
+        "text": "Murat ordena ejecutar a los detenidos, sobre todo en la montaña de Príncipe Pío. Goya lo inmortalizó en «El 3 de mayo en Madrid». Empezaba la Guerra de la Independencia: seis años."
+      }
+    ],
+    "job_id": "4fe43e839c254db887924a4158f77aa3",
+    "request_id": "0ad87c1c56b44ea9ae668fe281f27851"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T13:30:00+01:00",
+    "topic": "Cómo era ir al teatro en un corral de comedias del Siglo de Oro, paso a paso",
+    "title": "Así era ir al teatro en el Siglo de Oro",
+    "kicker": "Paso a paso",
+    "subtitle": "Ruido, bebida, mujeres en la «cazuela» y un público capaz de hundir una obra",
+    "slides": [
+      {
+        "title": "La función era por la tarde",
+        "text": "No había luz eléctrica, así que se actuaba con luz del sol. Las funciones empezaban a primera hora de la tarde, antes en invierno, para acabar antes de anochecer."
+      },
+      {
+        "title": "Pagabas más de una vez",
+        "text": "Se pagaba en la puerta y después por el asiento. Parte del dinero iba a hospitales y cofradías: ir al teatro también era, en cierto modo, hacer caridad."
+      },
+      {
+        "title": "Cada uno en su sitio",
+        "text": "Los hombres del pueblo, los «mosqueteros», veían la obra de pie en el patio. Las mujeres iban a la «cazuela», separadas. Los nobles miraban desde aposentos con celosías."
+      },
+      {
+        "title": "Con una aloja en la mano",
+        "text": "Los alojeros vendían aloja, una bebida fresca de agua, miel y especias. También había frutos secos y dulces. Se comía y se charlaba durante la función."
+      },
+      {
+        "title": "La obra era solo una parte",
+        "text": "La comedia iba en tres jornadas. Antes, una loa para ganarse al público; entre medias, entremeses cómicos; al final, un baile. Una tarde entera de espectáculo."
+      },
+      {
+        "title": "El público mandaba",
+        "text": "Si la obra no gustaba, llovían silbidos, gritos y hasta algún pepino. Lope de Vega lo sabía: en su «Arte nuevo» (1609) defendió escribir para gustar al vulgo, que era quien pagaba."
+      },
+      {
+        "title": "Todavía puedes sentarte en uno",
+        "text": "El Corral de Comedias de Almagro (Ciudad Real), de 1628, sigue en pie y en activo. Cada julio acoge el Festival de Teatro Clásico. Es como viajar 400 años atrás."
+      }
+    ],
+    "job_id": "3e9f499a35bd4d3ea225276e8d35bac4",
+    "request_id": "5fa067ac71714e509b33d0cbe1883ee9"
   }
 ]
