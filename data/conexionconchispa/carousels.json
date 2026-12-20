@@ -526,5 +526,77 @@
         "shares": 0
       }
     }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20T13:30:00+01:00",
+    "topic": "6 planes de primera cita baratos y originales que no son tomar algo",
+    "title": "6 primeras citas baratas que no son «tomar algo»",
+    "kicker": "Planes de cita",
+    "subtitle": "Menos de 15 euros, cero silencios incómodos. La última es la que más funciona.",
+    "slides": [
+      {
+        "title": "Mercadillo o rastro",
+        "text": "Pasear entre puestos os da tema cada diez metros. Reto: cada uno elige un objeto rarísimo de menos de 3 euros para el otro."
+      },
+      {
+        "title": "Churros y paseo de luces",
+        "text": "En diciembre las calles están iluminadas gratis. Un chocolate con churros y caminar lado a lado quita presión: no hace falta mirarse fijamente todo el rato."
+      },
+      {
+        "title": "Museo en día gratuito",
+        "text": "Muchos museos abren gratis ciertas tardes. Pregunta «¿cuál te llevarías a casa?» frente a cada cuadro y verás cómo piensa."
+      },
+      {
+        "title": "Juegos de mesa en un bar",
+        "text": "Un juego rápido saca vuestro lado competitivo y os hace reír. Elige uno sencillo: si hay que leer reglas veinte minutos, mal plan."
+      },
+      {
+        "title": "Picnic con atardecer",
+        "text": "Cada uno trae una cosa que le encante comer y la explica. Es barato, personal y el atardecer hace el resto. Ten plan B si llueve."
+      },
+      {
+        "title": "La mejor: aprender algo juntos",
+        "text": "Clase de prueba de baile, cerámica o escalada: muchas son gratis la primera vez. Hacer algo nuevo juntos crea complicidad rápido, y ser torpes a la vez une muchísimo."
+      }
+    ],
+    "job_id": "82394c05663c4d7dbc40f041723b8e62",
+    "request_id": "b6e111d3c7f444c280107cd0775d0aa9"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T13:30:00+01:00",
+    "topic": "Green flags: 6 señales en las primeras citas de que esa persona merece la pena",
+    "title": "6 señales de que esa persona merece la pena",
+    "kicker": "Green flags",
+    "subtitle": "Ya sabes detectar red flags. Ahora aprende a ver lo bueno a tiempo.",
+    "slides": [
+      {
+        "title": "Cumple lo que dice",
+        "text": "Si dice «te escribo mañana», te escribe. Si propone un plan, lo concreta. La coherencia entre palabras y actos es la base de todo lo demás."
+      },
+      {
+        "title": "Pregunta y escucha de verdad",
+        "text": "Recuerda detalles que contaste hace días: el nombre de tu perro, tu examen. Eso no se finge: es interés real por ti."
+      },
+      {
+        "title": "Trata bien al camarero",
+        "text": "Fíjate en cómo habla a quien le sirve o a quien no puede darle nada. Así te tratará cuando pase la emoción del principio."
+      },
+      {
+        "title": "Respeta tus noes a la primera",
+        "text": "Dices que hoy no puedes o que no te apetece algo, y no insiste ni se enfada. Acepta tu ritmo sin hacerte sentir culpable."
+      },
+      {
+        "title": "Habla bien de su pasado",
+        "text": "No llama «loco» o «tóxica» a todas sus ex. Puede contar que algo no funcionó sin destrozar a nadie: señal de madurez."
+      },
+      {
+        "title": "Contigo eres tú, sin esfuerzo",
+        "text": "La mejor señal: sales de la cita con calma, no con ansiedad. No le das vueltas a cada mensaje ni actúas para gustar. Ahí hay algo."
+      }
+    ],
+    "job_id": "b49951e0dfe4432faa041ebef3f1ccf3",
+    "request_id": "c7f0ffdfa4df4b26afcdf4edc594a985"
   }
 ]
