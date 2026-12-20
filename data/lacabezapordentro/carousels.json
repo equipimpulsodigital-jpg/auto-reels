@@ -44,14 +44,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 3.0,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 1
+        "shares": 0
       }
     }
   },
@@ -100,14 +96,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 2.0,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 1
+        "shares": 0
       }
     }
   },
@@ -156,14 +148,10 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 75,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 3.3,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 73
+        "shares": 0
       }
     }
   },
@@ -212,14 +200,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 82,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 3.6,
-        "finish_pct": 2.2,
-        "new_followers": 0,
-        "reach": 82
+        "shares": 0
       }
     }
   },
@@ -272,14 +256,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 80,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 4.4,
-        "finish_pct": 2.4,
-        "new_followers": 0,
-        "reach": 79
+        "shares": 0
       }
     }
   },
@@ -331,10 +311,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 0
+        "shares": 0
       }
     }
   },
@@ -390,10 +367,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 0
+        "shares": 0
       }
     }
   },
@@ -445,10 +419,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "finish_pct": 0.0,
-        "new_followers": 0,
-        "reach": 0
+        "shares": 0
       }
     }
   },
@@ -501,14 +472,10 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 87,
+        "views": 0,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "avg_watch_s": 13.1,
-        "finish_pct": 4.4,
-        "new_followers": 0,
-        "reach": 0
+        "shares": 0
       }
     }
   },
@@ -546,6 +513,98 @@
       }
     ],
     "job_id": "23ba278e7929479faf54b0686fa36c0a",
-    "request_id": "9c8e9589d9b840499182a2cfdf769395"
+    "request_id": "9c8e9589d9b840499182a2cfdf769395",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20T13:30:00+01:00",
+    "topic": "Por qué gastas más de lo que quieres y 6 trucos psicológicos para ahorrar",
+    "title": "6 trucos psicológicos para gastar menos sin sufrir",
+    "kicker": "Trucos mentales",
+    "subtitle": "Tu cerebro te empuja a comprar. Así le das la vuelta.",
+    "slides": [
+      {
+        "title": "Tu cerebro odia esperar",
+        "text": "Valoramos más un placer de ahora que uno futuro. Se llama descuento hiperbólico, y por eso el ahorro siempre pierde frente al capricho de hoy."
+      },
+      {
+        "title": "Aplica la regla de las 48 horas",
+        "text": "Si no es urgente, déjalo en el carrito dos días. El impulso baja rápido y muchas compras dejan de parecerte necesarias."
+      },
+      {
+        "title": "Traduce el precio a horas",
+        "text": "Divide el precio entre lo que ganas por hora. Unas zapatillas de 120 euros pueden ser dos días de trabajo. Así lo ves de verdad."
+      },
+      {
+        "title": "Paga como si doliera",
+        "text": "Pagar con tarjeta o móvil duele menos que soltar billetes, y eso hace gastar más. Para ocio, prueba con efectivo y un sobre semanal."
+      },
+      {
+        "title": "Ponle nombre a tu hucha",
+        "text": "Es contabilidad mental: el dinero con un fin concreto se toca menos. «Viaje a Lisboa» protege mejor que «ahorros»."
+      },
+      {
+        "title": "Ahorra antes de verlo",
+        "text": "Programa una transferencia automática el día que cobras. Lo que no ves en la cuenta no lo echas de menos. La pereza juega a tu favor."
+      }
+    ],
+    "job_id": "357941ae143e416fbb19561716ca587c",
+    "request_id": "2d3674898bc7468bbe39eef7428a48ea"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T13:30:00+01:00",
+    "topic": "Por qué te pones nervioso al hablar en público y 6 trucos para controlarlo",
+    "title": "6 trucos para hablar en público sin que te tiemble la voz",
+    "kicker": "Trucos mentales",
+    "subtitle": "Tu cerebro cree que lo persigue un león. Así se le calma.",
+    "slides": [
+      {
+        "title": "Tu cuerpo cree que hay peligro",
+        "text": "Ante un público, el cerebro activa la respuesta de lucha o huida: corazón a mil, boca seca, voz temblorosa. No es debilidad, es biología antigua."
+      },
+      {
+        "title": "Nadie nota tanto tus nervios",
+        "text": "Es el efecto foco y la ilusión de transparencia: crees que todos ven tu nerviosismo, pero los estudios muestran que el público lo nota mucho menos."
+      },
+      {
+        "title": "Respira más largo de lo que coges",
+        "text": "Inspira 4 segundos y suelta en 6. Alargar la exhalación frena el pulso. Hazlo tres veces antes de empezar."
+      },
+      {
+        "title": "Dite «estoy emocionado»",
+        "text": "En un estudio de Alison Wood Brooks, quien decía «estoy emocionado» en vez de «tranquilo» lo hacía mejor. Es la misma activación con otra etiqueta."
+      },
+      {
+        "title": "Memoriza solo el arranque",
+        "text": "Los primeros 30 segundos son los peores. Apréndete la primera frase de memoria y el resto en ideas clave, no palabra por palabra."
+      },
+      {
+        "title": "Habla para una sola cara amable",
+        "text": "Busca a alguien que asienta y dirígete a esa persona unos segundos, luego cambia a otra. Así una sala se convierte en varias charlas."
+      },
+      {
+        "title": "Ensaya en voz alta y de pie",
+        "text": "Repasar en la cabeza no basta. Ensaya de pie, en voz alta y grabándote: tu cerebro registra la situación como conocida y baja la alarma."
+      }
+    ],
+    "job_id": "7586124509064308b19ad20311019a86",
+    "request_id": "228ad5f6417e49db885bfb4ffbb4a9d2"
   }
 ]
