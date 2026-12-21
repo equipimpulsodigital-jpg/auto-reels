@@ -227,7 +227,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 611,
+        "views": 612,
         "likes": 12,
         "comments": 0,
         "shares": 0,
@@ -395,14 +395,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 3.2,
+        "avg_watch_s": 3.6,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 3
+        "reach": 4
       }
     }
   },
@@ -574,7 +574,7 @@
         "avg_watch_s": 3.9,
         "finish_pct": 0.5,
         "new_followers": 0,
-        "reach": 0
+        "reach": 679
       }
     }
   },
@@ -616,7 +616,27 @@
       }
     ],
     "job_id": "cea997bded37448493f1c255c608eac3",
-    "request_id": "b158e2e751d44a8dbdbc19afa36e690c"
+    "request_id": "b158e2e751d44a8dbdbc19afa36e690c",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 5,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 2.8,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-21",
@@ -657,5 +677,41 @@
     ],
     "job_id": "f8895b61a8024005991ac7ecac9a41c9",
     "request_id": "d0d40799d0284c38bdbdd9bd7f2e49d3"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22T13:30:00+01:00",
+    "topic": "El Vuelo 19 y el hidroavión de rescate desaparecidos en el Triángulo de las Bermudas (5 de diciembre de 1945) en 6 claves",
+    "title": "Vuelo 19: cinco aviones que el mar se tragó en 1945",
+    "kicker": "Caso real · 6 claves",
+    "subtitle": "Y el avión que fue a buscarlos tampoco volvió. Esto es lo que se sabe.",
+    "slides": [
+      {
+        "title": "Un vuelo de práctica rutinario",
+        "text": "5 de diciembre de 1945. Cinco bombarderos Avenger despegan de Fort Lauderdale, Florida, con 14 hombres. Es un ejercicio de navegación sobre el mar. Deberían volver en unas tres horas."
+      },
+      {
+        "title": "«Mis brújulas no funcionan»",
+        "text": "El jefe, el teniente Charles Taylor, avisa por radio de que sus dos brújulas fallan. Cree estar sobre los cayos de Florida, al suroeste. En realidad estaba mucho más al noreste."
+      },
+      {
+        "title": "Volando hacia el océano abierto",
+        "text": "Convencido de su error, Taylor ordena rumbo este para buscar tierra. Eso los alejaba de la costa. Las radios captan voces cada vez más débiles mientras cae la noche y empeora el tiempo."
+      },
+      {
+        "title": "Sin combustible, sin rastro",
+        "text": "Hacia las 19:00 se pierde el contacto. Los Avenger, sin gasolina, debieron amerizar en un mar con olas altas y agua fría. Nunca se encontró un avión, un cuerpo ni un chaleco."
+      },
+      {
+        "title": "El rescate que también desapareció",
+        "text": "Un hidroavión PBM Mariner sale a buscarlos con 13 tripulantes. Desaparece. El petrolero SS Gaines Mills vio llamas en el mar. Estos aviones tenían fama de acumular vapores de gasolina."
+      },
+      {
+        "title": "La Marina cambió su veredicto",
+        "text": "El informe culpó primero a Taylor. Su madre lo recurrió y la Marina lo cambió a «causas desconocidas». Esa frase alimentó décadas de leyenda sobre el Triángulo de las Bermudas."
+      }
+    ],
+    "job_id": "eed49c90e5384900a05300718cae94b6",
+    "request_id": "72ddf158e3c2441ea8fcb703e7e0b27e"
   }
 ]
