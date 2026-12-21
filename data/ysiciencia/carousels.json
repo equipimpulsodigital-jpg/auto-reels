@@ -278,7 +278,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 234,
+        "views": 235,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -400,7 +400,7 @@
         "avg_watch_s": 0.1,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -613,7 +613,27 @@
       }
     ],
     "job_id": "90aa8594ad2249af95e89cb1ed2fb7b0",
-    "request_id": "aa7eb0c4aaa34ba59783a99a3ae2eee2"
+    "request_id": "aa7eb0c4aaa34ba59783a99a3ae2eee2",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 273,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 6.2,
+        "finish_pct": 9.7,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-21",
@@ -650,5 +670,41 @@
     ],
     "job_id": "94420ac4bd494b1bbf8ed52dc846187b",
     "request_id": "bbe1a0a521b04d819db64855da9b649a"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22T13:30:00+01:00",
+    "topic": "¿Y si cayeras al agua helada? Lo que pasa minuto a minuto y cómo sobrevivir (regla 1-10-1)",
+    "title": "¿Y si cayeras al agua helada? Así sobrevives",
+    "kicker": "Minuto a minuto",
+    "subtitle": "1 minuto, 10 minutos, 1 hora: la regla que puede salvarte la vida",
+    "slides": [
+      {
+        "title": "Segundo 0: el shock por frío",
+        "text": "Al tocar el agua, tu cuerpo da una boqueada involuntaria y empiezas a hiperventilar. Si tienes la cabeza sumergida, puedes tragar agua. Es el momento más peligroso."
+      },
+      {
+        "title": "Minuto 1: no luches, flota",
+        "text": "El shock dura alrededor de un minuto. No intentes nadar ni salir a lo loco: túmbate de espaldas, mantén la cabeza fuera y controla la respiración."
+      },
+      {
+        "title": "Minutos 1-10: tus brazos te fallan",
+        "text": "Los músculos y nervios de brazos y piernas se enfrían rápido. En unos 10 minutos ya no podrás nadar ni agarrarte bien. Úsalos para salir o sujetarte a algo."
+      },
+      {
+        "title": "Cómo salir de un agujero en el hielo",
+        "text": "Vuelve por donde caíste: ese hielo te aguantó. Apoya los brazos encima, patea en horizontal como una foca y, al salir, rueda para repartir el peso."
+      },
+      {
+        "title": "Hasta 1 hora: llega la hipotermia",
+        "text": "Contra lo que se cree, la hipotermia tarda: sueles tener cerca de una hora antes de perder la consciencia. Si no puedes salir, abraza las rodillas al pecho para conservar calor."
+      },
+      {
+        "title": "Rescatado no es lo mismo que salvado",
+        "text": "Tras sacar a alguien, muévelo con cuidado y en horizontal. Su temperatura puede seguir bajando y el corazón es frágil. Quítale la ropa mojada, abrígalo y llama al 112."
+      }
+    ],
+    "job_id": "45f65d5bcede420685406553c8393698",
+    "request_id": "332d3941edc443338fb94647235feba0"
   }
 ]
