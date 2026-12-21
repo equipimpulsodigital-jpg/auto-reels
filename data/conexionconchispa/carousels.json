@@ -561,7 +561,23 @@
       }
     ],
     "job_id": "82394c05663c4d7dbc40f041723b8e62",
-    "request_id": "b6e111d3c7f444c280107cd0775d0aa9"
+    "request_id": "b6e111d3c7f444c280107cd0775d0aa9",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-21",
@@ -598,5 +614,41 @@
     ],
     "job_id": "b49951e0dfe4432faa041ebef3f1ccf3",
     "request_id": "c7f0ffdfa4df4b26afcdf4edc594a985"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22T13:30:00+01:00",
+    "topic": "Cómo calmar los nervios antes de una cita: 6 trucos prácticos",
+    "title": "6 trucos para llegar tranquilo a tu cita",
+    "kicker": "Trucos",
+    "subtitle": "Los nervios no se quitan, se manejan. El último cambia cómo te sientes en la cita.",
+    "slides": [
+      {
+        "title": "Decide la ropa el día antes",
+        "text": "Elige algo con lo que ya te sientas cómodo y que hayas llevado antes. Una decisión menos el mismo día es una preocupación menos."
+      },
+      {
+        "title": "Revisa el sitio y el trayecto",
+        "text": "Mira cómo llegar y sal con 15 minutos de margen. Llegar con prisas sube los nervios antes de decir ni hola."
+      },
+      {
+        "title": "Respira más lento de lo normal",
+        "text": "Coge aire en 4 segundos y suéltalo en 6, durante un minuto. Alargar la exhalación ayuda a que el cuerpo baje revoluciones."
+      },
+      {
+        "title": "Llama a esos nervios «ganas»",
+        "text": "El corazón acelerado es igual cuando estás nervioso que cuando estás ilusionado. Dite «tengo ganas» en lugar de «estoy fatal»."
+      },
+      {
+        "title": "Lleva dos temas en la recámara",
+        "text": "Piensa algo que te haya pasado esta semana y una pregunta sobre su perfil. No es un guion: es un salvavidas por si hay silencio."
+      },
+      {
+        "title": "Cambia el objetivo de la cita",
+        "text": "No vas a gustar: vas a descubrir si esa persona te gusta a ti. Cuando dejas de examinarte y empiezas a observar, los nervios bajan solos."
+      }
+    ],
+    "job_id": "6cb195e6b132480eaab7729b9bf0386b",
+    "request_id": "05a57d3646bd49c8bb052c8f25c4280d"
   }
 ]
