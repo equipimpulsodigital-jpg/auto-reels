@@ -226,7 +226,7 @@
         "avg_watch_s": 12.6,
         "finish_pct": 18.1,
         "new_followers": 0,
-        "reach": 539
+        "reach": 540
       }
     }
   },
@@ -447,12 +447,12 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 43,
+        "views": 45,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.6,
-        "finish_pct": 11.9,
+        "avg_watch_s": 7.3,
+        "finish_pct": 11.4,
         "new_followers": 0,
         "reach": 37
       }
@@ -510,7 +510,7 @@
         "avg_watch_s": 6.3,
         "finish_pct": 7.0,
         "new_followers": 0,
-        "reach": 74
+        "reach": 75
       }
     }
   },
@@ -551,22 +551,22 @@
     "request_id": "a5fec746eb71452ca2b501fb43e77bdf",
     "stats": {
       "instagram": {
-        "views": 1,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 1
+        "reach": 2
       },
       "tiktok": {
-        "views": 259,
+        "views": 263,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 9.8,
-        "finish_pct": 16.4,
+        "finish_pct": 16.5,
         "new_followers": 0,
-        "reach": 0
+        "reach": 233
       }
     }
   },
@@ -604,7 +604,27 @@
       }
     ],
     "job_id": "4fe43e839c254db887924a4158f77aa3",
-    "request_id": "0ad87c1c56b44ea9ae668fe281f27851"
+    "request_id": "0ad87c1c56b44ea9ae668fe281f27851",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 1.8,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-21",
@@ -645,5 +665,45 @@
     ],
     "job_id": "3e9f499a35bd4d3ea225276e8d35bac4",
     "request_id": "5fa067ac71714e509b33d0cbe1883ee9"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22T13:30:00+01:00",
+    "topic": "Peregrinar a Santiago en la Edad Media, paso a paso",
+    "title": "Así se hacía el Camino de Santiago en la Edad Media",
+    "kicker": "Paso a paso",
+    "subtitle": "Sin móvil, sin albergues con wifi y con meses de viaje por delante",
+    "slides": [
+      {
+        "title": "Primero, despedirse por si acaso",
+        "text": "Muchos peregrinos hacían testamento antes de salir. El viaje podía durar meses y no todos volvían. Se recibía además la bendición en la iglesia del pueblo."
+      },
+      {
+        "title": "El uniforme del peregrino",
+        "text": "Bordón para apoyarse y defenderse, zurrón para la comida y esclavina contra el frío. La vieira se convirtió en el gran símbolo de quien volvía de Santiago."
+      },
+      {
+        "title": "La primera guía de viaje",
+        "text": "En el siglo XII, el Códice Calixtino incluyó una guía del Camino: etapas, ríos de agua buena o mala y consejos sobre los pueblos. Una especie de guía turística medieval."
+      },
+      {
+        "title": "Dormir donde te acogieran",
+        "text": "Monasterios y hospitales daban cama y comida a los peregrinos. En Santiago, los Reyes Católicos fundaron en 1499 un gran hospital: hoy es el Hostal de los Reyes Católicos."
+      },
+      {
+        "title": "Peligros a cada paso",
+        "text": "Ladrones, falsos guías, ríos sin puente y enfermedades. Por eso nacieron puentes como el de Puente la Reina, pensados para que los peregrinos cruzaran seguros."
+      },
+      {
+        "title": "La llegada y el botafumeiro",
+        "text": "Tras semanas o meses caminando, el peregrino llegaba a la catedral. El enorme incensario, el botafumeiro, perfumaba el templo lleno de viajeros cansados."
+      },
+      {
+        "title": "Y la vuelta, otra vez a pie",
+        "text": "Lo que casi nadie recuerda: no había vuelta en autobús. Había que regresar caminando, y la vieira en el sombrero servía de prueba de que habías llegado."
+      }
+    ],
+    "job_id": "74a87f14623545ff80ad7b11c5bc243f",
+    "request_id": "bb58de6859ff446093b1bc3ea927080e"
   }
 ]
