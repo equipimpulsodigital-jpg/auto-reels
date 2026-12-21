@@ -565,7 +565,23 @@
       }
     ],
     "job_id": "357941ae143e416fbb19561716ca587c",
-    "request_id": "2d3674898bc7468bbe39eef7428a48ea"
+    "request_id": "2d3674898bc7468bbe39eef7428a48ea",
+    "stats": {
+      "instagram": {
+        "views": 6,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-21",
@@ -606,5 +622,41 @@
     ],
     "job_id": "7586124509064308b19ad20311019a86",
     "request_id": "228ad5f6417e49db885bfb4ffbb4a9d2"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22T13:30:00+01:00",
+    "topic": "Por qué siempre llegas tarde y 6 trucos psicológicos para ser puntual",
+    "title": "Por qué siempre llegas tarde y 6 trucos para evitarlo",
+    "kicker": "Trucos mentales",
+    "subtitle": "No es pereza: tu cerebro calcula mal el tiempo. Así lo corriges.",
+    "slides": [
+      {
+        "title": "La falacia de la planificación",
+        "text": "Kahneman y Tversky lo describieron: calculamos cuánto tardaremos imaginando el mejor caso. Sin atascos, sin llaves perdidas. Por eso siempre vas justo."
+      },
+      {
+        "title": "Cronométrate una semana",
+        "text": "Mide cuánto tardas de verdad en ducharte, vestirte o llegar al trabajo. La mayoría descubre que tarda bastante más de lo que creía."
+      },
+      {
+        "title": "Suma siempre un colchón",
+        "text": "Añade un 25 % a cada cálculo. Si crees que son 20 minutos, cuenta 25. Lo imprevisto no es la excepción: es lo normal."
+      },
+      {
+        "title": "Pon la hora de salir, no la de llegar",
+        "text": "Tu alarma no debe decir «cita a las 18:00», sino «sal a las 17:25». Pensar en la salida te obliga a contar el trayecto."
+      },
+      {
+        "title": "Cuidado con «una cosa más»",
+        "text": "Contestar un mensaje o recoger algo antes de salir parece rápido, pero es la trampa clásica del que llega tarde. Si ya es la hora, te vas."
+      },
+      {
+        "title": "Planea llegar antes y esperar bien",
+        "text": "Muchos impuntuales odian esperar. Lleva un libro o un pódcast: si esos 10 minutos de margen son tuyos, ya no los sentirás perdidos. Es el truco que más cambia."
+      }
+    ],
+    "job_id": "95da5b87df2742049da7798d11d845b4",
+    "request_id": "be9960da36324f4a9776c9fbfcb3f2d1"
   }
 ]
