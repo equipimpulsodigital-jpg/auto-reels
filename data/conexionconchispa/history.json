@@ -12276,6 +12276,9 @@
             "job_id": "06a0b82fdd31405184c91e1de89bf561",
             "request_id": "2312b40680ea4ed2867887d22d5e63be"
           }
+        ],
+        "retried": [
+          "youtube"
         ]
       }
     ],
