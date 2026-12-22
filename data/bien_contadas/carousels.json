@@ -447,12 +447,12 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 45,
+        "views": 46,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.3,
-        "finish_pct": 11.4,
+        "avg_watch_s": 7.1,
+        "finish_pct": 11.1,
         "new_followers": 0,
         "reach": 37
       }
@@ -566,7 +566,7 @@
         "avg_watch_s": 9.8,
         "finish_pct": 16.5,
         "new_followers": 0,
-        "reach": 233
+        "reach": 237
       }
     }
   },
@@ -615,14 +615,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.8,
+        "avg_watch_s": 2.1,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -664,7 +664,27 @@
       }
     ],
     "job_id": "3e9f499a35bd4d3ea225276e8d35bac4",
-    "request_id": "5fa067ac71714e509b33d0cbe1883ee9"
+    "request_id": "5fa067ac71714e509b33d0cbe1883ee9",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 254,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 10.7,
+        "finish_pct": 3.4,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-22",
@@ -705,5 +725,41 @@
     ],
     "job_id": "74a87f14623545ff80ad7b11c5bc243f",
     "request_id": "bb58de6859ff446093b1bc3ea927080e"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T13:30:00+01:00",
+    "topic": "El Galeón de Manila (1565-1815): la ruta Manila-Acapulco, etapa a etapa",
+    "title": "El Galeón de Manila: 250 años uniendo Asia y América",
+    "kicker": "Etapa a etapa",
+    "subtitle": "La primera ruta comercial global fue española. Así funcionaba, paso a paso.",
+    "slides": [
+      {
+        "title": "1565: el viaje de vuelta imposible",
+        "text": "Llegar a Asia era fácil; volver, no. En 1565 el fraile Andrés de Urdaneta subió hacia el norte y encontró vientos que llevaban a América: el «tornaviaje»."
+      },
+      {
+        "title": "Plata por seda",
+        "text": "De Acapulco salía plata de México y Perú. En Manila se cambiaba por seda, porcelana y especias chinas. La plata española acabó circulando como moneda en China."
+      },
+      {
+        "title": "Un solo barco al año",
+        "text": "La Corona limitaba el comercio: normalmente uno o dos galeones al año. Eso convertía cada viaje en una apuesta enorme. Si el barco se hundía, Manila pasaba un año en la ruina."
+      },
+      {
+        "title": "Seis meses de infierno",
+        "text": "Ir a Manila llevaba unos tres meses. Volver a Acapulco, hasta cinco o seis. El escorbuto, el hambre y los tifones mataban a muchos tripulantes por el camino."
+      },
+      {
+        "title": "De Acapulco a Sevilla",
+        "text": "Parte de la carga cruzaba México a lomo de mula hasta Veracruz y seguía en la Flota de Indias hacia España. Asia, América y Europa, unidas por una sola ruta."
+      },
+      {
+        "title": "El mantón de Manila es chino",
+        "text": "El famoso mantón de las verbenas llegaba en el galeón, pero se fabricaba en China. Lo llamamos «de Manila» por el puerto de salida. La ruta duró hasta 1815: 250 años."
+      }
+    ],
+    "job_id": "93efeed482fc48c0b6a94c144a6e46be",
+    "request_id": "f272dc8a6e2e4ec3be59664650b82d78"
   }
 ]
