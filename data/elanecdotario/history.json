@@ -9234,6 +9234,9 @@
             "job_id": "972fa3e07d75439685227d4d19a2b443",
             "request_id": "d3d9316648a54c5daaf583799f91281a"
           }
+        ],
+        "retried": [
+          "youtube"
         ]
       }
     ],
