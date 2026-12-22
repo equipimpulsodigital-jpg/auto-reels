@@ -569,6 +569,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
+        "avg_watch_s": 13.6,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
@@ -624,14 +625,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 273,
+        "views": 279,
         "likes": 4,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 6.2,
-        "finish_pct": 9.7,
+        "avg_watch_s": 6.1,
+        "finish_pct": 9.5,
         "new_followers": 0,
-        "reach": 0
+        "reach": 243
       }
     }
   },
@@ -669,7 +670,26 @@
       }
     ],
     "job_id": "94420ac4bd494b1bbf8ed52dc846187b",
-    "request_id": "bbe1a0a521b04d819db64855da9b649a"
+    "request_id": "bbe1a0a521b04d819db64855da9b649a",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-22",
@@ -706,5 +726,45 @@
     ],
     "job_id": "45f65d5bcede420685406553c8393698",
     "request_id": "332d3941edc443338fb94647235feba0"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T13:30:00+01:00",
+    "topic": "¿Y si te alcanzara un rayo? Lo que le pasa a tu cuerpo milisegundo a milisegundo y cómo sobrevivir",
+    "title": "¿Y si te alcanzara un rayo? Lo que le pasa a tu cuerpo",
+    "kicker": "Milisegundo a milisegundo",
+    "subtitle": "Dura menos que un parpadeo. Y casi 9 de cada 10 personas sobreviven.",
+    "slides": [
+      {
+        "title": "Antes: se te eriza el pelo",
+        "text": "Sobre ti se acumula carga eléctrica. Si notas el pelo de punta o un zumbido en la piel durante una tormenta, el rayo puede estar a segundos. Aléjate ya."
+      },
+      {
+        "title": "El impacto: 30.000 °C",
+        "text": "Un rayo típico lleva unos 30.000 amperios y cientos de millones de voltios. Calienta el aire a unos 30.000 °C, cinco veces la superficie del Sol. Y dura menos de un milisegundo."
+      },
+      {
+        "title": "La corriente va por fuera",
+        "text": "Por ser tan breve, gran parte de la corriente recorre tu piel en lugar de atravesarte: es el «flashover». El sudor se evapora de golpe y puede arrancarte zapatos y ropa."
+      },
+      {
+        "title": "El corazón se detiene",
+        "text": "El mayor peligro es la parada cardiaca y respiratoria. El corazón a veces vuelve a latir solo, pero la respiración no. Por eso la RCP inmediata salva vidas."
+      },
+      {
+        "title": "Puedes tocar a la víctima",
+        "text": "Un mito peligroso: el cuerpo no se queda cargado. Puedes tocarlo sin riesgo. Llama al 112 y empieza la RCP enseguida si no respira."
+      },
+      {
+        "title": "Las marcas en forma de helecho",
+        "text": "Pueden aparecer figuras de Lichtenberg: dibujos ramificados rojizos en la piel. No son quemaduras y suelen desaparecer en horas o días."
+      },
+      {
+        "title": "Cómo no llegar a esto",
+        "text": "Si oyes un trueno, estás a tiro: el rayo puede caer a más de 10 km de la tormenta. Métete en un edificio o en un coche de metal y espera 30 minutos tras el último trueno."
+      }
+    ],
+    "job_id": "1d9509ac201848e3bd972a8672947227",
+    "request_id": "238612bce7734025988c10ac3191a585"
   }
 ]
