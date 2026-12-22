@@ -9270,6 +9270,9 @@
             "job_id": "7661b2690bf84f6db6c2fb074ef492da",
             "request_id": "e595e48e4d0b4ec4b16023ed85b7721d"
           }
+        ],
+        "retried": [
+          "youtube"
         ]
       }
     ],
