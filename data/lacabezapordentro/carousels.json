@@ -621,7 +621,23 @@
       }
     ],
     "job_id": "7586124509064308b19ad20311019a86",
-    "request_id": "228ad5f6417e49db885bfb4ffbb4a9d2"
+    "request_id": "228ad5f6417e49db885bfb4ffbb4a9d2",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-22",
@@ -658,5 +674,41 @@
     ],
     "job_id": "95da5b87df2742049da7798d11d845b4",
     "request_id": "be9960da36324f4a9776c9fbfcb3f2d1"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T13:30:00+01:00",
+    "topic": "Por qué te cuesta tomar decisiones y 6 trucos psicológicos para decidir más rápido",
+    "title": "Por qué te cuesta decidir y 6 trucos para hacerlo ya",
+    "kicker": "Trucos mentales",
+    "subtitle": "Del restaurante al trabajo: deja de darle vueltas con estos trucos",
+    "slides": [
+      {
+        "title": "Demasiadas opciones te bloquean",
+        "text": "Es la paradoja de la elección. En un estudio famoso con mermeladas, con 24 sabores menos gente compraba que con solo 6. Más opciones, más miedo a fallar."
+      },
+      {
+        "title": "Reduce a tres opciones",
+        "text": "Antes de comparar, descarta todo menos tres. Tu cabeza compara bien pocas cosas a la vez; con diez, solo te agotas."
+      },
+      {
+        "title": "Busca lo suficientemente bueno",
+        "text": "Los perfeccionistas buscan la mejor opción y acaban menos satisfechos. Define qué necesitas y elige lo primero que lo cumpla."
+      },
+      {
+        "title": "Ponte un límite de tiempo",
+        "text": "Si es reversible, date dos minutos. Elegir cena o camiseta no merece media hora. Pocas decisiones son para siempre."
+      },
+      {
+        "title": "Decide como si fuera para otro",
+        "text": "Pregúntate qué le aconsejarías a un amigo. Ver el problema desde fuera reduce la ansiedad y aclara lo importante."
+      },
+      {
+        "title": "Tira una moneda y escucha",
+        "text": "Lánzala y fíjate en lo que sientes mientras está en el aire. Si te decepciona el resultado, ya sabías qué querías."
+      }
+    ],
+    "job_id": "5d74c32cdaa54eec9b387760492a132c",
+    "request_id": "6bcc5daaa1954cbd809309049830bb26"
   }
 ]
