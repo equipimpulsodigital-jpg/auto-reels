@@ -564,12 +564,12 @@
     "request_id": "b6e111d3c7f444c280107cd0775d0aa9",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 0,
@@ -613,7 +613,23 @@
       }
     ],
     "job_id": "b49951e0dfe4432faa041ebef3f1ccf3",
-    "request_id": "c7f0ffdfa4df4b26afcdf4edc594a985"
+    "request_id": "c7f0ffdfa4df4b26afcdf4edc594a985",
+    "stats": {
+      "instagram": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-22",
@@ -650,5 +666,41 @@
     ],
     "job_id": "6cb195e6b132480eaab7729b9bf0386b",
     "request_id": "05a57d3646bd49c8bb052c8f25c4280d"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T13:30:00+01:00",
+    "topic": "Cómo pasar de chatear en la app a quedar en persona: 6 pasos",
+    "title": "Del chat a la cita: cómo proponer quedar en 6 pasos",
+    "kicker": "Paso a paso",
+    "subtitle": "Para que esa conversación de tres semanas por fin tenga fecha",
+    "slides": [
+      {
+        "title": "No esperes a conoceros por chat",
+        "text": "Tras unos días de buena charla, propón quedar. Si alargas semanas, te montas una película y la cita real decepciona."
+      },
+      {
+        "title": "Aprovecha un tema que ya salió",
+        "text": "Si te habló de su ramen favorito, úsalo: «Me has dejado con ganas de probar ese ramen. ¿Vamos?». Suena natural, no forzado."
+      },
+      {
+        "title": "Propón día y sitio concretos",
+        "text": "«¿Un café el jueves a las 7 en tal sitio?» funciona mejor que «a ver si quedamos». Lo concreto es fácil de aceptar."
+      },
+      {
+        "title": "Que sea corto y en sitio público",
+        "text": "Un café o un paseo de una hora quita presión a los dos. Y si va bien, siempre podéis alargarlo."
+      },
+      {
+        "title": "Si no puede, mira su respuesta",
+        "text": "«Ese día no, ¿el sábado?» es interés. Un «ya veremos» sin alternativa, dos veces, es tu respuesta. No insistas."
+      },
+      {
+        "title": "Confirma el día antes y ya",
+        "text": "Un «¿Sigue en pie lo de mañana?» evita plantones. Y deja temas sin contar por chat: guárdalos para la cita, que es donde se nota la chispa."
+      }
+    ],
+    "job_id": "49f9109b591e4bb8830d66f45990e0ae",
+    "request_id": "b9a5804284d24bb8a18edc04bd467b7f"
   }
 ]
