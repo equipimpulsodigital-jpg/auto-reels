@@ -283,11 +283,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 0.6,
+        "avg_watch_s": 9.9,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -402,7 +402,7 @@
         "avg_watch_s": 3.6,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 4
+        "reach": 5
       }
     }
   },
@@ -619,12 +619,12 @@
     "request_id": "b158e2e751d44a8dbdbc19afa36e690c",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 5,
@@ -634,7 +634,7 @@
         "avg_watch_s": 2.8,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 4
       }
     }
   },
@@ -676,7 +676,27 @@
       }
     ],
     "job_id": "f8895b61a8024005991ac7ecac9a41c9",
-    "request_id": "d0d40799d0284c38bdbdd9bd7f2e49d3"
+    "request_id": "d0d40799d0284c38bdbdd9bd7f2e49d3",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 750,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 3.2,
+        "finish_pct": 0.8,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-22",
@@ -713,5 +733,41 @@
     ],
     "job_id": "eed49c90e5384900a05300718cae94b6",
     "request_id": "72ddf158e3c2441ea8fcb703e7e0b27e"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T13:30:00+01:00",
+    "topic": "Kaspar Hauser, el joven aparecido en Núremberg en 1828, explicado en 6 claves",
+    "title": "Kaspar Hauser: el chico que salió de la nada, en 6 claves",
+    "kicker": "Caso real",
+    "subtitle": "Apareció en 1828 sin pasado. Murió apuñalado en 1833. El ADN dio el último giro en 2024.",
+    "slides": [
+      {
+        "title": "Un chico en la plaza",
+        "text": "26 de mayo de 1828, Núremberg. Un joven de unos 16 años camina torpemente por la calle. Apenas habla y lleva una carta dirigida a un capitán de caballería."
+      },
+      {
+        "title": "Solo sabía escribir su nombre",
+        "text": "Repetía unas pocas frases. Le dieron papel y escribió: Kaspar Hauser. La carta decía que lo habían criado a escondidas y pedía que lo hicieran soldado."
+      },
+      {
+        "title": "Años encerrado en la oscuridad",
+        "text": "Cuando aprendió a hablar, contó que vivió en una celda diminuta, a pan y agua, con un caballito de madera. Nunca vio la cara de quien lo alimentaba."
+      },
+      {
+        "title": "Alguien quería callarlo",
+        "text": "En 1829 apareció herido en la frente: dijo que un encapuchado le atacó. Muchos sospecharon que se autolesionó para llamar la atención. Nunca se aclaró."
+      },
+      {
+        "title": "La puñalada final de 1833",
+        "text": "En Ansbach volvió herido de un parque: un extraño le apuñaló. Dejó una nota escrita en espejo. Murió días después y el asesino jamás fue identificado."
+      },
+      {
+        "title": "¿Un príncipe robado? El ADN habla",
+        "text": "La leyenda decía que era un heredero de Baden apartado al nacer. En 2024, un análisis de ADN de su pelo lo descartó. Quién era sigue siendo un misterio."
+      }
+    ],
+    "job_id": "5bcd215ceb4e429fa4bd113afc7f5e8e",
+    "request_id": "8cf242bb344c40b484d58191dfb098a4"
   }
 ]
