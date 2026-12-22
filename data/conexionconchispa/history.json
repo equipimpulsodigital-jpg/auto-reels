@@ -12312,6 +12312,9 @@
             "job_id": "4c6a8a8564624225ac75adb5e5330575",
             "request_id": "1ecee2193c90425ca258a84942297085"
           }
+        ],
+        "retried": [
+          "youtube"
         ]
       }
     ],
@@ -12345,6 +12348,9 @@
             "job_id": "09c1ef13059c48e49c981dc6d1ba25f0",
             "request_id": "afc663d8451441b493c3867d1e695691"
           }
+        ],
+        "retried": [
+          "youtube"
         ]
       }
     ],
