@@ -8299,6 +8299,9 @@
             "job_id": "182910d953b548a8a2d35efa1a90a3c8",
             "request_id": "46d223425f7c4fb1b64f6d8f2557b1fc"
           }
+        ],
+        "retried": [
+          "youtube"
         ]
       }
     ],
