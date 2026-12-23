@@ -404,12 +404,12 @@
     "request_id": "e272892178554b4d812f6c4d0a776e4b",
     "stats": {
       "instagram": {
-        "views": 3,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 2
+        "reach": 3
       },
       "tiktok": {
         "views": 0,
@@ -665,7 +665,23 @@
       }
     ],
     "job_id": "6cb195e6b132480eaab7729b9bf0386b",
-    "request_id": "05a57d3646bd49c8bb052c8f25c4280d"
+    "request_id": "05a57d3646bd49c8bb052c8f25c4280d",
+    "stats": {
+      "instagram": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-23",
@@ -702,5 +718,41 @@
     ],
     "job_id": "49f9109b591e4bb8830d66f45990e0ae",
     "request_id": "b9a5804284d24bb8a18edc04bd467b7f"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24T13:30:00+01:00",
+    "topic": "Qué hacer cuando te dejan en visto: 6 pasos para no rayarte ni quedar mal",
+    "title": "Te han dejado en visto: qué hacer en 6 pasos",
+    "kicker": "Paso a paso",
+    "subtitle": "Lo que conviene hacer (y lo que no) antes de escribir otra vez",
+    "slides": [
+      {
+        "title": "Suelta el móvil 24 horas",
+        "text": "El visto no es una respuesta, es una pausa. Puede que esté en el trabajo, cenando o sin ganas de escribir. Dale un día antes de sacar conclusiones."
+      },
+      {
+        "title": "No le des mil vueltas",
+        "text": "Releer el chat diez veces no cambia nada. Sal, queda con alguien, haz tu plan. Tu tarde no puede depender de dos tics azules."
+      },
+      {
+        "title": "Revisa tu último mensaje",
+        "text": "¿Le dejaste algo fácil de responder? Un «jaja» o un «vale» cierran la charla. Una pregunta concreta o un plan la abren."
+      },
+      {
+        "title": "Un solo mensaje, y ligero",
+        "text": "Si quieres retomar, escribe una vez y sin reproches. Algo como: «Me acordé de ti viendo esto, ¿qué tal la semana?». Nada de «¿por qué no contestas?»."
+      },
+      {
+        "title": "Si no responde, eso es respuesta",
+        "text": "Dos mensajes sin contestar ya dicen bastante. No insistas ni mandes audios largos. Cuidar tu dignidad también es ligar bien."
+      },
+      {
+        "title": "Recuerda: no va de ti",
+        "text": "Que alguien no conteste habla de su momento, sus ganas o su forma de comunicarse, no de lo que vales. La persona que encaja contigo te escribirá con gusto."
+      }
+    ],
+    "job_id": "bf24403975c34cad821be05ca566b1f8",
+    "request_id": "4c184b5411d84b5588bd3509160e31b2"
   }
 ]
