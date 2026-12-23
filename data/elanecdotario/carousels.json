@@ -231,7 +231,7 @@
         "likes": 12,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 4.7,
+        "avg_watch_s": 4.5,
         "finish_pct": 2.1,
         "new_followers": 0,
         "reach": 552
@@ -290,7 +290,7 @@
         "avg_watch_s": 9.9,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 1
+        "reach": 2
       }
     }
   },
@@ -732,7 +732,26 @@
       }
     ],
     "job_id": "eed49c90e5384900a05300718cae94b6",
-    "request_id": "72ddf158e3c2441ea8fcb703e7e0b27e"
+    "request_id": "72ddf158e3c2441ea8fcb703e7e0b27e",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-23",
@@ -769,5 +788,41 @@
     ],
     "job_id": "5bcd215ceb4e429fa4bd113afc7f5e8e",
     "request_id": "8cf242bb344c40b484d58191dfb098a4"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24T13:30:00+01:00",
+    "topic": "La epidemia de baile de Estrasburgo (julio de 1518) explicada en 6 claves",
+    "title": "La epidemia de baile de 1518 en 6 claves",
+    "kicker": "Caso real",
+    "subtitle": "Cientos de personas bailaron sin poder parar durante semanas. Esto es lo que se sabe.",
+    "slides": [
+      {
+        "title": "Una mujer empieza a bailar",
+        "text": "Julio de 1518, Estrasburgo. Una mujer, citada como Frau Troffea, sale a la calle y baila durante días sin música ni descanso."
+      },
+      {
+        "title": "El baile se contagia",
+        "text": "En semanas se le unen decenas de vecinos. Las crónicas de la época hablan de hasta unas 400 personas afectadas a lo largo del verano."
+      },
+      {
+        "title": "La cura fue más baile",
+        "text": "Los médicos dijeron que era sangre caliente y que había que bailar hasta sudarla. Las autoridades montaron un escenario y contrataron músicos."
+      },
+      {
+        "title": "Agotamiento y posibles muertes",
+        "text": "Algunas fuentes hablan de muertes por agotamiento, aunque las cifras no están confirmadas. Al final se prohibió la música en público."
+      },
+      {
+        "title": "Peregrinación a San Vito",
+        "text": "Se pensó en una maldición de San Vito. Llevaron a los bailarines a su santuario en Saverne, y poco a poco la epidemia se apagó."
+      },
+      {
+        "title": "¿Hongo o histeria colectiva?",
+        "text": "Se propuso el cornezuelo, un hongo del centeno, pero no explica bailar días. El historiador John Waller defiende una histeria colectiva tras años de hambre y miedo."
+      }
+    ],
+    "job_id": "b0040813a9a542ebb50128cdfd3de250",
+    "request_id": "c3a4237e9e70433fb68b0e42a6901661"
   }
 ]
