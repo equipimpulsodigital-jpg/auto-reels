@@ -673,7 +673,23 @@
       }
     ],
     "job_id": "95da5b87df2742049da7798d11d845b4",
-    "request_id": "be9960da36324f4a9776c9fbfcb3f2d1"
+    "request_id": "be9960da36324f4a9776c9fbfcb3f2d1",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-23",
@@ -710,5 +726,45 @@
     ],
     "job_id": "5d74c32cdaa54eec9b387760492a132c",
     "request_id": "6bcc5daaa1954cbd809309049830bb26"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "2026-12-24T13:30:00+01:00",
+    "topic": "Por qué recuerdas más lo malo que lo bueno (sesgo de negatividad) y 6 trucos para equilibrarlo",
+    "title": "Por qué recuerdas más lo malo y 6 trucos para cambiarlo",
+    "kicker": "Sesgo de negatividad",
+    "subtitle": "Una crítica pesa más que diez elogios. Tu cerebro tiene un motivo, y tiene arreglo.",
+    "slides": [
+      {
+        "title": "Tu cerebro viene de fábrica así",
+        "text": "Para nuestros antepasados, pasar por alto un peligro salía más caro que perderse algo bueno. Por eso lo negativo capta antes tu atención y se graba con más fuerza."
+      },
+      {
+        "title": "Lo malo pesa más que lo bueno",
+        "text": "El psicólogo Roy Baumeister lo resumió en un artículo famoso: «lo malo es más fuerte que lo bueno». Una crítica en una reunión puede tapar todos los elogios del día."
+      },
+      {
+        "title": "Truco 1: alarga los buenos momentos",
+        "text": "Cuando te pase algo bueno, quédate en ello 15-20 segundos. Fíjate en qué sientes y en qué notas. Es un consejo práctico para darle tiempo a tu memoria a guardarlo."
+      },
+      {
+        "title": "Truco 2: apunta tres cosas buenas",
+        "text": "Cada noche, escribe tres cosas que salieron bien y por qué. Martin Seligman probó este ejercicio y observó más bienestar en quienes lo hicieron durante una semana."
+      },
+      {
+        "title": "Truco 3: pregúntale a un amigo",
+        "text": "Ante una crítica, pregúntate: ¿qué le diría a un amigo si le pasara esto? Ver la situación desde fuera le baja el volumen al drama."
+      },
+      {
+        "title": "Truco 4: guarda tus elogios",
+        "text": "Crea una carpeta con mensajes bonitos, logros y agradecimientos. Ábrela en un día malo: le das pruebas a tu cerebro de lo que suele olvidar."
+      },
+      {
+        "title": "El mejor: la regla del cinco a uno",
+        "text": "John Gottman observó que las parejas estables tienen unas cinco interacciones positivas por cada negativa. Si discutes o criticas, compénsalo con cinco gestos buenos."
+      }
+    ],
+    "job_id": "d5d38cb8191a435aa2c92ed57733ba35",
+    "request_id": "9c0433a670f44490a4bf4b98bc1c2501"
   }
 ]
