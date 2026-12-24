@@ -717,7 +717,23 @@
       }
     ],
     "job_id": "49f9109b591e4bb8830d66f45990e0ae",
-    "request_id": "b9a5804284d24bb8a18edc04bd467b7f"
+    "request_id": "b9a5804284d24bb8a18edc04bd467b7f",
+    "stats": {
+      "instagram": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-24",
@@ -754,5 +770,41 @@
     ],
     "job_id": "bf24403975c34cad821be05ca566b1f8",
     "request_id": "4c184b5411d84b5588bd3509160e31b2"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "2026-12-25T13:30:00+01:00",
+    "topic": "Lenguaje corporal en una cita: 6 gestos que dicen más que tus palabras",
+    "title": "6 gestos que te hacen irresistible en una cita",
+    "kicker": "Trucos",
+    "subtitle": "Tu cuerpo habla antes que tú. Que diga lo que quieres decir.",
+    "slides": [
+      {
+        "title": "Pies y torso hacia su lado",
+        "text": "Gira el cuerpo entero hacia esa persona, no solo la cara. Es una señal clara de interés y hace que se sienta escuchada sin que digas nada."
+      },
+      {
+        "title": "Fuera el móvil de la mesa",
+        "text": "Ni bocabajo: guárdalo. Solo tenerlo a la vista hace que la conversación parezca menos importante. Bolsillo o bolso y listo."
+      },
+      {
+        "title": "Mirada: sostén y suelta",
+        "text": "Mira a los ojos mientras te habla y aparta la vista de vez en cuando con naturalidad. Ni mirada fija de interrogatorio ni esquivarla todo el rato."
+      },
+      {
+        "title": "Brazos abiertos, manos visibles",
+        "text": "Brazos cruzados y manos escondidas transmiten tensión, aunque solo tengas frío. Apoya las manos sobre la mesa y usa gestos al hablar."
+      },
+      {
+        "title": "Sonríe con los ojos",
+        "text": "La sonrisa sincera arruga los ojos; la de compromiso solo mueve la boca y se nota. No la fuerces: sonríe cuando algo te haga gracia de verdad."
+      },
+      {
+        "title": "El espejo: la señal definitiva",
+        "text": "Si ves que imita tu postura o tu ritmo sin darse cuenta, hay conexión. No lo copies tú a propósito: obsérvalo, es la pista que más dice."
+      }
+    ],
+    "job_id": "a3590ffbfe7e4ca4bcd62b309dfcdc51",
+    "request_id": "51580ea0900a4a219047960a1ef2da84"
   }
 ]
