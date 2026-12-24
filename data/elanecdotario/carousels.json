@@ -287,7 +287,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 9.9,
+        "avg_watch_s": 9.5,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 2
@@ -395,7 +395,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -687,14 +687,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 750,
+        "views": 751,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 3.2,
         "finish_pct": 0.8,
         "new_followers": 0,
-        "reach": 0
+        "reach": 687
       }
     }
   },
@@ -743,10 +743,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
+        "avg_watch_s": 1.8,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
@@ -787,7 +788,27 @@
       }
     ],
     "job_id": "5bcd215ceb4e429fa4bd113afc7f5e8e",
-    "request_id": "8cf242bb344c40b484d58191dfb098a4"
+    "request_id": "8cf242bb344c40b484d58191dfb098a4",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 87,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 2.2,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-24",
@@ -824,5 +845,41 @@
     ],
     "job_id": "b0040813a9a542ebb50128cdfd3de250",
     "request_id": "c3a4237e9e70433fb68b0e42a6901661"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "2026-12-25T13:30:00+01:00",
+    "topic": "Las caras de Bélmez de la Moraleda (Jaén, 1971) explicadas en 6 claves",
+    "title": "Las caras de Bélmez explicadas en 6 claves",
+    "kicker": "Caso real en España",
+    "subtitle": "Un rostro apareció en el suelo de una cocina de Jaén. Y volvió tras romperlo a picotazos",
+    "slides": [
+      {
+        "title": "Una cara en el suelo",
+        "text": "Agosto de 1971, Bélmez de la Moraleda (Jaén). María Gómez Cámara ve una mancha con forma de rostro en el suelo de cemento de su cocina, junto al hogar."
+      },
+      {
+        "title": "La rompen a picotazos",
+        "text": "Su familia levanta el suelo con un pico y echa cemento nuevo. Días después, según los testigos, aparece otra cara en el mismo sitio."
+      },
+      {
+        "title": "Huesos bajo la cocina",
+        "text": "El ayuntamiento manda recortar y conservar las caras. Al excavar debajo aparecen restos humanos: la zona había sido cementerio antiguamente."
+      },
+      {
+        "title": "Bélmez se llena de curiosos",
+        "text": "Llegan periodistas y miles de visitantes. Parapsicólogos como Germán de Argumosa defienden que es un fenómeno paranormal."
+      },
+      {
+        "title": "La sospecha del fraude",
+        "text": "En 1971 el diario Pueblo publicó que las caras podían estar pintadas. Análisis posteriores apuntaron a pigmentos, aunque los defensores lo niegan."
+      },
+      {
+        "title": "Lo que sigue sin respuesta",
+        "text": "María murió en 2004 sin admitir truco alguno. Nadie la pilló pintando, y hoy la casa es un centro visitable. El debate sigue abierto 50 años después."
+      }
+    ],
+    "job_id": "3503436046554234a630216f4fdb853b",
+    "request_id": "67dafd027eca47beaefe0b868dc8d20b"
   }
 ]
