@@ -279,7 +279,7 @@
         "likes": 2,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 4.9,
+        "avg_watch_s": 4.7,
         "finish_pct": 3.3,
         "new_followers": 0,
         "reach": 215
@@ -682,7 +682,7 @@
         "avg_watch_s": 10.6,
         "finish_pct": 3.3,
         "new_followers": 0,
-        "reach": 237
+        "reach": 241
       }
     }
   },
@@ -735,14 +735,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 285,
+        "views": 300,
         "likes": 2,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 11.5,
-        "finish_pct": 6.2,
+        "avg_watch_s": 11.7,
+        "finish_pct": 6.8,
         "new_followers": 0,
-        "reach": 0
+        "reach": 262
       }
     }
   },
@@ -780,7 +780,27 @@
       }
     ],
     "job_id": "93efeed482fc48c0b6a94c144a6e46be",
-    "request_id": "f272dc8a6e2e4ec3be59664650b82d78"
+    "request_id": "f272dc8a6e2e4ec3be59664650b82d78",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 80,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 3.9,
+        "finish_pct": 1.2,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-24",
@@ -817,5 +837,45 @@
     ],
     "job_id": "5a79f74ce71a436c981504cbae8f23a4",
     "request_id": "e48e4f596f3a4a19a27b425443aa05a9"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "2026-12-25T13:30:00+01:00",
+    "topic": "Por qué en España tenemos dos apellidos: origen y evolución hasta hoy",
+    "title": "Por qué en España tenemos dos apellidos",
+    "kicker": "La historia en 6 pasos",
+    "subtitle": "Durante siglos cada uno se apellidaba como quería. Esto es lo que cambió.",
+    "slides": [
+      {
+        "title": "Al principio, solo un nombre",
+        "text": "En la Alta Edad Media bastaba con el nombre: Rodrigo, Sancho, Elvira. En un pueblo pequeño todos sabían quién era quién."
+      },
+      {
+        "title": "Fernández: el hijo de Fernando",
+        "text": "Para distinguirse se añadió el nombre del padre con -ez o -iz. Fernández era hijo de Fernando; Martínez, de Martín. Por eso son tan comunes."
+      },
+      {
+        "title": "Oficios, lugares y apodos",
+        "text": "Otros apellidos salieron del pueblo de origen (Toledo, Navarro), del oficio (Herrero, Zapatero) o de un rasgo físico (Moreno, Delgado)."
+      },
+      {
+        "title": "Cada uno elegía el suyo",
+        "text": "Durante siglos el apellido era flexible. Hermanos de los mismos padres podían llevar apellidos distintos, y Cervantes se añadió por su cuenta el «Saavedra»."
+      },
+      {
+        "title": "1870: llega el Registro Civil",
+        "text": "La Ley del Registro Civil de 1870 fijó el sistema: primer apellido del padre y primero de la madre. Lo que era costumbre castellana se volvió obligatorio."
+      },
+      {
+        "title": "Ellas no pierden su apellido",
+        "text": "A diferencia de muchos países, en España la mujer conserva sus apellidos al casarse. Por ley no se cambian por el matrimonio."
+      },
+      {
+        "title": "Hoy el orden lo decidís vosotros",
+        "text": "Desde 1999 se puede poner primero el de la madre. Y desde 2017 ya no manda el del padre por defecto: los padres lo acuerdan y, si no, decide el registro."
+      }
+    ],
+    "job_id": "70e14d059fad479c8fde10e91e855433",
+    "request_id": "bc8296868eb54000ad8bc314bb288569"
   }
 ]
