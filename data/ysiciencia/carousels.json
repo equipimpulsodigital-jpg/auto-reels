@@ -282,7 +282,7 @@
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 13.4,
+        "avg_watch_s": 12.8,
         "finish_pct": 17.5,
         "new_followers": 0,
         "reach": 218
@@ -681,14 +681,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 54.6,
-        "finish_pct": 50.0,
+        "avg_watch_s": 27.5,
+        "finish_pct": 25.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 2
       }
     }
   },
@@ -737,14 +737,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 248,
+        "views": 253,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.0,
-        "finish_pct": 7.8,
+        "avg_watch_s": 6.9,
+        "finish_pct": 7.7,
         "new_followers": 0,
-        "reach": 0
+        "reach": 233
       }
     }
   },
@@ -786,7 +786,27 @@
       }
     ],
     "job_id": "1d9509ac201848e3bd972a8672947227",
-    "request_id": "238612bce7734025988c10ac3191a585"
+    "request_id": "238612bce7734025988c10ac3191a585",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 11,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 4.6,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-24",
@@ -827,5 +847,45 @@
     ],
     "job_id": "7c551ba78eae41dc99e9bc2957a8196f",
     "request_id": "afa75fa1268048ed8a4dd1d25e86cf80"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "2026-12-25T13:30:00+01:00",
+    "topic": "¿Y si te mordiera una serpiente venenosa? Lo que pasa minuto a minuto y cómo sobrevivir",
+    "title": "¿Y si te mordiera una víbora? Qué pasa y qué hacer",
+    "kicker": "Minuto a minuto",
+    "subtitle": "Lo que hace el veneno en tu cuerpo y el error que casi todo el mundo comete",
+    "slides": [
+      {
+        "title": "Segundo 0: dos pequeños agujeros",
+        "text": "Los colmillos dejan dos marcas separadas un centímetro. Buena noticia: una parte importante de las mordeduras son «secas» y no inyectan veneno."
+      },
+      {
+        "title": "Minutos 1-10: dolor y hinchazón",
+        "text": "El veneno de víbora destruye tejido y altera la coagulación. Notarás un dolor ardiente y la zona se hinchará rápido."
+      },
+      {
+        "title": "Lo que NO debes hacer",
+        "text": "No chupes el veneno, no cortes la herida, no pongas torniquete ni hielo. Las películas mienten: todo eso empeora el daño."
+      },
+      {
+        "title": "Lo que sí funciona",
+        "text": "Mantén la calma y llama al 112. Quítate anillos y reloj antes de que se hinche, inmoviliza la zona y no corras: moverte reparte el veneno."
+      },
+      {
+        "title": "Horas 1-6: el veneno avanza",
+        "text": "Pueden aparecer hematomas, náuseas o mareo. Por eso en el hospital te vigilan varias horas aunque te encuentres bien."
+      },
+      {
+        "title": "El antídoto viene de caballos",
+        "text": "El antiveneno se fabrica con anticuerpos de animales inmunizados, un método creado por Albert Calmette en la década de 1890. Neutraliza el veneno."
+      },
+      {
+        "title": "En España casi nadie muere",
+        "text": "Las muertes por víbora aquí son rarísimas si actúas bien. Y nunca intentes atraparla: muchas mordeduras ocurren justo al querer cogerla."
+      }
+    ],
+    "job_id": "09c404ffe8354ff8b8f5a8333b959c1d",
+    "request_id": "4b27c4d1445d46c6961ab46764909e72"
   }
 ]
