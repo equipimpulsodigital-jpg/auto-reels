@@ -781,7 +781,23 @@
       }
     ],
     "job_id": "d5d38cb8191a435aa2c92ed57733ba35",
-    "request_id": "9c0433a670f44490a4bf4b98bc1c2501"
+    "request_id": "9c0433a670f44490a4bf4b98bc1c2501",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-25",
@@ -818,5 +834,45 @@
     ],
     "job_id": "5f2fa4034def4c19a6ec06c6bad6d6e3",
     "request_id": "44cb4dddad6745acbb1cf521825aa685"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "2026-12-26T13:30:00+01:00",
+    "topic": "Efecto foco: por qué crees que todos te miran y 6 trucos para soltarlo",
+    "title": "Nadie te mira tanto como crees: 6 trucos para soltarlo",
+    "kicker": "Sesgo explicado",
+    "subtitle": "Se llama efecto foco y tiene un experimento con camisetas muy vergonzoso",
+    "slides": [
+      {
+        "title": "Tu cerebro te pone un foco",
+        "text": "Vives dentro de tu cabeza, así que tus fallos te parecen enormes. Asumes que los demás los ven igual de grandes. A eso se le llama efecto foco."
+      },
+      {
+        "title": "El experimento de la camiseta",
+        "text": "En 2000, Gilovich hizo a estudiantes llevar una camiseta vergonzosa a clase. Creían que la notaría la mitad. En realidad, solo se fijó cerca de una cuarta parte."
+      },
+      {
+        "title": "Recuerda: cada uno va a lo suyo",
+        "text": "La gente también está pendiente de su propio foco. Cuando te trabes al hablar, piensa que el otro probablemente está pensando en lo que va a decir él."
+      },
+      {
+        "title": "Haz la prueba de las 24 horas",
+        "text": "Pregúntate: ¿alguien recordará esto mañana? Casi siempre la respuesta es no. Tú también olvidas enseguida los tropiezos ajenos."
+      },
+      {
+        "title": "Cambia el foco hacia fuera",
+        "text": "Cuando notes vergüenza, fíjate en tres cosas del entorno o haz una pregunta al otro. Si tu atención está fuera, tu foco interno pierde fuerza."
+      },
+      {
+        "title": "Ríete tú primero",
+        "text": "Un tropiezo con un comentario ligero tipo «hoy no es mi día» suele desactivarlo. Lo que tú tratas con calma, los demás también."
+      },
+      {
+        "title": "Y lo mejor: es liberador",
+        "text": "Si nadie te mira tanto, puedes probar ese corte de pelo, preguntar en clase o bailar mal. El precio social es mucho menor de lo que temes."
+      }
+    ],
+    "job_id": "c5d9f4b75cb54941a95811770fa6d247",
+    "request_id": "f314c40019ce47ad8908ac069947002b"
   }
 ]
