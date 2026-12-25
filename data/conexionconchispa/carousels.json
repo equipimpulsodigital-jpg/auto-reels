@@ -769,7 +769,23 @@
       }
     ],
     "job_id": "bf24403975c34cad821be05ca566b1f8",
-    "request_id": "4c184b5411d84b5588bd3509160e31b2"
+    "request_id": "4c184b5411d84b5588bd3509160e31b2",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-25",
@@ -806,5 +822,41 @@
     ],
     "job_id": "a3590ffbfe7e4ca4bcd62b309dfcdc51",
     "request_id": "51580ea0900a4a219047960a1ef2da84"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "2026-12-26T13:30:00+01:00",
+    "topic": "Situationship: cómo saber qué sois y preguntarlo sin miedo, paso a paso",
+    "title": "«¿Qué somos?»: cómo preguntarlo sin miedo",
+    "kicker": "Guía rápida",
+    "subtitle": "6 pasos para salir de la situationship con las cosas claras y sin drama",
+    "slides": [
+      {
+        "title": "Primero, aclárate tú",
+        "text": "Antes de preguntar, decide qué quieres: exclusividad, algo serio o seguir sin etiquetas. Si no lo sabes tú, la conversación se queda en el aire."
+      },
+      {
+        "title": "Mira los hechos, no las esperanzas",
+        "text": "¿Hacéis planes con antelación? ¿Conoces a sus amigos? ¿Solo aparece de noche? Lo que hace dice más que lo que insinúa."
+      },
+      {
+        "title": "En persona, nunca por WhatsApp",
+        "text": "Elige un momento tranquilo, sin alcohol de por medio y sin prisas. Un paseo funciona mejor que una cena: menos presión cara a cara."
+      },
+      {
+        "title": "Empieza por lo que sientes",
+        "text": "Prueba: «Me lo paso muy bien contigo y me gustaría saber hacia dónde vamos». Hablas de ti, no le acusas de nada."
+      },
+      {
+        "title": "Escucha sin interrumpir",
+        "text": "Deja que responda aunque dude. Un «no lo sé» también es información. No rellenes el silencio con excusas por haber preguntado."
+      },
+      {
+        "title": "Decide con su respuesta, no con tu ilusión",
+        "text": "Si quiere lo mismo, genial. Si no, no esperes a que cambie: elegirte también es irte. Tener claridad siempre es mejor que vivir con la duda."
+      }
+    ],
+    "job_id": "3bf4cf933f544d40bf787332078fa4db",
+    "request_id": "04311f4da4904cb4851d382136cf9e57"
   }
 ]
