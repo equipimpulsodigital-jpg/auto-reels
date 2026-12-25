@@ -625,7 +625,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 280,
+        "views": 281,
         "likes": 4,
         "comments": 0,
         "shares": 0,
@@ -688,7 +688,7 @@
         "avg_watch_s": 27.5,
         "finish_pct": 25.0,
         "new_followers": 0,
-        "reach": 2
+        "reach": 3
       }
     }
   },
@@ -744,7 +744,7 @@
         "avg_watch_s": 6.9,
         "finish_pct": 7.7,
         "new_followers": 0,
-        "reach": 233
+        "reach": 238
       }
     }
   },
@@ -804,7 +804,7 @@
         "avg_watch_s": 4.6,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 10
       }
     }
   },
@@ -846,7 +846,27 @@
       }
     ],
     "job_id": "7c551ba78eae41dc99e9bc2957a8196f",
-    "request_id": "afa75fa1268048ed8a4dd1d25e86cf80"
+    "request_id": "afa75fa1268048ed8a4dd1d25e86cf80",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 5.3,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-25",
@@ -887,5 +907,45 @@
     ],
     "job_id": "09c404ffe8354ff8b8f5a8333b959c1d",
     "request_id": "4b27c4d1445d46c6961ab46764909e72"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "2026-12-26T13:30:00+01:00",
+    "topic": "¿Y si tu coche cayera al agua? Lo que pasa segundo a segundo y cómo salir (método de Giesbrecht)",
+    "title": "¿Y si tu coche cayera al agua? Tienes 1 minuto",
+    "kicker": "Segundo a segundo",
+    "subtitle": "Lo que pasa segundo a segundo y el orden exacto para salir vivo",
+    "slides": [
+      {
+        "title": "Segundo 0: el coche flota",
+        "text": "Al caer, el aire de dentro hace que el coche flote. Según el experto Gordon Giesbrecht, suele aguantar entre 30 y 120 segundos. Esa es tu ventana."
+      },
+      {
+        "title": "No llames al 112 todavía",
+        "text": "Es el error más común: gastar el minuto llamando. Primero sal. La llamada, cuando estés fuera del agua."
+      },
+      {
+        "title": "La puerta no se abrirá",
+        "text": "Cuando el agua llega a la mitad de la puerta, empuja con cientos de kilos de fuerza. Abrirla es casi imposible hasta que el coche se llena del todo."
+      },
+      {
+        "title": "Paso 1: cinturón fuera",
+        "text": "Desabróchate en cuanto toques el agua. Sin pánico ni prisas inútiles: cada movimiento debe ir hacia la salida."
+      },
+      {
+        "title": "Paso 2: abre la ventanilla",
+        "text": "Los elevalunas eléctricos suelen funcionar un rato bajo el agua. Bájala ya. Si no va, rompe la lateral con un martillo rompecristales, en una esquina."
+      },
+      {
+        "title": "Ojo: el parabrisas no se rompe",
+        "text": "El parabrisas es laminado y no estalla. Las ventanillas laterales suelen ser templadas y se rompen en trozos pequeños. Apunta siempre al lateral."
+      },
+      {
+        "title": "Paso 3 y 4: niños y fuera",
+        "text": "Saca primero a los niños por la ventana, del mayor al pequeño, y sal tras ellos. Nada hacia la superficie y aléjate. Así lo enseña el método de Giesbrecht."
+      }
+    ],
+    "job_id": "c29cfd33ff604df6a15fd735be8d83b1",
+    "request_id": "b81a25a7fc04424fa8896b7c645275a0"
   }
 ]
