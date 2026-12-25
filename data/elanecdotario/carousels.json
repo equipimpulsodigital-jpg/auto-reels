@@ -339,11 +339,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 224,
+        "views": 225,
         "likes": 5,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.2,
+        "avg_watch_s": 5.0,
         "finish_pct": 2.1,
         "new_followers": 0,
         "reach": 203
@@ -750,7 +750,7 @@
         "avg_watch_s": 1.8,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -806,7 +806,7 @@
         "avg_watch_s": 2.2,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 84
       }
     }
   },
@@ -844,7 +844,27 @@
       }
     ],
     "job_id": "b0040813a9a542ebb50128cdfd3de250",
-    "request_id": "c3a4237e9e70433fb68b0e42a6901661"
+    "request_id": "c3a4237e9e70433fb68b0e42a6901661",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 78,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 36.2,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-25",
@@ -881,5 +901,41 @@
     ],
     "job_id": "3503436046554234a630216f4fdb853b",
     "request_id": "67dafd027eca47beaefe0b868dc8d20b"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "2026-12-26T13:30:00+01:00",
+    "topic": "El evento de Tunguska (Siberia, 30 de junio de 1908) explicado en 6 claves",
+    "title": "Tunguska 1908: la explosión que arrasó Siberia sin cráter",
+    "kicker": "Caso real",
+    "subtitle": "80 millones de árboles derribados y ni una piedra del culpable. Desliza.",
+    "slides": [
+      {
+        "title": "7:14 de la mañana, Siberia",
+        "text": "El 30 de junio de 1908, una bola de fuego cruzó el cielo junto al río Podkamennaya Tunguska. Testigos a cientos de kilómetros la describieron más brillante que el Sol."
+      },
+      {
+        "title": "Una onda que tiró a la gente",
+        "text": "En Vanavara, a unos 65 km, un hombre salió despedido de su porche y sintió un calor como si se le quemara la camisa. Los sismógrafos la registraron lejísimos."
+      },
+      {
+        "title": "Noches blancas en Europa",
+        "text": "Durante días, el cielo nocturno brilló tanto en Europa que en Londres se llegó a leer el periódico a medianoche sin luz artificial."
+      },
+      {
+        "title": "19 años sin que nadie fuera",
+        "text": "La primera expedición no llegó hasta 1927, con Leonid Kulik. Encontró unos 2.000 km² de bosque arrasado: unos 80 millones de árboles tumbados en abanico."
+      },
+      {
+        "title": "El gran enigma: no hay cráter",
+        "text": "En el centro, los árboles seguían en pie, pelados como postes. La explicación aceptada: el objeto estalló en el aire, a varios kilómetros de altura, sin tocar el suelo."
+      },
+      {
+        "title": "Lo que sigue sin resolverse",
+        "text": "¿Asteroide o cometa? No hay un fragmento claro del culpable. En 2007, un equipo italiano propuso que el lago Cheko es un cráter de impacto. Hoy sigue en debate."
+      }
+    ],
+    "job_id": "2d21d8d378ed431b812000e77529a2c9",
+    "request_id": "e8443baec3f24de6936da8b0e405c6b1"
   }
 ]

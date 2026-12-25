@@ -201,27 +201,33 @@
       "instagram": 2,
       "youtube": 119,
       "tiktok": 7
+    },
+    {
+      "date": "2026-12-25",
+      "instagram": 2,
+      "youtube": 120,
+      "tiktok": 7
     }
   ],
   "latest": {
     "instagram": {
       "followers": 2,
-      "reach": 11028,
-      "views": 14252,
-      "impressions": 14252,
-      "profileViews": 189
+      "reach": 11461,
+      "views": 14774,
+      "impressions": 14774,
+      "profileViews": 198
     },
     "youtube": {
-      "followers": 119,
+      "followers": 120,
       "reach": 0,
-      "impressions": 72196,
+      "impressions": 68107,
       "profileViews": 0
     },
     "tiktok": {
       "followers": 7,
-      "reach": 3679,
-      "impressions": 4633,
-      "profileViews": 128
+      "reach": 2750,
+      "impressions": 3840,
+      "profileViews": 131
     }
   }
 }
