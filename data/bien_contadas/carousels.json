@@ -335,7 +335,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.7,
+        "avg_watch_s": 1.0,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -742,7 +742,7 @@
         "avg_watch_s": 11.7,
         "finish_pct": 6.8,
         "new_followers": 0,
-        "reach": 262
+        "reach": 283
       }
     }
   },
@@ -798,7 +798,7 @@
         "avg_watch_s": 3.9,
         "finish_pct": 1.2,
         "new_followers": 0,
-        "reach": 0
+        "reach": 77
       }
     }
   },
@@ -836,7 +836,26 @@
       }
     ],
     "job_id": "5a79f74ce71a436c981504cbae8f23a4",
-    "request_id": "e48e4f596f3a4a19a27b425443aa05a9"
+    "request_id": "e48e4f596f3a4a19a27b425443aa05a9",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-25",
@@ -877,5 +896,45 @@
     ],
     "job_id": "70e14d059fad479c8fde10e91e855433",
     "request_id": "bc8296868eb54000ad8bc314bb288569"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "2026-12-26T13:30:00+01:00",
+    "topic": "El descubrimiento de la cueva de Altamira (1868-1902) y la acusación de fraude a Sautuola",
+    "title": "Altamira: la niña que miró al techo y nadie la creyó",
+    "kicker": "Historia real",
+    "subtitle": "Descubrieron la Capilla Sixtina de la prehistoria y los acusaron de fraude",
+    "slides": [
+      {
+        "title": "1868: un perro y un cazador",
+        "text": "Un cazador de la zona, Modesto Cubillas, encontró la entrada de una cueva en Santillana del Mar (Cantabria) al rescatar a su perro, según la tradición. Entonces nadie le dio importancia."
+      },
+      {
+        "title": "Llega el aficionado Sautuola",
+        "text": "Marcelino Sanz de Sautuola, un erudito santanderino, visitó la cueva en 1875. Vio unas marcas negras en las paredes, pero no le parecieron nada especial."
+      },
+      {
+        "title": "1879: «¡Mira, papá, bueyes!»",
+        "text": "Volvió a excavar con su hija María, de unos 8 años. Mientras él miraba al suelo, ella levantó la vista y vio el techo lleno de bisontes pintados en rojo y negro."
+      },
+      {
+        "title": "Demasiado buenos para ser verdad",
+        "text": "Sautuola publicó el hallazgo en 1880. Los grandes expertos franceses dijeron que era un fraude: unos «salvajes» no podían pintar tan bien. Llegaron a sugerir que lo había pintado un pintor contratado."
+      },
+      {
+        "title": "Muere sin ver justicia",
+        "text": "Sautuola murió en 1888, desacreditado y sin que la ciencia lo reconociera. Las pinturas siguieron ahí, esperando a que alguien las mirara sin prejuicios."
+      },
+      {
+        "title": "1902: «Mea culpa de un escéptico»",
+        "text": "Tras hallarse pinturas parecidas en cuevas francesas, el gran crítico Émile Cartailhac publicó un artículo con ese título pidiendo perdón. Incluso viajó a Altamira y conoció a María."
+      },
+      {
+        "title": "Hoy: patrimonio de la humanidad",
+        "text": "Las pinturas tienen hasta unos 36.000 años y Altamira es Patrimonio Mundial desde 1985. Para protegerla, casi todos visitan una réplica exacta: la Neocueva, abierta en 2001."
+      }
+    ],
+    "job_id": "35b5a6561dae47afb05260663f8ee2ac",
+    "request_id": "434c32c323ad40c7bbb7453c2ec50a19"
   }
 ]
