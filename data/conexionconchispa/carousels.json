@@ -772,7 +772,7 @@
     "request_id": "4c184b5411d84b5588bd3509160e31b2",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -821,7 +821,23 @@
       }
     ],
     "job_id": "a3590ffbfe7e4ca4bcd62b309dfcdc51",
-    "request_id": "51580ea0900a4a219047960a1ef2da84"
+    "request_id": "51580ea0900a4a219047960a1ef2da84",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-26",
@@ -858,5 +874,41 @@
     ],
     "job_id": "3bf4cf933f544d40bf787332078fa4db",
     "request_id": "04311f4da4904cb4851d382136cf9e57"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "2026-12-27T13:30:00+01:00",
+    "topic": "Cómo ligar en Nochevieja: 6 trucos para la fiesta",
+    "title": "Cómo ligar en Nochevieja: 6 trucos que funcionan",
+    "kicker": "Especial Nochevieja",
+    "subtitle": "Del primer brindis a las uvas: lo que tienes que hacer esa noche",
+    "slides": [
+      {
+        "title": "Llega pronto, no a las doce",
+        "text": "Antes de medianoche la gente está tranquila y con ganas de hablar. Si llegas a las 23:50 solo pillas el caos. Llega con tiempo para presentarte."
+      },
+      {
+        "title": "Usa la fiesta como excusa",
+        "text": "Nochevieja te da la frase hecha: «¿Qué propósito tienes para 2027?». Es fácil, nada invasiva y la conversación sale sola."
+      },
+      {
+        "title": "Ofrece ayuda con las uvas",
+        "text": "Alguien sin uvas o sin plato es tu oportunidad. «¿Te pelo unas?» o «Toma, me sobran» rompe el hielo sin parecer ligoteo forzado."
+      },
+      {
+        "title": "Controla las copas",
+        "text": "Una copa relaja, cuatro te hacen repetirte. Alterna con agua: quieres que se acuerde de ti mañana, y tú de su nombre."
+      },
+      {
+        "title": "Respeta el beso de las doce",
+        "text": "Nada de lanzarte en las campanadas porque toca. Si no ha habido química clara antes, un abrazo y un «feliz año» quedan mucho mejor."
+      },
+      {
+        "title": "Pide el contacto antes del after",
+        "text": "Lo mejor: no esperes al final de la noche. Sobre la una di «me ha encantado hablar contigo, ¿me das tu Insta?». Y escribe el día 1 con un plan concreto."
+      }
+    ],
+    "job_id": "3d4a9881c26f497eb449a4667dbb4253",
+    "request_id": "fa27f93dcc554c77a414ef08247b9eaa"
   }
 ]
