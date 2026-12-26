@@ -270,12 +270,12 @@
     "request_id": "72c612a2aa4246d48e52dd00f00ba37a",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 235,
@@ -397,7 +397,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 0.1,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -565,12 +564,12 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 13.6,
-        "finish_pct": 0.0,
+        "avg_watch_s": 30.4,
+        "finish_pct": 50.0,
         "new_followers": 0,
         "reach": 0
       }
@@ -673,12 +672,12 @@
     "request_id": "bbe1a0a521b04d819db64855da9b649a",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 3,
@@ -789,19 +788,19 @@
     "request_id": "238612bce7734025988c10ac3191a585",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
-        "views": 11,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 4.6,
+        "avg_watch_s": 5.1,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 10
@@ -857,12 +856,12 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 1,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.3,
-        "finish_pct": 0.0,
+        "avg_watch_s": 6.1,
+        "finish_pct": 10.0,
         "new_followers": 0,
         "reach": 0
       }
@@ -906,7 +905,27 @@
       }
     ],
     "job_id": "09c404ffe8354ff8b8f5a8333b959c1d",
-    "request_id": "4b27c4d1445d46c6961ab46764909e72"
+    "request_id": "4b27c4d1445d46c6961ab46764909e72",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 81,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 3.8,
+        "finish_pct": 1.2,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-26",
@@ -947,5 +966,45 @@
     ],
     "job_id": "c29cfd33ff604df6a15fd735be8d83b1",
     "request_id": "b81a25a7fc04424fa8896b7c645275a0"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "2026-12-27T13:30:00+01:00",
+    "topic": "¿Y si te perdieras en el desierto? Lo que le pasa a tu cuerpo hora a hora y cómo sobrevivir",
+    "title": "¿Y si te perdieras en el desierto a 45 °C?",
+    "kicker": "Hora a hora",
+    "subtitle": "Lo que le pasa a tu cuerpo y el error que mata a casi todos",
+    "slides": [
+      {
+        "title": "Hora 1: sudas a chorros",
+        "text": "Con 45 °C a pleno sol puedes perder más de 1 litro de sudor por hora. Es tu refrigeración: el sudor se evapora y te enfría, pero se paga en agua."
+      },
+      {
+        "title": "Hora 3: tu cerebro se nubla",
+        "text": "Al perder un 2% de tu peso en agua ya piensas y decides peor. Justo cuando más necesitas orientarte, tu juicio empieza a fallar."
+      },
+      {
+        "title": "Hora 6: la sangre se espesa",
+        "text": "Con menos agua, la sangre circula peor y el corazón se acelera para compensar. Aparecen mareo, calambres y orina muy oscura o ninguna."
+      },
+      {
+        "title": "El límite: golpe de calor",
+        "text": "Si tu temperatura interna pasa de 40 °C, dejas de sudar, deliras y los órganos empiezan a dañarse. Es una emergencia médica que puede matar en horas."
+      },
+      {
+        "title": "Raciona el sudor, no el agua",
+        "text": "Bebe el agua que tengas cuando tengas sed: guardarla no sirve si te deshidratas igual. Lo que debes ahorrar es sudor: no camines, quédate a la sombra y tapado."
+      },
+      {
+        "title": "Muévete solo de noche",
+        "text": "Por la noche la temperatura puede caer más de 20 grados. Andar con fresco gasta mucho menos agua que hacerlo bajo el sol del mediodía."
+      },
+      {
+        "title": "El truco que salva vidas",
+        "text": "Si iba en coche, no lo abandones: un vehículo se ve desde el aire mucho mejor que una persona y te da sombra. Quien se queda, suele ser encontrado antes."
+      }
+    ],
+    "job_id": "bfd7d52764d64500a336cd32a3d411ae",
+    "request_id": "db4d4686497b4ff9822b94ece534a0b7"
   }
 ]
