@@ -833,7 +833,23 @@
       }
     ],
     "job_id": "5f2fa4034def4c19a6ec06c6bad6d6e3",
-    "request_id": "44cb4dddad6745acbb1cf521825aa685"
+    "request_id": "44cb4dddad6745acbb1cf521825aa685",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-26",
@@ -874,5 +890,45 @@
     ],
     "job_id": "c5d9f4b75cb54941a95811770fa6d247",
     "request_id": "f314c40019ce47ad8908ac069947002b"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "2026-12-27T13:30:00+01:00",
+    "topic": "Por qué te comparas con los demás en redes y 6 trucos para dejar de hacerlo",
+    "title": "Por qué te comparas en redes y 6 trucos para parar",
+    "kicker": "Trucos mentales",
+    "subtitle": "Tu cerebro compara tu día entero con los mejores momentos de los demás",
+    "slides": [
+      {
+        "title": "Tu cerebro necesita compararse",
+        "text": "El psicólogo Leon Festinger lo llamó comparación social (1954): nos medimos con otros para saber cómo vamos. El problema es que en redes solo ves lo mejor de cada uno."
+      },
+      {
+        "title": "Recuerda: es un tráiler",
+        "text": "Comparas tu escena sin editar con el tráiler de otro. Cuando veas una foto perfecta, dite: «esto es un momento elegido, no su vida»."
+      },
+      {
+        "title": "Fíjate en cómo te sientes",
+        "text": "Tras 10 minutos de scroll, pregúntate: ¿estoy mejor o peor? Las cuentas que te dejan peor, silénciadas. No tienes que dar explicaciones."
+      },
+      {
+        "title": "Publica en vez de mirar",
+        "text": "Mirar sin participar suele sentar peor que interactuar. Comenta, responde a un amigo, comparte algo tuyo: pasas de espectador a protagonista."
+      },
+      {
+        "title": "Compárate con tu yo de antes",
+        "text": "La única comparación justa es contigo hace un año. Apunta tres cosas en las que has mejorado: verás progreso que el feed te esconde."
+      },
+      {
+        "title": "Convierte envidia en pista",
+        "text": "Si algo te da envidia, te está diciendo qué deseas. Pregúntate qué paso pequeño podrías dar tú esta semana para acercarte a eso."
+      },
+      {
+        "title": "El truco final: agradece algo",
+        "text": "Escribir cada noche tres cosas buenas del día es un ejercicio clásico de la psicología positiva. Entrena a tu cabeza a ver lo que tienes, no lo que te falta."
+      }
+    ],
+    "job_id": "ffe702053e9b483cbe9284d4c468b6bc",
+    "request_id": "39853f3dab1b41fc9b73bca06b23a4c1"
   }
 ]
