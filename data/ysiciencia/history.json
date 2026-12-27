@@ -1167,7 +1167,13 @@
       "view_pct": 75.6,
       "finish_pct": 8.6,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-27"
+    ],
+    "recycled_hooks": [
+      "Ocho minutos: es lo que tardarías en ver morir el Sol."
+    ]
   },
   {
     "date": "2026-11-23",
@@ -12037,5 +12043,21 @@
       "isbn": "9788423433537"
     },
     "number": 172
+  },
+  {
+    "date": "2026-12-27",
+    "format": "y_si_planeta",
+    "topic": "Qué pasaría si el Sol se apagara de golpe: 8 minutos sin enterarte, la Luna que desaparece, las plantas que dejan de crecer, -17 °C en una semana y -73 °C en un año, y el giro de las bacterias de los volcanes submarinos que seguirían vivas bajo el hielo.",
+    "series_title": "¿Y si el Sol se apagara ahora mismo?",
+    "parts": 1,
+    "published_parts": [],
+    "recycled_from": "2026-11-23",
+    "book": {
+      "title": "¿Qué pasaría si...? Respuestas científicas a preguntas absurdas",
+      "author": "Randall Munroe",
+      "pitch": "Las preguntas más locas sobre el universo, respondidas con física de verdad y mucho humor.",
+      "looked_up": true
+    },
+    "number": 173
   }
 ]
