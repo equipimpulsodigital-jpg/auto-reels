@@ -2488,7 +2488,13 @@
       "view_pct": 65.8,
       "finish_pct": 7.0,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-27"
+    ],
+    "recycled_hooks": [
+      "Lo más bonito que verás en el cielo podría congelarte."
+    ]
   },
   {
     "date": "2026-11-27",
@@ -3263,7 +3269,7 @@
             "reach": 215
           },
           "youtube": {
-            "views": 1407,
+            "views": 1408,
             "likes": 26,
             "comments": 1,
             "shares": 0,
@@ -3292,11 +3298,11 @@
       "isbn": "9788418967832"
     },
     "stats": {
-      "views": 1876,
+      "views": 1877,
       "likes": 38,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1407,
+      "youtube_views": 1408,
       "updated": "2026-12-27",
       "avg_watch_s": 18.1,
       "skip_pct": 22.3,
@@ -6297,7 +6303,13 @@
       "view_pct": 56.4,
       "finish_pct": 5.7,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-27"
+    ],
+    "recycled_hooks": [
+      "Son las 9:14. Tu sistema inmunitario se apaga. Entero."
+    ]
   },
   {
     "date": "2026-12-13",
@@ -8194,7 +8206,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.2,
+            "avg_watch_s": 5.0,
             "finish_pct": 9.7,
             "new_followers": 0,
             "reach": 30
@@ -10238,7 +10250,7 @@
             "reach": 1024
           },
           "youtube": {
-            "views": 1104,
+            "views": 1105,
             "likes": 7,
             "comments": 2,
             "shares": 0,
@@ -10265,11 +10277,11 @@
       "isbn": "9788466618106"
     },
     "stats": {
-      "views": 2502,
+      "views": 2503,
       "likes": 18,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 1104,
+      "youtube_views": 1105,
       "updated": "2026-12-27",
       "avg_watch_s": 20.6,
       "skip_pct": 25.4,
@@ -10895,7 +10907,7 @@
             "reach": 1051
           },
           "youtube": {
-            "views": 864,
+            "views": 865,
             "likes": 22,
             "comments": 2,
             "shares": 0,
@@ -10917,11 +10929,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2350,
+      "views": 2351,
       "likes": 50,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 864,
+      "youtube_views": 865,
       "updated": "2026-12-27",
       "avg_watch_s": 19.1,
       "skip_pct": 27.4,
@@ -11365,11 +11377,10 @@
             "request_id": "3166a767ef294c42b587879a34bc75cf",
             "stats": {
               "instagram": {
-                "views": 1,
+                "views": 0,
                 "likes": 0,
-                "comments": 1,
-                "shares": 0,
-                "reach": 0
+                "comments": 0,
+                "shares": 0
               }
             }
           }
@@ -11472,7 +11483,7 @@
             "reach": 130
           },
           "youtube": {
-            "views": 717,
+            "views": 722,
             "likes": 17,
             "comments": 1,
             "shares": 0,
@@ -11498,11 +11509,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1100,
+      "views": 1105,
       "likes": 26,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 717,
+      "youtube_views": 722,
       "updated": "2026-12-27",
       "avg_watch_s": 9.9,
       "skip_pct": 26.7,
@@ -11546,17 +11557,17 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1297,
+            "views": 1301,
             "likes": 13,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 15.4,
             "skip_pct": 26.5,
             "saves": 0,
-            "reach": 1053
+            "reach": 1056
           },
           "youtube": {
-            "views": 1036,
+            "views": 1040,
             "likes": 15,
             "comments": 1,
             "shares": 0,
@@ -11582,11 +11593,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2575,
+      "views": 2583,
       "likes": 31,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1036,
+      "youtube_views": 1040,
       "updated": "2026-12-27",
       "avg_watch_s": 11.9,
       "skip_pct": 26.5,
@@ -11640,7 +11651,7 @@
             "reach": 1131
           },
           "youtube": {
-            "views": 885,
+            "views": 887,
             "likes": 8,
             "comments": 2,
             "shares": 0,
@@ -11666,11 +11677,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2553,
+      "views": 2555,
       "likes": 21,
       "comments": 6,
       "shares": 0,
-      "youtube_views": 885,
+      "youtube_views": 887,
       "updated": "2026-12-27",
       "avg_watch_s": 10.1,
       "skip_pct": 27.5,
@@ -11997,5 +12008,34 @@
     "recycled_from": "2026-11-30",
     "book": null,
     "number": 170
+  },
+  {
+    "date": "2026-12-27",
+    "format": "y_si_planeta",
+    "topic": "Qué pasaría si la Tierra tuviera anillos como Saturno: el arco en el cielo de Madrid, noches que ya no son negras, rocas que caen, la sombra que enfría el invierno y el giro de que pudo tenerlos hace 466 millones de años (Tomkins et al. 2024).",
+    "series_title": "¿Y si la Tierra tuviera anillos como Saturno?",
+    "parts": 1,
+    "published_parts": [],
+    "recycled_from": "2026-11-26",
+    "book": null,
+    "number": 171
+  },
+  {
+    "date": "2026-12-27",
+    "format": "cuenta_atras",
+    "topic": "Qué te pasaría hora a hora si tu sistema inmunitario se apagara entero: bacterias de la boca en la sangre, infección sin fiebre (la fiebre la fabrican las defensas), hongos el día 3, el intestino que te invade el día 7, la varicela que despierta y el giro de David Vetter, el niño de la burbuja (Houston, 1971-1984), al que su madre tocó por primera vez 15 días antes de morir.",
+    "series_title": "¿Y si tu sistema inmunitario se apagara?",
+    "parts": 1,
+    "published_parts": [],
+    "recycled_from": "2026-12-13",
+    "book": {
+      "title": "Inmune",
+      "author": "Philipp Dettmer",
+      "pitch": "El creador de Kurzgesagt explica la guerra secreta que tu cuerpo libra cada segundo.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/14363489-M.jpg",
+      "isbn": "9788423433537"
+    },
+    "number": 172
   }
 ]
