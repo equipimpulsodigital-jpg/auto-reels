@@ -607,12 +607,12 @@
     "request_id": "0ad87c1c56b44ea9ae668fe281f27851",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 2,
@@ -847,11 +847,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 99,
+        "views": 100,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 5.8,
+        "avg_watch_s": 5.7,
         "finish_pct": 2.9,
         "new_followers": 0,
         "reach": 0
@@ -899,20 +899,20 @@
     "request_id": "bc8296868eb54000ad8bc314bb288569",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
-        "views": 90,
-        "likes": 2,
+        "views": 117,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 10.7,
-        "finish_pct": 13.5,
+        "avg_watch_s": 12.0,
+        "finish_pct": 15.3,
         "new_followers": 0,
         "reach": 0
       }
@@ -956,7 +956,27 @@
       }
     ],
     "job_id": "35b5a6561dae47afb05260663f8ee2ac",
-    "request_id": "434c32c323ad40c7bbb7453c2ec50a19"
+    "request_id": "434c32c323ad40c7bbb7453c2ec50a19",
+    "stats": {
+      "instagram": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 37,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 7.7,
+        "finish_pct": 12.8,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-27",
