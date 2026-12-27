@@ -4,6 +4,921 @@
       "series": {
         "topic_candidates": [
           {
+            "topic": "¿Y si desaparecieran todos los hongos?: Navidad sin pan ni cava, sin penicilina, bosques que pasan hambre y el carbón que se formó porque la madera no se pudría",
+            "hook": "Desaparecen todos los hongos. Tu Nochebuena, también.",
+            "why": "Es el mismo esquema que el vídeo de las bacterias, el que más ha funcionado: algo que parece un asco desaparece y resulta ser vital. Encima toca la cena de Navidad de esta semana.",
+            "score": 8
+          },
+          {
+            "topic": "¿Y si nadie necesitara volver a dormir?: 8 horas extra para todos, jefes que las quieren, ciudades 24 horas y los genes DEC2 de quienes duermen 4 horas",
+            "hook": "Esta noche nadie en la Tierra tiene sueño. Ni mañana.",
+            "why": "Es un deseo que tiene todo el mundo y da para discutir sobre trabajo y tiempo libre, pero se parece al vídeo del insomnio que ya está publicado.",
+            "score": 6
+          },
+          {
+            "topic": "¿Y si todos los humanos pudieran regenerar miembros como un ajolote?: dedos que vuelven a crecer, el riesgo de cáncer y las puntas de dedos que regeneran los niños",
+            "hook": "Te cortas un dedo. A las tres semanas ha vuelto a crecer.",
+            "why": "Es una fantasía de superpoder con una imagen corporal potente, pero tiene menos vértigo colectivo.",
+            "score": 6
+          },
+          {
+            "topic": "¿Y si la IA hiciera todos los trabajos mañana?: sueldos, impuestos, el sentido de la vida",
+            "hook": "Lunes, 9:00. Tu jefe ya no te necesita.",
+            "why": "Está en las noticias de la semana, pero los temas de IA han funcionado mal en el canal.",
+            "score": 5
+          },
+          {
+            "topic": "¿Y si toda la humanidad se volviera daltónica?: semáforos, fruta madura, carne podrida y por qué vemos el rojo",
+            "hook": "Mañana el semáforo está en gris. Y no sabes si pasar.",
+            "why": "Es curioso y cotidiano, pero se queda pequeño y no da mucho miedo.",
+            "score": 5
+          }
+        ],
+        "series_title": "¿Y si desaparecieran todos los hongos?",
+        "format": "y_si_humanidad",
+        "year": "hipotético",
+        "place": "España (un piso, una calle, el campo y un bosque)",
+        "topic": "Qué pasaría si desaparecieran todos los hongos del planeta: euforia sin moho ni pie de atleta, pan que no sube, Navidad sin cava ni roscón, adiós a la penicilina, plantas que pasan hambre sin micorrizas, madera que no se pudre y el giro del carbón del Carbonífero (Floudas 2012).",
+        "angle": "Los hongos parecen lo más prescindible del mundo (moho, pie de atleta, caspa) y celebrar que desaparezcan es lo primero que haría cualquiera. Pero sin ellos se acaban el pan, el cava y la penicilina en plena Navidad, los bosques pasan hambre y la madera deja de pudrirse. Y quizá eso ya pasó una vez: así se formó el carbón.",
+        "open_question": "Si lo único que desaparece es el moho y la levadura, ¿de verdad puede ser tan grave?",
+        "payoff": "Solo los hongos saben deshacer bien la madera. Según un estudio de Science (Floudas, 2012), hace unos 300 millones de años aún no había hongos capaces de pudrirla, los troncos se fueron amontonando y hoy los quemamos como carbón.",
+        "beats": [
+          "GANCHO: a las 9:14 desaparecen todos los hongos y la Nochebuena se queda en el aire.",
+          "Minuto 1: euforia. Se acaban el moho y el pie de atleta.",
+          "Hora 2: la masa del pan no sube (RE-GANCHO): la levadura es un hongo. Ni pan, ni roscón, ni cava.",
+          "Día 1: la penicilina también sale de un hongo.",
+          "RE-GANCHO FUERTE: lo peor no está en la mesa, está bajo tierra.",
+          "Semana 2: casi todas las plantas comen gracias a los hongos de sus raíces y bosques y cosechas pasan hambre.",
+          "10 años: la madera muerta casi no se pudre y los bosques se llenan de troncos.",
+          "GIRO FINAL: quizá ya pasó hace 300 millones de años, y esa madera que no se pudrió es hoy el carbón."
+        ],
+        "era": "moderno",
+        "characters": [
+          {
+            "id": "lucia",
+            "name": "Lucía",
+            "voice": "mujer_joven",
+            "look": {
+              "female": true,
+              "age": "joven",
+              "skin": "clara",
+              "hair_color": "castaño",
+              "hair_style": "largo",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "ninguna",
+              "beard_color": null,
+              "outfit": "vestido",
+              "outfit_color": "rojo",
+              "accent_color": "dorado",
+              "pants_color": "negro",
+              "nose": "pequeña",
+              "jaw": "fina",
+              "eyes": "verdes",
+              "glasses": false,
+              "build": "delgado",
+              "height": "normal"
+            }
+          },
+          {
+            "id": "andres",
+            "name": "Andrés",
+            "voice": "hombre_mayor",
+            "look": {
+              "female": false,
+              "age": "mayor",
+              "skin": "media",
+              "hair_color": "canoso",
+              "hair_style": "corto",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "bigotazo",
+              "beard_color": "canoso",
+              "outfit": "jersey",
+              "outfit_color": "verde_oscuro",
+              "accent_color": "dorado",
+              "pants_color": "marron",
+              "nose": "patata",
+              "jaw": "redonda",
+              "eyes": "marrones",
+              "glasses": false,
+              "build": "robusto",
+              "height": "bajo"
+            }
+          },
+          {
+            "id": "elena",
+            "name": "Dra. Elena",
+            "voice": "mujer",
+            "look": {
+              "female": true,
+              "age": "adulto",
+              "skin": "morena",
+              "hair_color": "negro",
+              "hair_style": "moño",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "ninguna",
+              "beard_color": null,
+              "outfit": "camisa",
+              "outfit_color": "blanco",
+              "accent_color": "azul",
+              "pants_color": "azul_marino",
+              "nose": "aguileña",
+              "jaw": "cuadrada",
+              "eyes": "marrones",
+              "glasses": true,
+              "build": "delgado",
+              "height": "alto"
+            }
+          }
+        ],
+        "historical_notes": "Ciencia de base: la levadura de panadería y de cerveza, vino y cava (Saccharomyces cerevisiae) es un hongo. La penicilina la producen hongos Penicillium (Fleming, 1928), y lo mismo pasa con otros fármacos, como la ciclosporina de los trasplantes. Entre el 80 y el 90 % de las plantas terrestres forman micorrizas con hongos que les aportan agua, fósforo y nitrógeno (Smith y Read, Mycorrhizal Symbiosis; Brundrett y Tedersoo 2018, New Phytologist). Los hongos de podredumbre blanca son los principales descomponedores de la lignina. La hipótesis de que el carbón del Carbonífero-Pérmico se acumuló porque aún no habían aparecido hongos capaces de degradar la lignina viene de Floudas et al. 2012 (Science). Nelsen et al. 2016 (PNAS) la discuten y atribuyen el carbón sobre todo al clima y la tectónica, y por eso el guion dice «quizá». Algunas bacterias y termitas descomponen la madera, pero mucho más despacio, y por eso se dice «casi no se pudre». La caspa está ligada en parte al hongo Malassezia. Escenario hipotético.",
+        "parts": [
+          {
+            "part_number": 1,
+            "hook_candidates": [
+              "Desaparecen todos los hongos. Tu Nochebuena, también.",
+              "Sin moho, sin caspa, sin pie de atleta… y sin pan.",
+              "Si mañana desaparecieran los hongos, tu cava de Navidad no existiría.",
+              "Son las 9:14. La masa del pan deja de subir en todo el planeta.",
+              "El carbón que quemamos existe por algo que no estaba: los hongos."
+            ],
+            "hook_title": "¿Y SIN PAN NI CAVA?",
+            "blocks": [
+              {
+                "label": "GANCHO",
+                "speaker": "narrador",
+                "narration": "Sin moho, sin caspa, sin pie de atleta… y sin pan.",
+                "location": "casa",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": "botella",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": "9:14",
+                "emphasis": null,
+                "visual_direction": "Una botella de cava sobre la mesa de Nochebuena, con la ciudad iluminada al fondo, y la cámara que se acerca."
+              },
+              {
+                "label": "EUFORIA",
+                "speaker": "lucia",
+                "narration": "¡Adiós moho, adiós pie de atleta!",
+                "location": "casa",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "andres"
+                ],
+                "gesture": "fist",
+                "emotion": "euforico",
+                "listener_emotion": "contento",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "saltar",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": "MINUTO 1",
+                "emphasis": null,
+                "visual_direction": "Lucía salta de alegría en el salón y su padre se ríe a su lado."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "andres",
+                "narration": "Espera… la masa del pan no sube.",
+                "location": "casa",
+                "framing": "personaje",
+                "cast": [
+                  "andres",
+                  "lucia"
+                ],
+                "gesture": "point",
+                "emotion": "sorprendido",
+                "listener_emotion": "desconfiado",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "manos_cabeza",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": "HORA 2",
+                "emphasis": null,
+                "visual_direction": "Andrés se lleva las manos a la cabeza delante de la masa del pan, que no ha crecido nada."
+              },
+              {
+                "label": "TENSIÓN",
+                "speaker": "narrador",
+                "narration": "La levadura es un hongo: ni pan ni cava.",
+                "location": "calle",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "andres"
+                ],
+                "gesture": "explain",
+                "emotion": "nervioso",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": "multitud",
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": "DÍA 1",
+                "emphasis": "levadura",
+                "visual_direction": "Lucía y Andrés caminan por una calle comercial llena de gente que protesta ante panaderías vacías."
+              },
+              {
+                "label": "ESCALADA",
+                "speaker": "lucia",
+                "narration": "¡Y la penicilina sale de un hongo!",
+                "location": "calle",
+                "framing": "personaje",
+                "cast": [
+                  "lucia",
+                  "andres"
+                ],
+                "gesture": "explain",
+                "emotion": "asustado",
+                "listener_emotion": "horrorizado",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "al_telefono",
+                "held_prop": "movil",
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Lucía, pálida, lo lee en el móvil mientras su padre la mira horrorizado."
+              },
+              {
+                "label": "GIRO",
+                "speaker": "narrador",
+                "narration": "Pero lo peor está bajo tierra.",
+                "location": "bosque",
+                "framing": "general",
+                "cast": [
+                  "elena"
+                ],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "neutral",
+                "mood": "atardecer",
+                "event": "niebla",
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": "tierra",
+                "visual_direction": "La científica avanza entre árboles al atardecer mientras la niebla cubre las raíces."
+              },
+              {
+                "label": "LA CIENTÍFICA",
+                "speaker": "elena",
+                "narration": "Casi todas las plantas comen gracias a ellos.",
+                "location": "bosque",
+                "framing": "personaje",
+                "cast": [
+                  "elena",
+                  "lucia"
+                ],
+                "gesture": "point",
+                "emotion": "serio",
+                "listener_emotion": "sorprendido",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "agachado",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": "SEMANA 2",
+                "emphasis": null,
+                "visual_direction": "Elena, agachada, señala las raíces de un árbol y Lucía la escucha boquiabierta."
+              },
+              {
+                "label": "CONSECUENCIA",
+                "speaker": "narrador",
+                "narration": "Bosques y cosechas pasan hambre.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "andres"
+                ],
+                "gesture": "explain",
+                "emotion": "triste",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": "tractor",
+                "prop": null,
+                "walk": false,
+                "action": "manos_cabeza",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": "MES 3",
+                "emphasis": null,
+                "visual_direction": "Andrés se desespera en un campo de olivos amarillentos mientras un tractor pasa sin nada que cosechar."
+              },
+              {
+                "label": "DETALLE RARO",
+                "speaker": "narrador",
+                "narration": "La madera muerta casi no se pudre.",
+                "location": "bosque",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "elena"
+                ],
+                "gesture": "explain",
+                "emotion": "horrorizado",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": "fuego",
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "shake",
+                "sfx": [],
+                "on_screen": "10 AÑOS",
+                "emphasis": "madera",
+                "visual_direction": "Un bosque de noche lleno de troncos caídos y amontonados que empiezan a arder, con Lucía y Elena mirando aterradas."
+              },
+              {
+                "label": "PAYOFF",
+                "speaker": "narrador",
+                "narration": "Quizá ya pasó, hace 300 millones de años.",
+                "location": "bosque",
+                "framing": "general",
+                "cast": [
+                  "elena"
+                ],
+                "gesture": "explain",
+                "emotion": "pensativo",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": "relampago",
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": null,
+                "emphasis": "300",
+                "visual_direction": "Un relámpago ilumina un bosque prehistórico de troncos gigantes y Elena lo mira pensativa."
+              },
+              {
+                "label": "FINAL",
+                "speaker": "narrador",
+                "narration": "Los troncos se apilaron… y hoy son carbón.",
+                "location": "bosque",
+                "framing": "dos",
+                "cast": [
+                  "lucia",
+                  "elena"
+                ],
+                "gesture": "explain",
+                "emotion": "sorprendido",
+                "listener_emotion": "decidido",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sostener",
+                "held_prop": "lupa",
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": "carbón",
+                "visual_direction": "Lucía examina con una lupa una veta negra en la roca y se queda boquiabierta mientras Elena asiente."
+              }
+            ],
+            "cliffhanger": "Cierre: los hongos son los únicos que deshacen bien la madera, y quizá el carbón que quemamos es la madera que se acumuló cuando todavía no existían. Se termina con la pregunta de si echarías más de menos el pan o la cerveza.",
+            "caption": "El moho, la caspa y el pie de atleta… y también tu pan, tu cava y tu roscón de Reyes.\nSin hongos, las plantas no comen bien y la madera casi no se pudre.\nEscenario hipotético explicado con ciencia.\n¿Qué echarías más de menos: el pan o la cerveza?",
+            "comment_question": "¿Qué perderías antes: pan o cerveza?",
+            "first_comment": "Dato extra: el ser vivo más grande conocido es un hongo. En Oregón, un Armillaria se extiende bajo tierra por casi 10 km² y podría tener miles de años. ¿Qué perderías antes: pan o cerveza?",
+            "hashtags": [
+              "ciencia",
+              "curiosidades",
+              "hongos",
+              "naturaleza",
+              "navidad"
+            ],
+            "youtube_title": "¿Y si desaparecieran todos los hongos? Navidad sin pan ni cava",
+            "youtube_description": "¿Qué pasaría si mañana desaparecieran todos los hongos del planeta? Sin moho ni pie de atleta… pero tampoco pan, cava, cerveza ni penicilina.\nEscenario hipotético explicado con ciencia.\nHora a hora: la levadura que deja de hacer subir la masa, una Nochebuena sin brindis y por qué el verdadero problema está bajo tierra, en las raíces de casi todas las plantas. El final conecta con algo que quizá ya ocurrió hace 300 millones de años.\nFuentes: Floudas et al. 2012, Science (evolución de los hongos de podredumbre blanca y el carbón); Brundrett y Tedersoo 2018, New Phytologist (micorrizas); Merlin Sheldrake, La red oculta de la vida."
+          }
+        ],
+        "book": {
+          "title": "La red oculta de la vida",
+          "author": "Merlin Sheldrake",
+          "pitch": "El biólogo que demuestra que los hongos sostienen bosques, comidas y hasta nuestra mente."
+        }
+      },
+      "part": 0,
+      "recycle": true
+    },
+    {
+      "series": {
+        "topic_candidates": [
+          {
+            "topic": "Qué te pasaría segundo a segundo si te cayera un rayo: 30.000 °C, el corazón que se para y vuelve solo, la respiración que no vuelve y el triaje al revés",
+            "hook": "Se te eriza el pelo. Mala señal.",
+            "why": "Es personal y le puede pasar a cualquiera en el monte o la playa; desmonta mitos (no está cargado, 9 de cada 10 sobreviven) y da un consejo que salva vidas",
+            "score": 8
+          },
+          {
+            "topic": "Qué te pasaría minuto a minuto si te sepultara una avalancha: el hormigón de nieve, la bolsa de aire y los 15 minutos de oro",
+            "hook": "La nieve se para y se vuelve hormigón a tu alrededor.",
+            "why": "Supervivencia en primera persona, muy visual, temporada de esquí en camino",
+            "score": 7
+          },
+          {
+            "topic": "¿Y si una IA superinteligente tomara el control mañana?",
+            "hook": "A las 9:00 tu banco ya no responde a humanos.",
+            "why": "Tema caliente en noticias, pero muy especulativo y los temas tecnológicos colectivos rinden peor en el canal",
+            "score": 6
+          },
+          {
+            "topic": "Qué te pasaría si te quedaras ciego de golpe mientras conduces",
+            "hook": "Vas a 120 y todo se vuelve negro.",
+            "why": "Miedo primario, cercanía, pero difícil sostener la cronología con ciencia sólida",
+            "score": 6
+          },
+          {
+            "topic": "Qué pasaría si un apagón total dejara España a oscuras una semana",
+            "hook": "Tu nevera lleva 6 horas callada.",
+            "why": "Cercano tras el apagón de 2025, pero se parece a internet y Carrington, ya publicados",
+            "score": 5
+          }
+        ],
+        "series_title": "¿Y si te cayera un rayo?",
+        "format": "cuenta_atras",
+        "year": "hipotético",
+        "place": "Un monte de España en plena tormenta",
+        "topic": "Qué te pasaría segundo a segundo si te cayera un rayo: pelo erizado, 30.000 °C, corazón que se para y vuelve solo, respiración que no vuelve, figuras de Lichtenberg, parálisis temporal y el giro del triaje inverso (9 de cada 10 sobreviven).",
+        "angle": "Te cae un rayo más caliente que el Sol y lo más probable es que sobrevivas... pero solo si quien está a tu lado se atreve a tocarte, y lo que te mata no es la quemadura sino que dejas de respirar.",
+        "open_question": "¿Se puede sobrevivir a un rayo y qué tiene que hacer quien está a tu lado?",
+        "payoff": "Alrededor del 90 % sobrevive; el corazón suele volver solo pero la respiración no, por eso en un accidente por rayo se atiende primero al que parece muerto (triaje inverso) y se le puede tocar sin peligro.",
+        "beats": [
+          "Segundo 0: a Lucía se le eriza el pelo en el monte: aviso de rayo inminente.",
+          "El rayo de 30.000 °C la atraviesa y cae.",
+          "Segundo 1: el corazón se para y las zapatillas salen volando.",
+          "Su amigo Dani duda: ¿si la toca se electrocuta? (re-gancho)",
+          "No: el cuerpo no queda cargado. Minuto 1: el corazón arranca solo.",
+          "Re-gancho: pero no respira; Dani le hace la reanimación.",
+          "Hora 1: aparece un helecho rojo en la piel y no siente las piernas.",
+          "Día 1: vuelve a andar; 9 de cada 10 sobreviven.",
+          "Giro: tras un rayo se salva primero al que parece muerto."
+        ],
+        "era": "moderno",
+        "characters": [
+          {
+            "id": "lucia",
+            "name": "Lucía",
+            "voice": "mujer_joven",
+            "look": {
+              "female": true,
+              "age": "joven",
+              "skin": "clara",
+              "hair_color": "pelirrojo",
+              "hair_style": "largo",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "ninguna",
+              "beard_color": null,
+              "outfit": "jersey",
+              "outfit_color": "mostaza",
+              "accent_color": "rojo",
+              "pants_color": "azul_marino",
+              "nose": "pequeña",
+              "jaw": "fina",
+              "eyes": "verdes",
+              "glasses": false,
+              "build": "delgado",
+              "height": "normal"
+            }
+          },
+          {
+            "id": "dani",
+            "name": "Dani",
+            "voice": "hombre_joven",
+            "look": {
+              "female": false,
+              "age": "joven",
+              "skin": "morena",
+              "hair_color": "negro",
+              "hair_style": "rapado",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "barba_corta",
+              "beard_color": "negro",
+              "outfit": "camisa",
+              "outfit_color": "verde_oscuro",
+              "accent_color": "blanco",
+              "pants_color": "caqui",
+              "nose": "patata",
+              "jaw": "cuadrada",
+              "eyes": "marrones",
+              "glasses": false,
+              "build": "robusto",
+              "height": "alto"
+            }
+          }
+        ],
+        "historical_notes": "Un rayo alcanza unos 30.000 °C (unas cinco veces la superficie del Sol, NOAA/NWS) y dura microsegundos. Alrededor del 90 % de las personas alcanzadas sobrevive (CDC, NWS); la corriente suele recorrer la superficie del cuerpo (flashover), y el vapor puede arrancar ropa y calzado. La muerte suele deberse a parada cardiaca y respiratoria: el corazón, por su automatismo, puede reiniciarse solo, pero la parada respiratoria persiste y provoca una segunda parada por falta de oxígeno; de ahí el «triaje inverso» en accidentes múltiples por rayo (guías de la Wilderness Medical Society y ERC): atender primero a quien no respira. Las víctimas no quedan cargadas y se pueden tocar. Las figuras de Lichtenberg (marcas en forma de helecho) aparecen en la primera hora y desaparecen en horas o días. La queraunoparálisis (parálisis transitoria, sobre todo de piernas) suele resolverse en horas. El pelo erizado es señal de carga eléctrica inminente. Las cifras son aproximadas; las secuelas a largo plazo (memoria, dolor) varían.",
+        "parts": [
+          {
+            "part_number": 1,
+            "hook_candidates": [
+              "Un rayo cinco veces más caliente que el Sol... y lo normal es sobrevivir.",
+              "Si te cae un rayo en el monte, tu amigo tiene cuatro minutos.",
+              "Se te eriza el pelo. Mala señal.",
+              "El trueno aún no ha sonado y tú ya estás en el suelo.",
+              "Lo que te salva de un rayo es algo que casi nadie se atreve a hacer."
+            ],
+            "hook_title": "¿SOBREVIVIRÍAS?",
+            "blocks": [
+              {
+                "label": "GANCHO",
+                "speaker": "narrador",
+                "narration": "Un rayo cinco veces más caliente que el Sol... y lo normal es sobrevivir.",
+                "location": "campo",
+                "framing": "personaje",
+                "cast": [
+                  "lucia"
+                ],
+                "gesture": "idle",
+                "emotion": "asustado",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": "SEGUNDO 0",
+                "emphasis": null,
+                "visual_direction": "Primer plano de Lucía en el monte bajo la tormenta, con el pelo de punta y cara de miedo."
+              },
+              {
+                "label": "IMPACTO",
+                "speaker": "narrador",
+                "narration": "Un rayo de 30.000 grados te atraviesa.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "horrorizado",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": "relampago",
+                "prop": null,
+                "walk": false,
+                "action": "caer",
+                "held_prop": null,
+                "camera": "shake",
+                "sfx": [
+                  "boom"
+                ],
+                "on_screen": null,
+                "emphasis": "30.000",
+                "visual_direction": "Un rayo gigante ilumina el campo y Lucía cae de espaldas mientras Dani mira detrás."
+              },
+              {
+                "label": "SEGUNDO 1",
+                "speaker": "narrador",
+                "narration": "Tu corazón se para. Las zapatillas salen volando.",
+                "location": "campo",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": "corazon",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": "SEGUNDO 1",
+                "emphasis": "para",
+                "visual_direction": "Primer plano de un corazón que deja de latir, con la tormenta desenfocada detrás."
+              },
+              {
+                "label": "TENSIÓN",
+                "speaker": "dani",
+                "narration": "¡Lucía! ¡Despierta, por favor!",
+                "location": "campo",
+                "framing": "personaje",
+                "cast": [
+                  "dani"
+                ],
+                "gesture": "wave",
+                "emotion": "horrorizado",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Dani grita bajo la lluvia, horrorizado, mirando al suelo."
+              },
+              {
+                "label": "DUDA",
+                "speaker": "dani",
+                "narration": "¿Y si me electrocuta?",
+                "location": "campo",
+                "framing": "personaje",
+                "cast": [
+                  "dani"
+                ],
+                "gesture": "idle",
+                "emotion": "nervioso",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "manos_cabeza",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Dani se lleva las manos a la cabeza, sudando, sin atreverse a tocarla."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "narrador",
+                "narration": "No. Su cuerpo no está cargado.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "explain",
+                "emotion": "decidido",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "agachado",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": null,
+                "emphasis": "cargado",
+                "visual_direction": "Dani se agacha junto a Lucía, tendida en el camino de tierra, y le toca el pecho."
+              },
+              {
+                "label": "MINUTO 1",
+                "speaker": "narrador",
+                "narration": "Minuto 1: el corazón arranca solo.",
+                "location": "campo",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": "corazon",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": "MINUTO 1",
+                "emphasis": null,
+                "visual_direction": "El corazón vuelve a latir con fuerza en primer plano."
+              },
+              {
+                "label": "GIRO",
+                "speaker": "narrador",
+                "narration": "Pero ya no respira.",
+                "location": "campo",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": "cerebro",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": "respira",
+                "visual_direction": "Un cerebro con las chispas apagándose: el centro de la respiración se ha quedado en silencio."
+              },
+              {
+                "label": "RESCATE",
+                "speaker": "dani",
+                "narration": "¡Vamos, Lucía! ¡Respira! ¡Respira!",
+                "location": "campo",
+                "framing": "dos",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "fist",
+                "emotion": "decidido",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "agachado",
+                "held_prop": null,
+                "camera": "shake",
+                "sfx": [],
+                "on_screen": "MINUTO 4",
+                "emphasis": null,
+                "visual_direction": "Dani, agachado, le hace la reanimación a Lucía bajo la lluvia."
+              },
+              {
+                "label": "HORA 1",
+                "speaker": "narrador",
+                "narration": "Hora 1: le sale un helecho rojo.",
+                "location": "hospital",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "sorprendido",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sentado",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": "HORA 1",
+                "emphasis": null,
+                "visual_direction": "Lucía, sentada en la cama del hospital, mira asombrada las marcas rojas en forma de helecho de su brazo."
+              },
+              {
+                "label": "PARÁLISIS",
+                "speaker": "lucia",
+                "narration": "¡No siento las piernas!",
+                "location": "hospital",
+                "framing": "personaje",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "idle",
+                "emotion": "asustado",
+                "listener_emotion": "horrorizado",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "manos_cabeza",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Lucía, aterrada, se lleva las manos a la cabeza mientras Dani la escucha de espaldas."
+              },
+              {
+                "label": "DÍA 1",
+                "speaker": "narrador",
+                "narration": "Día 1: anda. Sobreviven nueve de cada diez.",
+                "location": "hospital",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "aliviado",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": "9 DE CADA 10",
+                "emphasis": "nueve",
+                "visual_direction": "Lucía vuelve a caminar por la habitación con Dani a su lado, aliviados."
+              },
+              {
+                "label": "FINAL",
+                "speaker": "narrador",
+                "narration": "Tras un rayo, salva primero al que parece muerto.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "explain",
+                "emotion": "aliviado",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": "relampago",
+                "prop": null,
+                "walk": false,
+                "action": "abrazar",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": "muerto",
+                "visual_direction": "De vuelta al monte bajo otro relámpago, Dani abraza a Lucía mientras la cámara se aleja."
+              }
+            ],
+            "cliffhanger": "Cierre: el 90 % sobrevive porque el corazón vuelve solo pero la respiración no; por eso tras un rayo se atiende primero al que parece muerto, y se le puede tocar.",
+            "caption": "Es cinco veces más caliente que el Sol… y aun así casi todos salen vivos.\nEl corazón se para, las zapatillas salen volando y el que está a tu lado tiene minutos para salvarte.\nEscenario hipotético explicado con ciencia.\n¿La habrías tocado? Sí o no",
+            "comment_question": "¿La habrías tocado? Sí o no",
+            "first_comment": "Roy Sullivan, guarda forestal de EE. UU., recibió siete rayos entre 1942 y 1977 y sobrevivió a todos. Le quemaron el pelo, las cejas y hasta las uñas. ¿La habrías tocado? Sí o no",
+            "hashtags": [
+              "ciencia",
+              "ysi",
+              "rayos",
+              "tormenta",
+              "primerosauxilios"
+            ],
+            "youtube_title": "Qué te pasa segundo a segundo si te cae un rayo",
+            "youtube_description": "Qué le pasa a tu cuerpo si te cae un rayo: 30.000 grados, el corazón que se para y el detalle que decide si vives.\nSegundo a segundo, desde el pelo erizado hasta el día después, con lo que de verdad hay que hacer si le pasa a alguien a tu lado.\nEscenario hipotético explicado con ciencia.\nFuentes: National Weather Service (NOAA), Lightning Safety; CDC, Lightning Safety; Wilderness Medical Society, guías de prevención y tratamiento de lesiones por rayo."
+          }
+        ],
+        "book": null
+      },
+      "part": 0,
+      "recycle": true
+    },
+    {
+      "series": {
+        "topic_candidates": [
+          {
             "topic": "Caes al mar de noche en agua a 15 °C: minuto a minuto, y el giro de que tu instinto de nadar es lo que te mata.",
             "hook": "Caes al mar de noche. Tu instinto quiere matarte.",
             "why": "Le puede pasar a cualquiera, toca el miedo a ahogarse, es tu cuerpo (como el dolor o el ayuno, lo que mejor funciona) y deja un consejo que salva vidas y se discute: ¿nadar o flotar?",
