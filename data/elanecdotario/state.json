@@ -1,12 +1,475 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "series": {
+        "topic_candidates": [
+          {
+            "topic": "La historia real de «Las brujas de Salem»: Giles Corey, de unos 80 años, aplastado con piedras por negarse a declarar, y la última condenada, que no fue exonerada hasta 2022 gracias a unos alumnos de instituto",
+            "hook": "Le apilan piedras sobre el pecho… y él pide más.",
+            "why": "Salem lo conoce todo el mundo; un anciano que prefiere morir antes que hablar emociona y divide, y el final de 2022 es una sorpresa de verdad",
+            "score": 8
+          },
+          {
+            "topic": "«El ente» (1982): Doris Bither asegura que un espíritu invisible la ataca en su casa de Culver City y unos parapsicólogos fotografían luces",
+            "hook": "Decía que algo invisible la atacaba cada noche… y sus hijos lo vieron.",
+            "why": "Paranormal con película, pero el caso es poco conocido en España y el tema es delicado",
+            "score": 6
+          },
+          {
+            "topic": "«Nosferatu»: la viuda de Bram Stoker ganó el juicio y un tribunal mandó quemar todas las copias de la película en 1925",
+            "hook": "Un juez ordenó quemar todas las copias de Nosferatu.",
+            "why": "Hay remake reciente y es una película que no debería existir, pero no tiene crimen ni misterio de verdad",
+            "score": 6
+          },
+          {
+            "topic": "Expediente Warren: la sesión de espiritismo en casa de los Perron en la que, según la familia, Carolyn habló en otra lengua y su marido echó a los Warren",
+            "hook": "El padre echó a los Warren de casa a gritos esa misma noche.",
+            "why": "La película es muy conocida, pero solo hay el relato de la familia y el caso ya se ha tocado",
+            "score": 6
+          },
+          {
+            "topic": "Elizabeth Holmes y Theranos: el análisis con una gota de sangre que nunca funcionó",
+            "hook": "Una gota de sangre que valía nueve mil millones… y estaba vacía.",
+            "why": "Está en tendencias, pero no encaja con misterio ni paranormal y la protagonista está viva",
+            "score": 4
+          }
+        ],
+        "series_title": "La historia real de Las brujas de Salem",
+        "format": "caso_famoso",
+        "year": "1692",
+        "place": "Salem, Massachusetts (EE. UU.)",
+        "topic": "Juicios de Salem (1692): Giles Corey aplastado con piedras por negarse a declarar, Martha Corey ahorcada y la exoneración de Elizabeth Johnson Jr. en 2022 gracias a una clase de instituto; historia real de «Las brujas de Salem»",
+        "angle": "Un anciano prefiere que lo aplasten con piedras antes que contestar a un tribunal de brujas, y lo que la película no cuenta es que una condenada de Salem siguió sin ser exonerada hasta 2022, cuando lo consiguió una clase de instituto.",
+        "open_question": "¿Por qué un hombre de 80 años se deja aplastar en vez de decir una sola palabra, y cómo terminó de verdad Salem?",
+        "payoff": "Elizabeth Johnson Jr., condenada a muerte en 1693 y luego indultada, fue la última acusada de Salem sin exonerar hasta julio de 2022, 329 años después, gracias a una clase de alumnos de 13-14 años de North Andover.",
+        "beats": [
+          "GANCHO: piedras sobre el pecho de un anciano que, en vez de suplicar, pide más peso",
+          "El tribunal le exige declararse culpable o inocente y él se niega",
+          "Contexto: Salem, 1692, Giles Corey tiene unos 80 años",
+          "Sin declaración no puede haber juicio, así que aprietan más (RE-GANCHO: ¿aguantará?)",
+          "Dos días después muere bajo las piedras, el 19 de septiembre",
+          "Tres días después ahorcan a su mujer, Martha, que proclama su fe",
+          "RE-GANCHO: lo que la película no cuenta",
+          "Una condenada de Salem nunca fue exonerada… hasta 2022, gracias a unos alumnos de instituto",
+          "Cierre: ¿tú habrías callado como Giles?"
+        ],
+        "era": "1700",
+        "characters": [
+          {
+            "id": "giles",
+            "name": "Giles Corey",
+            "voice": "hombre_mayor",
+            "look": {
+              "female": false,
+              "age": "mayor",
+              "skin": "clara",
+              "hair_color": "blanco",
+              "hair_style": "largo",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "barba",
+              "beard_color": "blanco",
+              "outfit": "campesino",
+              "outfit_color": "marron",
+              "accent_color": "beige",
+              "pants_color": "marron",
+              "nose": "patata",
+              "jaw": "cuadrada",
+              "eyes": "azules",
+              "glasses": false,
+              "build": "robusto",
+              "height": "normal"
+            }
+          },
+          {
+            "id": "sheriff",
+            "name": "El sheriff",
+            "voice": "hombre_joven",
+            "look": {
+              "female": false,
+              "age": "joven",
+              "skin": "clara",
+              "hair_color": "negro",
+              "hair_style": "largo",
+              "hat": "sombrero",
+              "hat_color": "negro",
+              "beard": "perilla",
+              "beard_color": "negro",
+              "outfit": "levita",
+              "outfit_color": "negro",
+              "accent_color": "blanco",
+              "pants_color": "negro",
+              "nose": "aguileña",
+              "jaw": "fina",
+              "eyes": "negros",
+              "glasses": false,
+              "build": "delgado",
+              "height": "alto"
+            }
+          },
+          {
+            "id": "martha",
+            "name": "Martha Corey",
+            "voice": "mujer",
+            "look": {
+              "female": true,
+              "age": "adulto",
+              "skin": "clara",
+              "hair_color": "canoso",
+              "hair_style": "moño",
+              "hat": "pañuelo",
+              "hat_color": "blanco",
+              "beard": "ninguna",
+              "beard_color": null,
+              "outfit": "vestido",
+              "outfit_color": "gris",
+              "accent_color": "blanco",
+              "pants_color": "gris",
+              "nose": "pequeña",
+              "jaw": "fina",
+              "eyes": "verdes",
+              "glasses": false,
+              "build": "delgado",
+              "height": "bajo"
+            }
+          }
+        ],
+        "historical_notes": "Documentado: Giles Corey, de unos 80-81 años, acusado de brujería en 1692, se negó a declararse culpable o inocente y lo sometieron a la «peine forte et dure» (le pusieron piedras encima) hasta que murió el 19 de septiembre de 1692, tras unos dos días. La frase «más peso» viene de la tradición recogida por Robert Calef (1700), así que se presenta como lo que se cuenta, sin afirmarla como cita textual. Que callara para proteger sus tierras y que pasaran a sus herederos es una explicación muy repetida, pero discutida. Martha Corey fue ahorcada el 22 de septiembre de 1692; en los documentos aparece diciendo que era «una mujer del Evangelio» («a gospel woman»). En total ejecutaron a 20 personas (19 ahorcadas más Corey). Elizabeth Johnson Jr. fue condenada a muerte en 1693, el gobernador Phips la indultó y no entró en las exoneraciones posteriores; el parlamento de Massachusetts la exoneró en julio de 2022 a propuesta de los alumnos de 8.º curso de Carrie LaPierre, de la North Andover Middle School. La película «Las brujas de Salem» (1996) adapta la obra de Arthur Miller.",
+        "parts": [
+          {
+            "part_number": 1,
+            "hook_candidates": [
+              "Le apilan piedras sobre el pecho… y él pide más.",
+              "Lo aplastaron con piedras por no decir una sola palabra.",
+              "Si te acusaban de brujería en Salem, callar te costaba la vida.",
+              "Veinte muertos en Salem. Y una condenada esperó 329 años.",
+              "Lo que la película de Salem nunca te contó sobre el anciano."
+            ],
+            "hook_title": "¿POR QUÉ NO HABLÓ?",
+            "blocks": [
+              {
+                "label": "GANCHO",
+                "speaker": "narrador",
+                "narration": "Le apilan piedras sobre el pecho… y él pide más.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "giles",
+                  "sheriff"
+                ],
+                "gesture": "explain",
+                "emotion": "decidido",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "caer",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": "más",
+                "visual_direction": "Giles, tumbado en el campo de noche, aguanta las piedras mientras el sheriff lo mira de pie."
+              },
+              {
+                "label": "TENSIÓN",
+                "speaker": "sheriff",
+                "narration": "¡Culpable o inocente! ¡Responde, viejo!",
+                "location": "tribunal",
+                "framing": "personaje",
+                "cast": [
+                  "sheriff",
+                  "giles"
+                ],
+                "gesture": "point",
+                "emotion": "furioso",
+                "listener_emotion": "decidido",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "shake",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "El sheriff, rojo de ira, señala a Giles en el banquillo."
+              },
+              {
+                "label": "TENSIÓN",
+                "speaker": "giles",
+                "narration": "No responderé a este tribunal.",
+                "location": "tribunal",
+                "framing": "personaje",
+                "cast": [
+                  "giles",
+                  "sheriff"
+                ],
+                "gesture": "idle",
+                "emotion": "decidido",
+                "listener_emotion": "sorprendido",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "brazos_cruzados",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Giles se cruza de brazos y mira al tribunal sin pestañear."
+              },
+              {
+                "label": "CONTEXTO",
+                "speaker": "narrador",
+                "narration": "Salem, 1692. Giles Corey tiene ochenta años.",
+                "location": "pueblo",
+                "framing": "general",
+                "cast": [
+                  "giles",
+                  "martha"
+                ],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "neutral",
+                "mood": "atardecer",
+                "event": null,
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": "SALEM, 1692",
+                "emphasis": null,
+                "visual_direction": "Giles y su mujer cruzan la plaza del pueblo puritano al atardecer."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "narrador",
+                "narration": "Sin respuesta no hay juicio. Aprietan más.",
+                "location": "campo",
+                "framing": "dos",
+                "cast": [
+                  "sheriff",
+                  "giles"
+                ],
+                "gesture": "explain",
+                "emotion": "enfadado",
+                "listener_emotion": "asustado",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "empujar",
+                "held_prop": null,
+                "camera": "shake",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": "Aprietan",
+                "visual_direction": "El sheriff empuja y aprieta sobre Giles, que aguanta el peso."
+              },
+              {
+                "label": "MUERTE",
+                "speaker": "narrador",
+                "narration": "Dos días después, muere bajo las piedras.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "giles"
+                ],
+                "gesture": "explain",
+                "emotion": "triste",
+                "listener_emotion": "neutral",
+                "mood": "tormenta",
+                "event": "relampago",
+                "prop": null,
+                "walk": false,
+                "action": "caer",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": "19 SEPT. 1692",
+                "emphasis": "piedras",
+                "visual_direction": "Bajo la tormenta, Giles se queda inmóvil en el suelo mientras un rayo ilumina el campo."
+              },
+              {
+                "label": "ESCALADA",
+                "speaker": "narrador",
+                "narration": "Tres días después, ahorcan a su mujer.",
+                "location": "campo",
+                "framing": "general",
+                "cast": [
+                  "martha",
+                  "sheriff"
+                ],
+                "gesture": "explain",
+                "emotion": "triste",
+                "listener_emotion": "neutral",
+                "mood": "atardecer",
+                "event": "multitud",
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": "ahorcan",
+                "visual_direction": "El sheriff se lleva a Martha colina arriba ante la multitud del pueblo."
+              },
+              {
+                "label": "ESCALADA",
+                "speaker": "martha",
+                "narration": "¡Soy una mujer del Evangelio!",
+                "location": "campo",
+                "framing": "personaje",
+                "cast": [
+                  "martha",
+                  "sheriff"
+                ],
+                "gesture": "chest",
+                "emotion": "llorando",
+                "listener_emotion": "desconfiado",
+                "mood": "atardecer",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sostener",
+                "held_prop": "libro",
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Martha, llorando, aprieta la Biblia contra el pecho delante del sheriff."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "narrador",
+                "narration": "Pero la película no cuenta esto.",
+                "location": "despacho",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": "camara",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Una cámara antigua dispara el flash en la oscuridad."
+              },
+              {
+                "label": "GIRO",
+                "speaker": "narrador",
+                "narration": "Una condenada de Salem nunca fue perdonada…",
+                "location": "tribunal",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": null,
+                "prop": "documento",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": "nunca",
+                "visual_direction": "Primer plano de la sentencia de muerte, amarillenta, sobre la mesa del tribunal."
+              },
+              {
+                "label": "PAYOFF",
+                "speaker": "narrador",
+                "narration": "…hasta 2022. Gracias a unos alumnos de instituto.",
+                "location": "aula",
+                "framing": "general",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": "multitud",
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": "329 AÑOS DESPUÉS",
+                "emphasis": null,
+                "visual_direction": "Un aula llena de alumnos que celebran con los brazos en alto."
+              },
+              {
+                "label": "CIERRE",
+                "speaker": "narrador",
+                "narration": "¿Tú habrías callado como Giles?",
+                "location": "cementerio",
+                "framing": "general",
+                "cast": [
+                  "giles",
+                  "martha"
+                ],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": "niebla",
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Giles y Martha, quietos entre las lápidas mientras avanza la niebla."
+              }
+            ],
+            "cliffhanger": "Cierre: el anciano muere sin hablar, ahorcan a su mujer y una condenada de Salem no es exonerada hasta 2022 gracias a unos alumnos de instituto. Pregunta final: ¿tú habrías callado?",
+            "caption": "El anciano de Salem que prefirió morir aplastado antes que decir una palabra.\nGiles Corey tenía unos 80 años. Su mujer, Martha, fue ahorcada tres días después.\nY la historia de las brujas de Salem no terminó hasta 2022.\n¿Callar o confesar? Comenta 1 o 2",
+            "comment_question": "¿Callar o confesar? Comenta 1 o 2",
+            "first_comment": "Callando, Giles Corey evitó el juicio. Se cuenta que lo hizo para que no le quitaran las tierras y le quedaran a su familia. Es la única persona de la historia de EE. UU. ejecutada así. ¿Callar o confesar? 1 o 2",
+            "hashtags": [
+              "misterio",
+              "historiareal",
+              "brujasdesalem",
+              "salem",
+              "cazadebrujas"
+            ],
+            "youtube_title": "Las brujas de Salem: el anciano que murió sin hablar",
+            "youtube_description": "La historia real de Las brujas de Salem: Giles Corey, un anciano acusado de brujería en 1692, prefirió morir aplastado con piedras antes que responder al tribunal.\nLo que la película no cuenta sobre los juicios de Salem.\nTres días después ahorcaron a su mujer, Martha. Pero el caso de Salem guardaba un final que nadie esperaba, más de tres siglos después.\nFuentes: Robert Calef, «More Wonders of the Invisible World» (1700); Stacy Schiff, «The Witches: Salem, 1692» (2015); Legislatura de Massachusetts, exoneración de Elizabeth Johnson Jr. (2022)."
+          }
+        ],
+        "book": {
+          "title": "Las brujas de Salem",
+          "author": "Arthur Miller",
+          "pitch": "La obra que convirtió la caza de brujas de 1692 en una advertencia que sigue vigente."
+        }
+      },
+      "part": 0
+    }
+  ],
   "last_published": "2026-12-26T02:35:53+00:00",
   "scheduled": [
-    "2026-12-24T10:01:00+01:00",
-    "2026-12-24T11:54:00+01:00",
-    "2026-12-24T15:58:00+01:00",
-    "2026-12-24T17:55:00+01:00",
-    "2026-12-24T21:11:00+01:00",
     "2026-12-25T10:11:00+01:00",
     "2026-12-25T12:08:00+01:00",
     "2026-12-25T16:02:00+01:00",
@@ -359,6 +822,22 @@
       "platform": "youtube",
       "post_id": "zBNu7amWMVE",
       "monitor_id": "jboix14@gmail.com_elanecdotario_2b04ff0bc542af91",
+      "ok": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "La bruja de Blair: los actores a los que dieron por muertos",
+      "platform": "tiktok",
+      "post_id": "7723537259126885665",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_4a06b1ea494fb141",
+      "ok": true
+    },
+    {
+      "date": "2026-12-27",
+      "title": "La bruja de Blair: los actores a los que dieron por muertos",
+      "platform": "youtube",
+      "post_id": "j1kij__tq0k",
+      "monitor_id": "jboix14@gmail.com_elanecdotario_9f68ead352af023d",
       "ok": true
     }
   ],

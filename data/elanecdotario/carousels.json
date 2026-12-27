@@ -227,7 +227,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 612,
+        "views": 613,
         "likes": 12,
         "comments": 0,
         "shares": 0,
@@ -339,7 +339,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 226,
+        "views": 229,
         "likes": 5,
         "comments": 0,
         "shares": 0,
@@ -455,7 +455,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 0.7,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 1
@@ -799,11 +798,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 88,
+        "views": 90,
         "likes": 1,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 2.2,
+        "avg_watch_s": 2.1,
         "finish_pct": 1.1,
         "new_followers": 0,
         "reach": 84
@@ -859,7 +858,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 34.9,
+        "avg_watch_s": 34.5,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 78
@@ -911,11 +910,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 2,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.8,
+        "avg_watch_s": 1.4,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
@@ -956,7 +955,27 @@
       }
     ],
     "job_id": "2d21d8d378ed431b812000e77529a2c9",
-    "request_id": "e8443baec3f24de6936da8b0e405c6b1"
+    "request_id": "e8443baec3f24de6936da8b0e405c6b1",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 30,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 1.7,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   },
   {
     "date": "2026-12-27",
