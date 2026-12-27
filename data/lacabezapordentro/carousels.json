@@ -192,12 +192,12 @@
     "request_id": "f700acdf6b934687874377d1a09b2cb1",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
         "views": 0,
@@ -889,7 +889,23 @@
       }
     ],
     "job_id": "c5d9f4b75cb54941a95811770fa6d247",
-    "request_id": "f314c40019ce47ad8908ac069947002b"
+    "request_id": "f314c40019ce47ad8908ac069947002b",
+    "stats": {
+      "instagram": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 1
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   },
   {
     "date": "2026-12-27",
