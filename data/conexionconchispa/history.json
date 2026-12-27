@@ -5038,7 +5038,13 @@
       "updated": "2026-12-27",
       "avg_watch_s": 17.9,
       "skip_pct": 26.6
-    }
+    },
+    "recycled": [
+      "2026-12-27"
+    ],
+    "recycled_hooks": [
+      "Hay 45 centímetros que dicen si le gustas."
+    ]
   },
   {
     "date": "2026-12-01",
@@ -5337,7 +5343,13 @@
       "avg_watch_s": 15.6,
       "skip_pct": 30.2,
       "view_pct": 45.5
-    }
+    },
+    "recycled": [
+      "2026-12-27"
+    ],
+    "recycled_hooks": [
+      "El 100 % contestamos mal con prisa. Lo que importa es después."
+    ]
   },
   {
     "date": "2026-12-01",
@@ -9561,7 +9573,7 @@
             "reach": 494
           },
           "youtube": {
-            "views": 1034,
+            "views": 1035,
             "likes": 11,
             "comments": 1,
             "shares": 0,
@@ -9579,11 +9591,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1676,
+      "views": 1677,
       "likes": 16,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1034,
+      "youtube_views": 1035,
       "updated": "2026-12-27",
       "avg_watch_s": 18.9,
       "skip_pct": 31.3,
@@ -10686,14 +10698,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1749,
+            "views": 1750,
             "likes": 13,
             "comments": 1,
             "shares": 1,
             "avg_watch_s": 22.2,
             "skip_pct": 27.6,
             "saves": 2,
-            "reach": 1449
+            "reach": 1450
           },
           "youtube": {
             "views": 1337,
@@ -10721,7 +10733,7 @@
       "isbn": "9788466314916"
     },
     "stats": {
-      "views": 3086,
+      "views": 3087,
       "likes": 32,
       "comments": 3,
       "shares": 4,
@@ -10993,14 +11005,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2157,
+            "views": 2161,
             "likes": 22,
             "comments": 1,
             "shares": 6,
             "avg_watch_s": 16.7,
             "skip_pct": 39.2,
             "saves": 17,
-            "reach": 1639
+            "reach": 1641
           },
           "youtube": {
             "views": 177,
@@ -11023,7 +11035,7 @@
     "book": null,
     "number": 170,
     "stats": {
-      "views": 2334,
+      "views": 2338,
       "likes": 23,
       "comments": 2,
       "shares": 7,
@@ -14038,7 +14050,7 @@
             "reach": 1131
           },
           "youtube": {
-            "views": 23,
+            "views": 25,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -14057,11 +14069,11 @@
     "book": null,
     "number": 210,
     "stats": {
-      "views": 1386,
+      "views": 1388,
       "likes": 7,
       "comments": 2,
       "shares": 1,
-      "youtube_views": 23,
+      "youtube_views": 25,
       "updated": "2026-12-27",
       "avg_watch_s": 14.7,
       "skip_pct": 27.8,
@@ -14323,17 +14335,17 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1241,
+            "views": 1242,
             "likes": 4,
             "comments": 1,
             "shares": 3,
             "avg_watch_s": 11.7,
             "skip_pct": 38.7,
             "saves": 0,
-            "reach": 1064
+            "reach": 1065
           },
           "youtube": {
-            "views": 1080,
+            "views": 1081,
             "likes": 15,
             "comments": 1,
             "shares": 0,
@@ -14357,11 +14369,11 @@
       "isbn": "9788401376702"
     },
     "stats": {
-      "views": 2321,
+      "views": 2323,
       "likes": 19,
       "comments": 2,
       "shares": 3,
-      "youtube_views": 1080,
+      "youtube_views": 1081,
       "updated": "2026-12-27",
       "avg_watch_s": 11.7,
       "skip_pct": 38.7,
@@ -14548,11 +14560,10 @@
             "request_id": "77d5d172f50c4066b40c9fc0d32e1c29",
             "stats": {
               "instagram": {
-                "views": 3,
+                "views": 0,
                 "likes": 0,
-                "comments": 1,
-                "shares": 0,
-                "reach": 0
+                "comments": 0,
+                "shares": 0
               }
             }
           }
@@ -14632,14 +14643,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1179,
+            "views": 1181,
             "likes": 3,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 11.8,
-            "skip_pct": 35.0,
+            "skip_pct": 34.9,
             "saves": 1,
-            "reach": 1026
+            "reach": 1029
           },
           "youtube": {
             "views": 911,
@@ -14664,14 +14675,14 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2090,
+      "views": 2092,
       "likes": 15,
       "comments": 2,
       "shares": 0,
       "youtube_views": 911,
       "updated": "2026-12-27",
       "avg_watch_s": 11.8,
-      "skip_pct": 35.0,
+      "skip_pct": 34.9,
       "view_pct": 0.0
     }
   },
@@ -14720,7 +14731,7 @@
             "reach": 1179
           },
           "youtube": {
-            "views": 715,
+            "views": 717,
             "likes": 5,
             "comments": 1,
             "shares": 0,
@@ -14737,11 +14748,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2239,
+      "views": 2241,
       "likes": 17,
       "comments": 2,
       "shares": 1,
-      "youtube_views": 715,
+      "youtube_views": 717,
       "updated": "2026-12-27",
       "avg_watch_s": 15.0,
       "skip_pct": 27.0,
@@ -14782,14 +14793,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 379,
-            "likes": 4,
+            "views": 413,
+            "likes": 5,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 14.1,
-            "skip_pct": 28.8,
+            "skip_pct": 29.1,
             "saves": 0,
-            "reach": 307
+            "reach": 344
           },
           "youtube": {
             "views": 1,
@@ -14816,14 +14827,14 @@
     },
     "number": 220,
     "stats": {
-      "views": 380,
-      "likes": 4,
+      "views": 414,
+      "likes": 5,
       "comments": 2,
       "shares": 0,
       "youtube_views": 1,
       "updated": "2026-12-27",
       "avg_watch_s": 14.1,
-      "skip_pct": 28.8,
+      "skip_pct": 29.1,
       "view_pct": 0.0
     }
   },
@@ -14862,14 +14873,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1243,
+            "views": 1244,
             "likes": 7,
             "comments": 1,
             "shares": 2,
             "avg_watch_s": 10.9,
-            "skip_pct": 37.2,
+            "skip_pct": 37.3,
             "saves": 5,
-            "reach": 1041
+            "reach": 1043
           },
           "youtube": {
             "views": 1022,
@@ -14894,14 +14905,14 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2265,
+      "views": 2266,
       "likes": 35,
       "comments": 2,
       "shares": 2,
       "youtube_views": 1022,
       "updated": "2026-12-27",
       "avg_watch_s": 10.9,
-      "skip_pct": 37.2,
+      "skip_pct": 37.3,
       "view_pct": 0.0
     }
   },
@@ -14940,18 +14951,18 @@
         ],
         "stats": {
           "instagram": {
-            "views": 461,
+            "views": 470,
             "likes": 4,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 8.4,
+            "avg_watch_s": 8.8,
             "skip_pct": 45.6,
             "saves": 2,
-            "reach": 403
+            "reach": 419
           },
           "youtube": {
-            "views": 136,
-            "likes": 1,
+            "views": 183,
+            "likes": 3,
             "comments": 1,
             "shares": 0,
             "view_pct": 0.0
@@ -14972,13 +14983,13 @@
       "looked_up": true
     },
     "stats": {
-      "views": 597,
-      "likes": 5,
+      "views": 653,
+      "likes": 7,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 136,
+      "youtube_views": 183,
       "updated": "2026-12-27",
-      "avg_watch_s": 8.4,
+      "avg_watch_s": 8.8,
       "skip_pct": 45.6,
       "view_pct": 0.0
     }
@@ -15260,5 +15271,39 @@
     "recycled_from": "2026-11-25",
     "book": null,
     "number": 235
+  },
+  {
+    "date": "2026-12-27",
+    "format": "senales",
+    "topic": "Señal: la distancia al despedirse. Byrne, Ervin y Lamberth (1970): cuanto más se gustan, más cerca se quedan, con la zona íntima de 45 cm de Hall; qué hacer si se acerca y qué hacer si da un paso atrás (sin insistir)",
+    "series_title": "El paso atrás que responde por ella",
+    "parts": 1,
+    "published_parts": [],
+    "recycled_from": "2026-11-30",
+    "book": {
+      "title": "La dimensión oculta",
+      "author": "Edward T. Hall",
+      "pitch": "El clásico que descubrió las distancias invisibles que marcan cuánto confiamos en alguien.",
+      "looked_up": true
+    },
+    "number": 236
+  },
+  {
+    "date": "2026-12-27",
+    "format": "senales",
+    "topic": "Acomodación (Rusbult et al., 1991; Yovetich y Rusbult, 1994): si le contestas mal, la señal de que le importas es que vuelva constructivo minutos después; qué hacer si vuelve y si no",
+    "series_title": "La señal que aparece en tu peor día",
+    "parts": 1,
+    "published_parts": [],
+    "recycled_from": "2026-12-01",
+    "book": {
+      "title": "Siete reglas de oro para vivir en pareja",
+      "author": "John M. Gottman",
+      "pitch": "El investigador que predice rupturas explica qué hacen distinto las parejas que duran.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/743812-M.jpg",
+      "isbn": "9788401376702"
+    },
+    "number": 237
   }
 ]

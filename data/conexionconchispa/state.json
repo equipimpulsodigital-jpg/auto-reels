@@ -4,6 +4,952 @@
       "series": {
         "topic_candidates": [
           {
+            "topic": "Acomodación: cuando le contestas fatal tras un mal día, la señal de que le importas no es su primera reacción, sino si vuelve minutos después (Rusbult 1991; Yovetich y Rusbult 1994).",
+            "hook": "Le contestas fatal. Su respuesta dice cuánto le importas.",
+            "why": "A todo el mundo le ha pasado, da algo de culpa y alivio, y el giro del tiempo sorprende y se puede aplicar hoy.",
+            "score": 8
+          },
+          {
+            "topic": "Disposición a sacrificar (Van Lange et al., 1997): si mueve su plan por ti, hay compromiso.",
+            "hook": "Tenía pádel el jueves. Lo cambió sin que se lo pidieras.",
+            "why": "Cercano, pero se solapa con la señal de proponer otra fecha ya publicada.",
+            "score": 5
+          },
+          {
+            "topic": "El toque casual en el brazo como señal de interés.",
+            "hook": "Te ha tocado el brazo tres veces. No es casualidad.",
+            "why": "Picante y reconocible, pero con poca evidencia sólida y riesgo de malinterpretar el consentimiento.",
+            "score": 4
+          },
+          {
+            "topic": "La mirada al reírse en grupo: a quién mira primero cuando se ríe.",
+            "hook": "Cuando todos se ríen, mira a quién mira.",
+            "why": "Muy viral, pero no está bien documentado científicamente.",
+            "score": 5
+          },
+          {
+            "topic": "Black Friday e infidelidad: la app que lo vende como temporada alta.",
+            "hook": "Hay una app que dice que en Black Friday se engaña más.",
+            "why": "Está en las noticias, pero es marketing sin rigor y un tema de infidelidad que funcionó mal en el canal.",
+            "score": 4
+          }
+        ],
+        "series_title": "La señal que aparece en tu peor día",
+        "format": "senales",
+        "year": "actualidad",
+        "place": "Un piso compartido y una cafetería de ciudad",
+        "topic": "Acomodación (Rusbult et al., 1991; Yovetich y Rusbult, 1994): si le contestas mal, la señal de que le importas es que vuelva constructivo minutos después; qué hacer si vuelve y si no",
+        "angle": "Todos hemos contestado fatal a alguien que nos gusta tras un mal día; la señal de si le importas no es su primera reacción (casi todos devolvemos el golpe con prisa), sino si vuelve unos minutos después.",
+        "open_question": "Si le contestas fatal, ¿qué reacción suya demuestra que le importas?",
+        "payoff": "Con prisa casi todos respondemos mal; con unos minutos para pensar, la gente comprometida responde de forma constructiva (Yovetich y Rusbult, 1994). Por eso hay que mirar su segunda reacción, no la primera.",
+        "beats": [
+          "Gancho: le contestas fatal y su respuesta dice cuánto le importas.",
+          "Escena: Marta, tras un día horrible, le suelta un bufido a Dani; él responde seco y se va.",
+          "Dato: Rusbult (1991) lo llama acomodación: quien está comprometido no devuelve el golpe.",
+          "Re-gancho: pero el detalle clave es el reloj.",
+          "Con prisa todos contestamos mal; con unos minutos, no (Yovetich y Rusbult, 1994).",
+          "Re-gancho: diez minutos después vibra el móvil.",
+          "Dani vuelve: «¿mal día?»; Marta se disculpa y se lo agradece.",
+          "Qué hacer: si vuelve, le importas; si nunca vuelve, hablarlo con calma.",
+          "Cierre en bucle: no mires su primera reacción, mira la segunda."
+        ],
+        "era": "moderno",
+        "characters": [
+          {
+            "id": "marta",
+            "name": "Marta",
+            "voice": "mujer_joven",
+            "look": {
+              "female": true,
+              "age": "joven",
+              "skin": "clara",
+              "hair_color": "castaño",
+              "hair_style": "moño",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "ninguna",
+              "beard_color": null,
+              "outfit": "jersey",
+              "outfit_color": "mostaza",
+              "accent_color": "dorado",
+              "pants_color": "azul_marino",
+              "nose": "pequeña",
+              "jaw": "fina",
+              "eyes": "verdes",
+              "glasses": true,
+              "build": "delgado",
+              "height": "bajo"
+            }
+          },
+          {
+            "id": "dani",
+            "name": "Dani",
+            "voice": "hombre_joven",
+            "look": {
+              "female": false,
+              "age": "joven",
+              "skin": "morena",
+              "hair_color": "negro",
+              "hair_style": "corto",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "barba_corta",
+              "beard_color": "negro",
+              "outfit": "camisa",
+              "outfit_color": "verde_oscuro",
+              "accent_color": "dorado",
+              "pants_color": "beige",
+              "nose": "patata",
+              "jaw": "cuadrada",
+              "eyes": "marrones",
+              "glasses": false,
+              "build": "robusto",
+              "height": "alto"
+            }
+          }
+        ],
+        "historical_notes": "Acomodación: Rusbult, Verette, Whitney, Slovik y Lipkus (1991, Journal of Personality and Social Psychology): ante una conducta negativa de la pareja, inhibir el impulso de devolverla y responder de forma constructiva se asocia a más compromiso y satisfacción. Yovetich y Rusbult (1994, Journal of Experimental Social Psychology): con poco tiempo para responder, la gente reacciona de forma más destructiva; con tiempo para pensar, más constructiva. La regla de «mirar la segunda reacción» es una aplicación práctica de esos resultados, no una medida literal del estudio. Matiz: un mal día no justifica tratar mal a nadie; si las malas contestaciones son constantes, el problema es otro.",
+        "parts": [
+          {
+            "part_number": 1,
+            "hook_candidates": [
+              "Le contestas fatal. Su respuesta dice cuánto le importas.",
+              "El 100 % contestamos mal con prisa. Lo que importa es después.",
+              "Si hoy le has contestado borde, mira tu móvil dentro de diez minutos.",
+              "Acabas de soltarle un bufido y se da la vuelta sin decir nada.",
+              "Hay una señal de que le importas que solo aparece en tu peor día."
+            ],
+            "hook_title": "¿TE DEVUELVE EL GOLPE?",
+            "blocks": [
+              {
+                "label": "GANCHO",
+                "speaker": "narrador",
+                "narration": "El 100 % contestamos mal con prisa. Lo que importa es después.",
+                "location": "casa",
+                "framing": "dos",
+                "cast": [
+                  "marta",
+                  "dani"
+                ],
+                "gesture": "point",
+                "emotion": "enfadado",
+                "listener_emotion": "sorprendido",
+                "mood": "atardecer",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Marta, con cara de pocos amigos, señala a Dani, que se queda con la boca abierta en el salón."
+              },
+              {
+                "label": "ESCENA",
+                "speaker": "marta",
+                "narration": "¡Déjame, Dani, vaya día llevo!",
+                "location": "casa",
+                "framing": "general",
+                "cast": [
+                  "marta",
+                  "dani"
+                ],
+                "gesture": "fist",
+                "emotion": "furioso",
+                "listener_emotion": "sorprendido",
+                "mood": "atardecer",
+                "event": "pensamientos",
+                "prop": null,
+                "walk": false,
+                "action": "manos_cabeza",
+                "held_prop": null,
+                "camera": "shake",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Marta se lleva las manos a la cabeza agobiada mientras giran nubes de pensamientos sobre ella."
+              },
+              {
+                "label": "ESCENA",
+                "speaker": "dani",
+                "narration": "Pues tampoco me hables así.",
+                "location": "casa",
+                "framing": "personaje",
+                "cast": [
+                  "dani",
+                  "marta"
+                ],
+                "gesture": "idle",
+                "emotion": "enfadado",
+                "listener_emotion": "enfadado",
+                "mood": "atardecer",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "brazos_cruzados",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Primer plano de Dani, brazos cruzados y ceño fruncido; la nuca de Marta desenfocada."
+              },
+              {
+                "label": "CONTEXTO",
+                "speaker": "narrador",
+                "narration": "Los psicólogos lo llaman acomodación.",
+                "location": "casa",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "atardecer",
+                "event": null,
+                "prop": "cerebro",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": "RUSBULT, 1991",
+                "emphasis": "acomodación",
+                "visual_direction": "Un cerebro con chispas de actividad sobre la mesa del salón."
+              },
+              {
+                "label": "TENSIÓN",
+                "speaker": "narrador",
+                "narration": "Quien está comprometido no devuelve el golpe.",
+                "location": "casa",
+                "framing": "general",
+                "cast": [
+                  "dani",
+                  "marta"
+                ],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "triste",
+                "mood": "atardecer",
+                "event": null,
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Dani se marcha del salón caminando, serio; Marta se queda sola y triste."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "narrador",
+                "narration": "Pero fíjate en el reloj.",
+                "location": "casa",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "atardecer",
+                "event": null,
+                "prop": "reloj",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": null,
+                "emphasis": "reloj",
+                "visual_direction": "Un reloj en marcha en primer plano, el salón desenfocado detrás."
+              },
+              {
+                "label": "DATO",
+                "speaker": "narrador",
+                "narration": "Con prisa, todos contestamos mal. Con tiempo, no.",
+                "location": "casa",
+                "framing": "general",
+                "cast": [
+                  "marta"
+                ],
+                "gesture": "explain",
+                "emotion": "pensativo",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sentado",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": "YOVETICH Y RUSBULT, 1994",
+                "emphasis": null,
+                "visual_direction": "Marta, sentada en el sofá, se queda pensativa ya de noche."
+              },
+              {
+                "label": "GIRO",
+                "speaker": "narrador",
+                "narration": "Diez minutos después, le vibra el móvil.",
+                "location": "casa",
+                "framing": "objeto",
+                "cast": [],
+                "gesture": "explain",
+                "emotion": "neutral",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": "movil",
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": "10 MINUTOS DESPUÉS",
+                "emphasis": null,
+                "visual_direction": "El móvil de Marta se ilumina con un chat nuevo de Dani."
+              },
+              {
+                "label": "ESCENA",
+                "speaker": "dani",
+                "narration": "Oye, ¿mal día? ¿Te llamo?",
+                "location": "calle",
+                "framing": "general",
+                "cast": [
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "contento",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "al_telefono",
+                "held_prop": "movil",
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Dani, en la calle de noche, escribe y llama con el móvil en la mano, con gesto tranquilo."
+              },
+              {
+                "label": "ESCENA",
+                "speaker": "marta",
+                "narration": "Perdona, no iba contigo. Gracias.",
+                "location": "casa",
+                "framing": "personaje",
+                "cast": [
+                  "marta"
+                ],
+                "gesture": "chest",
+                "emotion": "avergonzado",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "al_telefono",
+                "held_prop": "movil",
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Marta, colorada, se disculpa al teléfono con la mano en el pecho."
+              },
+              {
+                "label": "SEÑAL",
+                "speaker": "narrador",
+                "narration": "Si vuelve, le importas.",
+                "location": "casa",
+                "framing": "general",
+                "cast": [
+                  "marta",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "enamorado",
+                "listener_emotion": "aliviado",
+                "mood": "noche",
+                "event": "corazones",
+                "prop": null,
+                "walk": false,
+                "action": "abrazar",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": "importas",
+                "visual_direction": "Dani vuelve a casa y se abrazan mientras suben corazones."
+              },
+              {
+                "label": "QUÉ HACER",
+                "speaker": "narrador",
+                "narration": "Si nunca vuelve, háblalo con calma.",
+                "location": "cafeteria",
+                "framing": "dos",
+                "cast": [
+                  "marta",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "pensativo",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sentado",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Al día siguiente, en una cafetería, Marta habla con calma y Dani escucha pensativo."
+              },
+              {
+                "label": "CIERRE",
+                "speaker": "narrador",
+                "narration": "No mires su primera reacción. Mira la segunda.",
+                "location": "cafeteria",
+                "framing": "personaje",
+                "cast": [
+                  "dani",
+                  "marta"
+                ],
+                "gesture": "point",
+                "emotion": "decidido",
+                "listener_emotion": "contento",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": "segunda",
+                "visual_direction": "Dani sonríe decidido mirando a cámara; Marta, de espaldas, sonríe también."
+              }
+            ],
+            "cliffhanger": "Cierre: la señal no es su primera reacción, sino si vuelve unos minutos después; se conecta con el gancho para verlo en bucle.",
+            "caption": "Tu peor día dice mucho de cómo te quiere.\nCasi todos contestamos mal cuando nos pillan con prisa.\nLa señal de verdad llega unos minutos después.\n¿Eres de volver o de orgullo? Comenta 1 o 2",
+            "comment_question": "¿Eres de volver o de orgullo? 1 o 2",
+            "first_comment": "Dato extra: en el estudio de Yovetich y Rusbult (1994), el simple hecho de tener tiempo para pensar la respuesta ya hacía que la gente contestara con menos destructividad a su pareja. ¿Eres de volver o de orgullo? 1 o 2",
+            "hashtags": [
+              "citas",
+              "relaciones",
+              "parejas",
+              "señalesdeamor",
+              "psicologiadelamor"
+            ],
+            "youtube_title": "Le contestas mal: la señal de que le importas",
+            "youtube_description": "¿Le has contestado fatal a tu pareja o a tu ligue? Su reacción es una señal clara de si le importas, pero no la que crees.\nLa psicología lo llama acomodación: quien está comprometido no devuelve el golpe. Y hay un detalle clave en el que casi nadie se fija: el tiempo. Te contamos qué mirar y qué hacer en cada caso.\nFuentes: Rusbult et al. (1991), Journal of Personality and Social Psychology; Yovetich y Rusbult (1994), Journal of Experimental Social Psychology."
+          }
+        ],
+        "book": {
+          "title": "Siete reglas de oro para vivir en pareja",
+          "author": "John M. Gottman",
+          "pitch": "El investigador que predice rupturas explica qué hacen distinto las parejas que duran."
+        }
+      },
+      "part": 0,
+      "recycle": true
+    },
+    {
+      "series": {
+        "topic_candidates": [
+          {
+            "topic": "La distancia al despedirse: en citas a ciegas de 1970, las parejas que más se gustaban se quedaban más cerca de pie; el límite son 45 cm",
+            "hook": "Da un paso atrás. Ya te ha contestado.",
+            "why": "A todo el mundo le ha pasado ese momento incómodo de la despedida. Es una señal que se ve, se mide y se puede comentar.",
+            "score": 8
+          },
+          {
+            "topic": "Los pies apuntan hacia quien le interesa (Joe Navarro, exagente del FBI)",
+            "hook": "Mírale los pies: no mienten.",
+            "why": "Es muy viral, pero tiene poca base científica y ya está muy visto.",
+            "score": 5
+          },
+          {
+            "topic": "La infidelidad y el riesgo cardiovascular (de las noticias de esta semana)",
+            "hook": "El 75 % de esas muertes pasa con alguien que no es su pareja.",
+            "why": "Es actualidad, pero los datos son dudosos y morbosos y el formato es de señales.",
+            "score": 4
+          },
+          {
+            "topic": "Gleeden asocia el Black Friday con la infidelidad: ¿señales de que tu pareja busca fuera?",
+            "hook": "Hoy hay más altas en apps de infieles.",
+            "why": "Es oportuno, pero son datos de marketing y puede fomentar los celos.",
+            "score": 4
+          },
+          {
+            "topic": "Si te pide una foto de cuerpo entero antes de quedar, ¿es una red flag?",
+            "hook": "Te pide una foto de cuerpo entero. ¿Le gustas?",
+            "why": "Está en las noticias y es polémico, pero hay riesgo de tratar el físico y casi no hay estudios.",
+            "score": 5
+          }
+        ],
+        "series_title": "El paso atrás que responde por ella",
+        "format": "senales",
+        "year": "actualidad",
+        "place": "Una calle del centro, de noche, al salir de una cafetería",
+        "topic": "Señal: la distancia al despedirse. Byrne, Ervin y Lamberth (1970): cuanto más se gustan, más cerca se quedan, con la zona íntima de 45 cm de Hall; qué hacer si se acerca y qué hacer si da un paso atrás (sin insistir)",
+        "angle": "Antes de decir sí o no, el cuerpo ya ha contestado con centímetros: si al despedirse se queda cerca o da un paso atrás. Desde 1970 se sabe que, cuanto más se gustan dos personas, más cerca se quedan. La clave es leerlo sin presionar.",
+        "open_question": "¿Qué significa que dé un paso atrás al despedirse y qué hago yo después?",
+        "payoff": "La distancia te da una pista, no un sí. Si se queda a menos de 45 cm o se acerca, adelante. Si se aparta, no insistas: pregunta sin presionar y acepta lo que te diga. El cuerpo avisa y la boca confirma.",
+        "beats": [
+          "GANCHO: al despedirse, ella da un paso atrás y eso ya es una respuesta.",
+          "Sube la apuesta: lo dice sin palabras y casi nadie lo nota.",
+          "Contexto: Texas, 1970, unos psicólogos organizan citas a ciegas en la universidad.",
+          "RE-GANCHO: al volver de la cita, miden en secreto la distancia que dejan entre los dos.",
+          "Resultado: cuanto más se gustan, más cerca se quedan de pie.",
+          "RE-GANCHO: la frontera son los 45 centímetros de la zona íntima.",
+          "Escena: Dani y Lucía se despiden y ella se queda cerca y propone repetir.",
+          "Qué hacer: si se queda o se acerca, adelante; si se aparta, no insistas y pregunta sin presionar.",
+          "Cierre: el cuerpo avisa y la boca confirma. Pruébalo."
+        ],
+        "era": "moderno",
+        "characters": [
+          {
+            "id": "lucia",
+            "name": "Lucía",
+            "voice": "mujer_joven",
+            "look": {
+              "female": true,
+              "age": "joven",
+              "skin": "clara",
+              "hair_color": "pelirrojo",
+              "hair_style": "largo",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "ninguna",
+              "beard_color": null,
+              "outfit": "vestido",
+              "outfit_color": "mostaza",
+              "accent_color": "blanco",
+              "pants_color": "negro",
+              "nose": "pequeña",
+              "jaw": "fina",
+              "eyes": "verdes",
+              "glasses": false,
+              "build": "delgado",
+              "height": "normal"
+            }
+          },
+          {
+            "id": "dani",
+            "name": "Dani",
+            "voice": "hombre_joven",
+            "look": {
+              "female": false,
+              "age": "joven",
+              "skin": "morena",
+              "hair_color": "negro",
+              "hair_style": "corto",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "barba_corta",
+              "beard_color": "negro",
+              "outfit": "jersey",
+              "outfit_color": "verde_oscuro",
+              "accent_color": "crema",
+              "pants_color": "azul_marino",
+              "nose": "patata",
+              "jaw": "cuadrada",
+              "eyes": "marrones",
+              "glasses": false,
+              "build": "robusto",
+              "height": "alto"
+            }
+          },
+          {
+            "id": "psicologo",
+            "name": "El psicólogo",
+            "voice": "americano",
+            "look": {
+              "female": false,
+              "age": "adulto",
+              "skin": "clara",
+              "hair_color": "castaño",
+              "hair_style": "corto",
+              "hat": "ninguno",
+              "hat_color": "negro",
+              "beard": "bigote",
+              "beard_color": "castaño",
+              "outfit": "traje",
+              "outfit_color": "marron",
+              "accent_color": "granate",
+              "pants_color": "marron",
+              "nose": "aguileña",
+              "jaw": "redonda",
+              "eyes": "marrones",
+              "glasses": true,
+              "build": "delgado",
+              "height": "bajo"
+            }
+          }
+        ],
+        "historical_notes": "Byrne, Ervin y Lamberth (1970, Journal of Personality and Social Psychology, 16, 157-165), en la Universidad de Texas: un ordenador emparejó a estudiantes según lo parecidas que eran sus opiniones, los mandó a una cita de unos 30 minutos y, al volver, se anotó la distancia a la que se quedaba cada pareja delante de la mesa del investigador. Cuanto más se gustaban, más cerca se ponían. Los 45 cm (unas 18 pulgadas) son el límite de la «distancia íntima» que describió Edward T. Hall en «La dimensión oculta» (1966), medido en estadounidenses: en España se suele estar algo más cerca, así que la cifra es orientativa. Lo de qué hacer en cada caso es un consejo práctico basado en el consentimiento, no un resultado del estudio. La distancia es una pista y no un sí, y un paso atrás también puede ser timidez o una cuestión cultural.",
+        "parts": [
+          {
+            "part_number": 1,
+            "hook_candidates": [
+              "Da un paso atrás. Ya te ha contestado.",
+              "Hay 45 centímetros que dicen si le gustas.",
+              "Si al despedirte se aparta medio paso, escucha esto.",
+              "En 1970 midieron el amor con una cinta métrica.",
+              "Nadie te dice qué significa esa distancia al despedirse."
+            ],
+            "hook_title": "¿LE GUSTAS O NO?",
+            "blocks": [
+              {
+                "label": "GANCHO",
+                "speaker": "narrador",
+                "narration": "Hay 45 centímetros que dicen si le gustas.",
+                "location": "calle",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "nervioso",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": true,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "De noche, en la calle, Lucía se aparta medio paso de Dani justo al despedirse."
+              },
+              {
+                "label": "SUBE LA APUESTA",
+                "speaker": "narrador",
+                "narration": "Sin palabras. Y casi nadie lo nota.",
+                "location": "calle",
+                "framing": "personaje",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "think",
+                "emotion": "pensativo",
+                "listener_emotion": "nervioso",
+                "mood": "noche",
+                "event": "pensamientos",
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Primer plano de Dani dándole vueltas, con nubes de pensamientos girando."
+              },
+              {
+                "label": "CONTEXTO",
+                "speaker": "narrador",
+                "narration": "Texas, 1970: psicólogos organizan citas a ciegas.",
+                "location": "cafeteria",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "nervioso",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sentado",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": "TEXAS, 1970",
+                "emphasis": null,
+                "visual_direction": "Dos desconocidos se sientan frente a frente en una cafetería universitaria."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "narrador",
+                "narration": "Al volver, miden la distancia entre ellos.",
+                "location": "despacho",
+                "framing": "general",
+                "cast": [
+                  "psicologo",
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "explain",
+                "emotion": "desconfiado",
+                "listener_emotion": "neutral",
+                "mood": "dia",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sostener",
+                "held_prop": "documento",
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "El psicólogo apunta en una ficha cuánto espacio deja la pareja de pie delante de su mesa."
+              },
+              {
+                "label": "DATO",
+                "speaker": "narrador",
+                "narration": "Cuanto más se gustan, más cerca se quedan.",
+                "location": "despacho",
+                "framing": "dos",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "enamorado",
+                "listener_emotion": "enamorado",
+                "mood": "dia",
+                "event": "corazones",
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": "cerca",
+                "visual_direction": "La pareja que se ha gustado está casi hombro con hombro y suben corazones."
+              },
+              {
+                "label": "RE-GANCHO",
+                "speaker": "narrador",
+                "narration": "La frontera: cuarenta y cinco centímetros.",
+                "location": "calle",
+                "framing": "general",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "explain",
+                "emotion": "nervioso",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [
+                  "hit"
+                ],
+                "on_screen": "45 CM: ZONA ÍNTIMA",
+                "emphasis": "centímetros",
+                "visual_direction": "Vuelta a la despedida: Dani y Lucía de pie en la acera, a un palmo el uno del otro."
+              },
+              {
+                "label": "ESCENA",
+                "speaker": "dani",
+                "narration": "Me lo he pasado genial.",
+                "location": "calle",
+                "framing": "personaje",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "chest",
+                "emotion": "nervioso",
+                "listener_emotion": "contento",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Dani lo dice con la mano en el pecho y Lucía, que lo escucha, sonríe."
+              },
+              {
+                "label": "SEÑAL",
+                "speaker": "lucia",
+                "narration": "Yo también. ¿Repetimos el sábado?",
+                "location": "calle",
+                "framing": "personaje",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "point",
+                "emotion": "enamorado",
+                "listener_emotion": "sorprendido",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Lucía no se aparta, se acerca un poco y propone el plan."
+              },
+              {
+                "label": "QUÉ HACER SI SE ACERCA",
+                "speaker": "narrador",
+                "narration": "¿Se queda cerca o se acerca? Adelante.",
+                "location": "calle",
+                "framing": "general",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "contento",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": "corazones",
+                "prop": null,
+                "walk": false,
+                "action": "abrazar",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": "SE ACERCA = ADELANTE",
+                "emphasis": null,
+                "visual_direction": "Lucía y Dani se dan un abrazo de despedida mientras suben corazones."
+              },
+              {
+                "label": "QUÉ HACER SI SE APARTA",
+                "speaker": "narrador",
+                "narration": "Si recula, no insistas: dale espacio.",
+                "location": "calle",
+                "framing": "general",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "explain",
+                "emotion": "serio",
+                "listener_emotion": "neutral",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "levantar_manos",
+                "held_prop": null,
+                "camera": "static",
+                "sfx": [
+                  "whoosh"
+                ],
+                "on_screen": null,
+                "emphasis": "insistas",
+                "visual_direction": "Otra versión: Lucía se aparta y Dani levanta las manos con calma y da un paso atrás él también."
+              },
+              {
+                "label": "LA FRASE",
+                "speaker": "dani",
+                "narration": "Sin presión: ¿te apetece otro café?",
+                "location": "calle",
+                "framing": "personaje",
+                "cast": [
+                  "dani",
+                  "lucia"
+                ],
+                "gesture": "shrug",
+                "emotion": "contento",
+                "listener_emotion": "aliviado",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "sostener",
+                "held_prop": "cafe",
+                "camera": "push_in",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": null,
+                "visual_direction": "Dani, con un café en la mano, pregunta tranquilo y Lucía suspira aliviada."
+              },
+              {
+                "label": "CIERRE",
+                "speaker": "narrador",
+                "narration": "El cuerpo avisa; la boca confirma. Pruébalo.",
+                "location": "calle",
+                "framing": "dos",
+                "cast": [
+                  "lucia",
+                  "dani"
+                ],
+                "gesture": "explain",
+                "emotion": "contento",
+                "listener_emotion": "contento",
+                "mood": "noche",
+                "event": null,
+                "prop": null,
+                "walk": false,
+                "action": "ninguna",
+                "held_prop": null,
+                "camera": "pull_back",
+                "sfx": [],
+                "on_screen": null,
+                "emphasis": "confirma",
+                "visual_direction": "Los dos sonríen bajo una farola y la cámara se aleja por la calle."
+              }
+            ],
+            "cliffhanger": "Cierre: la distancia es una pista, no un sí. Si se queda cerca, adelante; si se aparta, no insistes, preguntas sin presión y aceptas la respuesta.",
+            "caption": "Ese medio paso al despedirse dice más que su «ya hablamos».\nEn 1970 midieron a cuántos centímetros se quedaban las parejas después de una cita a ciegas.\nLa cifra clave: 45 cm. Y qué hacer si se acerca… o si se aparta.\n¿Un paso atrás quiere decir que no le gustas? Sí o no",
+            "comment_question": "¿Paso atrás = no le gustas? Sí o no",
+            "first_comment": "Dato extra: en ese estudio, un ordenador emparejaba a la gente por opiniones parecidas, y las parejas más afines fueron las que más se gustaron y más cerca se quedaron. ¿Paso atrás = no le gustas? Sí o no",
+            "hashtags": [
+              "citas",
+              "ligar",
+              "lenguajecorporal",
+              "señalesdeinteres",
+              "primeracita"
+            ],
+            "youtube_title": "El paso atrás que te dice si le gustas (o no)",
+            "youtube_description": "¿Cómo saber si le gustas al despedirte de una cita? La distancia a la que se queda lo dice antes que sus palabras.\nLenguaje corporal y señales de interés en una primera cita, según la psicología.\nEn 1970 unos psicólogos de Texas organizaron citas a ciegas y midieron la distancia entre las parejas al volver. Te contamos qué descubrieron, cuál es la línea de los 45 centímetros y qué hacer si se acerca y si se aparta, siempre sin presionar.\nFuentes: Byrne, Ervin y Lamberth (1970), Journal of Personality and Social Psychology; Edward T. Hall, «La dimensión oculta» (1966)."
+          }
+        ],
+        "book": {
+          "title": "La dimensión oculta",
+          "author": "Edward T. Hall",
+          "pitch": "El clásico que descubrió las distancias invisibles que marcan cuánto confiamos en alguien."
+        }
+      },
+      "part": 0,
+      "recycle": true
+    },
+    {
+      "series": {
+        "topic_candidates": [
+          {
             "topic": "Las frases ingeniosas para ligar son las que peor funcionan; ganan las directas y las inocuas, hasta el «¿estudias o trabajas?» (Kleinke 1986; Cunningham 1989, en bares reales)",
             "hook": "La frase ingeniosa que preparas para ligar es la peor.",
             "why": "Todo el mundo conoce un piropo cutre, se ríe y quiere saber qué decir en su lugar; divide entre los de frase graciosa y los directos.",
@@ -2725,7 +3671,6 @@
   ],
   "last_published": "2026-12-26T03:16:30+00:00",
   "scheduled": [
-    "2026-12-25T11:39:00+01:00",
     "2026-12-25T14:10:00+01:00",
     "2026-12-25T16:03:00+01:00",
     "2026-12-25T18:10:00+01:00",
