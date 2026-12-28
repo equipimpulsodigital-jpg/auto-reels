@@ -945,6 +945,22 @@
       }
     ],
     "job_id": "ffe702053e9b483cbe9284d4c468b6bc",
-    "request_id": "39853f3dab1b41fc9b73bca06b23a4c1"
+    "request_id": "39853f3dab1b41fc9b73bca06b23a4c1",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
   }
 ]
