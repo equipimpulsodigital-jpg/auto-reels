@@ -735,7 +735,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 302,
+        "views": 303,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -914,7 +914,7 @@
         "avg_watch_s": 12.0,
         "finish_pct": 15.3,
         "new_followers": 0,
-        "reach": 79
+        "reach": 109
       }
     }
   },
@@ -967,14 +967,14 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 38,
+        "views": 39,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.5,
-        "finish_pct": 12.5,
+        "avg_watch_s": 7.4,
+        "finish_pct": 12.2,
         "new_followers": 0,
-        "reach": 0
+        "reach": 36
       }
     }
   },
