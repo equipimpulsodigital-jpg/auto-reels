@@ -512,7 +512,7 @@
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.3,
+        "avg_watch_s": 7.0,
         "finish_pct": 5.0,
         "new_followers": 0,
         "reach": 226
@@ -571,7 +571,7 @@
         "avg_watch_s": 30.4,
         "finish_pct": 50.0,
         "new_followers": 0,
-        "reach": 0
+        "reach": 1
       }
     }
   },
@@ -863,7 +863,7 @@
         "avg_watch_s": 5.7,
         "finish_pct": 9.1,
         "new_followers": 0,
-        "reach": 0
+        "reach": 10
       }
     }
   },
@@ -908,22 +908,22 @@
     "request_id": "4b27c4d1445d46c6961ab46764909e72",
     "stats": {
       "instagram": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "reach": 0
+        "reach": 1
       },
       "tiktok": {
-        "views": 83,
+        "views": 84,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 3.7,
+        "avg_watch_s": 3.8,
         "finish_pct": 2.3,
         "new_followers": 0,
-        "reach": 0
+        "reach": 81
       }
     }
   },
@@ -1025,6 +1025,26 @@
       }
     ],
     "job_id": "bfd7d52764d64500a336cd32a3d411ae",
-    "request_id": "db4d4686497b4ff9822b94ece534a0b7"
+    "request_id": "db4d4686497b4ff9822b94ece534a0b7",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 0.7,
+        "finish_pct": 0.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   }
 ]
