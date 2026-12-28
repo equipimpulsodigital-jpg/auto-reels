@@ -227,7 +227,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 613,
+        "views": 616,
         "likes": 12,
         "comments": 0,
         "shares": 0,
@@ -514,7 +514,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 2.4,
+        "avg_watch_s": 2.3,
         "finish_pct": 2.1,
         "new_followers": 0,
         "reach": 217
@@ -626,7 +626,7 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 5,
+        "views": 6,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -861,7 +861,7 @@
         "avg_watch_s": 34.1,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 78
+        "reach": 81
       }
     }
   },
@@ -910,14 +910,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 23,
+        "views": 26,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 6.6,
-        "finish_pct": 7.7,
+        "avg_watch_s": 6.5,
+        "finish_pct": 11.8,
         "new_followers": 0,
-        "reach": 0
+        "reach": 2
       }
     }
   },
@@ -966,11 +966,11 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 31,
+        "views": 34,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.7,
+        "avg_watch_s": 1.6,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 0
@@ -1011,6 +1011,26 @@
       }
     ],
     "job_id": "a9b3c571ffba474bb328dc2d064dc3f3",
-    "request_id": "9454e111bdce482796443cc1e4ec0142"
+    "request_id": "9454e111bdce482796443cc1e4ec0142",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 228,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 3.0,
+        "finish_pct": 1.7,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   }
 ]
