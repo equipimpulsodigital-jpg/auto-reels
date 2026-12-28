@@ -224,9 +224,9 @@
         "comments": 0,
         "shares": 2,
         "avg_watch_s": 12.0,
-        "finish_pct": 18.1,
+        "finish_pct": 18.0,
         "new_followers": 0,
-        "reach": 540
+        "reach": 541
       }
     }
   },
@@ -391,10 +391,10 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 10.3,
+        "avg_watch_s": 8.0,
         "finish_pct": 0.0,
         "new_followers": 0,
-        "reach": 2
+        "reach": 3
       }
     }
   },
@@ -508,7 +508,7 @@
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 6.3,
-        "finish_pct": 7.0,
+        "finish_pct": 8.1,
         "new_followers": 0,
         "reach": 75
       }
@@ -735,7 +735,7 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 301,
+        "views": 302,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -854,7 +854,7 @@
         "avg_watch_s": 5.7,
         "finish_pct": 2.9,
         "new_followers": 0,
-        "reach": 0
+        "reach": 95
       }
     }
   },
@@ -914,7 +914,7 @@
         "avg_watch_s": 12.0,
         "finish_pct": 15.3,
         "new_followers": 0,
-        "reach": 0
+        "reach": 79
       }
     }
   },
@@ -967,12 +967,12 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 37,
+        "views": 38,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.7,
-        "finish_pct": 12.8,
+        "avg_watch_s": 7.5,
+        "finish_pct": 12.5,
         "new_followers": 0,
         "reach": 0
       }
@@ -1016,6 +1016,26 @@
       }
     ],
     "job_id": "37a47d95447b4d1eaf311b24c2bb7dfa",
-    "request_id": "af04c8ad954b4728ac030577c1a1c73b"
+    "request_id": "af04c8ad954b4728ac030577c1a1c73b",
+    "stats": {
+      "instagram": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "reach": 0
+      },
+      "tiktok": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "avg_watch_s": 32.4,
+        "finish_pct": 50.0,
+        "new_followers": 0,
+        "reach": 0
+      }
+    }
   }
 ]
