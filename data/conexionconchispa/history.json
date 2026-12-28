@@ -3623,7 +3623,7 @@
             "comments": 2,
             "shares": 1,
             "avg_watch_s": 21.0,
-            "view_pct": 66.2
+            "view_pct": 66.3
           },
           "tiktok": {
             "views": 0,
@@ -3644,7 +3644,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 17.6,
       "skip_pct": 30.7,
-      "view_pct": 66.2
+      "view_pct": 66.3
     },
     "recycled": [
       "2026-12-24"
@@ -4774,7 +4774,7 @@
             "comments": 1,
             "shares": 1,
             "avg_watch_s": 17.0,
-            "view_pct": 57.6
+            "view_pct": 57.2
           },
           "tiktok": {
             "views": 0,
@@ -4795,7 +4795,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 15.7,
       "skip_pct": 22.9,
-      "view_pct": 57.6
+      "view_pct": 57.2
     },
     "recycled": [
       "2026-12-20"
@@ -4836,7 +4836,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 16.0,
-            "view_pct": 50.3
+            "view_pct": 50.5
           },
           "tiktok": {
             "views": 0,
@@ -4862,7 +4862,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 15.8,
       "skip_pct": 27.8,
-      "view_pct": 50.3
+      "view_pct": 50.5
     }
   },
   {
@@ -4897,7 +4897,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 19.0,
-            "view_pct": 58.2
+            "view_pct": 58.3
           },
           "tiktok": {
             "views": 0,
@@ -4923,7 +4923,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 16.6,
       "skip_pct": 33.1,
-      "view_pct": 58.2
+      "view_pct": 58.3
     }
   },
   {
@@ -4958,7 +4958,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 15.0,
-            "view_pct": 47.9
+            "view_pct": 47.7
           },
           "tiktok": {
             "views": 0,
@@ -4979,7 +4979,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 15.2,
       "skip_pct": 24.2,
-      "view_pct": 47.9
+      "view_pct": 47.7
     }
   },
   {
@@ -5012,7 +5012,9 @@
             "views": 1115,
             "likes": 21,
             "comments": 2,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 20.0,
+            "view_pct": 55.0
           },
           "tiktok": {
             "views": 0,
@@ -5036,8 +5038,9 @@
       "shares": 0,
       "youtube_views": 1115,
       "updated": "2026-12-28",
-      "avg_watch_s": 17.9,
-      "skip_pct": 26.6
+      "avg_watch_s": 18.9,
+      "skip_pct": 26.6,
+      "view_pct": 55.0
     },
     "recycled": [
       "2026-12-27"
@@ -5076,7 +5079,9 @@
             "views": 931,
             "likes": 10,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 14.0,
+            "view_pct": 50.1
           },
           "tiktok": {
             "views": 0,
@@ -5095,8 +5100,9 @@
       "shares": 4,
       "youtube_views": 931,
       "updated": "2026-12-28",
-      "avg_watch_s": 12.8,
-      "skip_pct": 38.5
+      "avg_watch_s": 13.4,
+      "skip_pct": 38.5,
+      "view_pct": 50.1
     }
   },
   {
@@ -5130,8 +5136,8 @@
             "likes": 24,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 17.0,
-            "view_pct": 47.1
+            "avg_watch_s": 18.0,
+            "view_pct": 48.6
           },
           "tiktok": {
             "views": 0,
@@ -5155,9 +5161,9 @@
       "shares": 5,
       "youtube_views": 1077,
       "updated": "2026-12-28",
-      "avg_watch_s": 15.9,
+      "avg_watch_s": 16.4,
       "skip_pct": 27.5,
-      "view_pct": 47.1
+      "view_pct": 48.6
     }
   },
   {
@@ -5191,8 +5197,8 @@
             "likes": 29,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 21.0,
-            "view_pct": 67.8
+            "avg_watch_s": 20.0,
+            "view_pct": 67.7
           },
           "tiktok": {
             "views": 0,
@@ -5216,9 +5222,9 @@
       "shares": 2,
       "youtube_views": 1057,
       "updated": "2026-12-28",
-      "avg_watch_s": 16.8,
+      "avg_watch_s": 16.3,
       "skip_pct": 33.6,
-      "view_pct": 67.8
+      "view_pct": 67.7
     }
   },
   {
@@ -5383,7 +5389,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 16.0,
-            "view_pct": 56.6
+            "view_pct": 56.3
           },
           "tiktok": {
             "views": 0,
@@ -5404,7 +5410,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 16.8,
       "skip_pct": 33.3,
-      "view_pct": 56.6
+      "view_pct": 56.3
     }
   },
   {
@@ -5495,7 +5501,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 19.0,
-            "view_pct": 59.7
+            "view_pct": 59.6
           },
           "tiktok": {
             "views": 0,
@@ -5521,7 +5527,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 18.4,
       "skip_pct": 22.1,
-      "view_pct": 59.7
+      "view_pct": 59.6
     }
   },
   {
@@ -5668,12 +5674,12 @@
             "reach": 1119
           },
           "youtube": {
-            "views": 1531,
+            "views": 1538,
             "likes": 16,
             "comments": 2,
             "shares": 0,
-            "avg_watch_s": 24.0,
-            "view_pct": 79.6
+            "avg_watch_s": 23.0,
+            "view_pct": 76.8
           },
           "tiktok": {
             "views": 0,
@@ -5686,15 +5692,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 3013,
+      "views": 3020,
       "likes": 27,
       "comments": 3,
       "shares": 4,
-      "youtube_views": 1531,
+      "youtube_views": 1538,
       "updated": "2026-12-28",
-      "avg_watch_s": 19.6,
+      "avg_watch_s": 19.1,
       "skip_pct": 30.2,
-      "view_pct": 79.6
+      "view_pct": 76.8
     },
     "recycled": [
       "2026-12-17"
@@ -5852,7 +5858,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 16.0,
-            "view_pct": 50.9
+            "view_pct": 51.2
           },
           "tiktok": {
             "views": 0,
@@ -5878,7 +5884,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 13.9,
       "skip_pct": 37.9,
-      "view_pct": 50.9
+      "view_pct": 51.2
     }
   },
   {
@@ -8135,7 +8141,7 @@
             "reach": 271
           },
           "youtube": {
-            "views": 356,
+            "views": 357,
             "likes": 4,
             "comments": 1,
             "shares": 0,
@@ -8153,11 +8159,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 685,
+      "views": 686,
       "likes": 5,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 356,
+      "youtube_views": 357,
       "updated": "2026-12-28",
       "avg_watch_s": 14.5,
       "skip_pct": 37.0,
@@ -8356,8 +8362,7 @@
             "views": 0,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -8384,8 +8389,7 @@
       "youtube_views": 0,
       "updated": "2026-12-28",
       "avg_watch_s": 16.2,
-      "skip_pct": 18.5,
-      "view_pct": 0.0
+      "skip_pct": 18.5
     }
   },
   {
@@ -8505,7 +8509,7 @@
             "reach": 161
           },
           "youtube": {
-            "views": 816,
+            "views": 821,
             "likes": 19,
             "comments": 1,
             "shares": 0,
@@ -8528,11 +8532,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1003,
+      "views": 1008,
       "likes": 23,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 816,
+      "youtube_views": 821,
       "updated": "2026-12-28",
       "avg_watch_s": 16.0,
       "skip_pct": 31.9,
@@ -8736,8 +8740,7 @@
             "views": 2,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -8766,8 +8769,7 @@
       "youtube_views": 2,
       "updated": "2026-12-28",
       "avg_watch_s": 16.9,
-      "skip_pct": 24.3,
-      "view_pct": 0.0
+      "skip_pct": 24.3
     }
   },
   {
@@ -8814,7 +8816,7 @@
             "reach": 1033
           },
           "youtube": {
-            "views": 1252,
+            "views": 1253,
             "likes": 20,
             "comments": 2,
             "shares": 0,
@@ -8832,11 +8834,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2495,
+      "views": 2496,
       "likes": 24,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 1252,
+      "youtube_views": 1253,
       "updated": "2026-12-28",
       "avg_watch_s": 14.8,
       "skip_pct": 24.2,
@@ -10623,14 +10625,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2209,
+            "views": 2210,
             "likes": 14,
             "comments": 1,
             "shares": 4,
             "avg_watch_s": 18.2,
             "skip_pct": 21.4,
             "saves": 6,
-            "reach": 1691
+            "reach": 1692
           },
           "youtube": {
             "views": 113,
@@ -10653,7 +10655,7 @@
     "book": null,
     "number": 165,
     "stats": {
-      "views": 2322,
+      "views": 2323,
       "likes": 14,
       "comments": 2,
       "shares": 4,
@@ -10708,7 +10710,7 @@
             "reach": 1455
           },
           "youtube": {
-            "views": 1337,
+            "views": 1342,
             "likes": 19,
             "comments": 2,
             "shares": 3,
@@ -10733,11 +10735,11 @@
       "isbn": "9788466314916"
     },
     "stats": {
-      "views": 3092,
+      "views": 3097,
       "likes": 33,
       "comments": 3,
       "shares": 4,
-      "youtube_views": 1337,
+      "youtube_views": 1342,
       "updated": "2026-12-28",
       "avg_watch_s": 20.1,
       "skip_pct": 27.6,
@@ -11005,17 +11007,17 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2185,
+            "views": 2188,
             "likes": 22,
             "comments": 1,
             "shares": 6,
             "avg_watch_s": 16.6,
             "skip_pct": 39.3,
             "saves": 17,
-            "reach": 1657
+            "reach": 1659
           },
           "youtube": {
-            "views": 186,
+            "views": 194,
             "likes": 1,
             "comments": 1,
             "shares": 1,
@@ -11035,11 +11037,11 @@
     "book": null,
     "number": 170,
     "stats": {
-      "views": 2371,
+      "views": 2382,
       "likes": 23,
       "comments": 2,
       "shares": 7,
-      "youtube_views": 186,
+      "youtube_views": 194,
       "updated": "2026-12-28",
       "avg_watch_s": 18.8,
       "skip_pct": 39.3,
@@ -11400,9 +11402,7 @@
             "views": 4,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 29.0,
-            "view_pct": 95.5
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -11424,8 +11424,7 @@
       "youtube_views": 4,
       "updated": "2026-12-28",
       "avg_watch_s": 20.0,
-      "skip_pct": 32.8,
-      "view_pct": 95.5
+      "skip_pct": 32.8
     }
   },
   {
@@ -11613,14 +11612,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1244,
+            "views": 1245,
             "likes": 14,
             "comments": 1,
             "shares": 1,
-            "avg_watch_s": 11.4,
+            "avg_watch_s": 11.3,
             "skip_pct": 43.3,
             "saves": 13,
-            "reach": 1055
+            "reach": 1056
           },
           "youtube": {
             "views": 1042,
@@ -11647,7 +11646,7 @@
       "cover": "https://covers.openlibrary.org/b/id/12331152-M.jpg"
     },
     "stats": {
-      "views": 2286,
+      "views": 2287,
       "likes": 27,
       "comments": 3,
       "shares": 1,
@@ -12167,9 +12166,7 @@
             "views": 11,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 32.0,
-            "view_pct": 96.8
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -12196,8 +12193,7 @@
       "youtube_views": 11,
       "updated": "2026-12-28",
       "avg_watch_s": 15.1,
-      "skip_pct": 26.7,
-      "view_pct": 96.8
+      "skip_pct": 26.7
     }
   },
   {
@@ -12552,9 +12548,7 @@
             "views": 1,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 18.0,
-            "view_pct": 53.7
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -12581,8 +12575,7 @@
       "youtube_views": 1,
       "updated": "2026-12-28",
       "avg_watch_s": 14.9,
-      "skip_pct": 35.2,
-      "view_pct": 53.7
+      "skip_pct": 35.2
     }
   },
   {
@@ -12940,9 +12933,7 @@
             "views": 9,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 9.0,
-            "view_pct": 28.2
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -12969,8 +12960,7 @@
       "youtube_views": 9,
       "updated": "2026-12-28",
       "avg_watch_s": 10.2,
-      "skip_pct": 34.2,
-      "view_pct": 28.2
+      "skip_pct": 34.2
     }
   },
   {
@@ -13241,7 +13231,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 17.0,
-            "view_pct": 49.6
+            "view_pct": 49.7
           },
           "tiktok": {
             "views": 0,
@@ -13262,7 +13252,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 16.6,
       "skip_pct": 33.1,
-      "view_pct": 49.6
+      "view_pct": 49.7
     }
   },
   {
@@ -13460,8 +13450,8 @@
             "likes": 4,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 9.0,
-            "view_pct": 28.9
+            "avg_watch_s": 10.0,
+            "view_pct": 29.9
           },
           "tiktok": {
             "views": 0,
@@ -13485,9 +13475,9 @@
       "shares": 0,
       "youtube_views": 467,
       "updated": "2026-12-28",
-      "avg_watch_s": 11.9,
+      "avg_watch_s": 12.4,
       "skip_pct": 41.1,
-      "view_pct": 28.9
+      "view_pct": 29.9
     }
   },
   {
@@ -13539,7 +13529,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 13.0,
-            "view_pct": 38.5
+            "view_pct": 38.4
           },
           "tiktok": {
             "views": 0,
@@ -13560,7 +13550,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 12.8,
       "skip_pct": 28.7,
-      "view_pct": 38.5
+      "view_pct": 38.4
     }
   },
   {
@@ -13612,7 +13602,7 @@
             "comments": 2,
             "shares": 0,
             "avg_watch_s": 15.0,
-            "view_pct": 49.1
+            "view_pct": 51.4
           },
           "tiktok": {
             "views": 0,
@@ -13633,7 +13623,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 17.2,
       "skip_pct": 32.7,
-      "view_pct": 49.1
+      "view_pct": 51.4
     }
   },
   {
@@ -13674,9 +13664,9 @@
             "comments": 1,
             "shares": 3,
             "avg_watch_s": 15.3,
-            "skip_pct": 27.7,
+            "skip_pct": 27.8,
             "saves": 3,
-            "reach": 1074
+            "reach": 1076
           },
           "youtube": {
             "views": 1037,
@@ -13684,7 +13674,7 @@
             "comments": 2,
             "shares": 0,
             "avg_watch_s": 15.0,
-            "view_pct": 45.6
+            "view_pct": 45.5
           },
           "tiktok": {
             "views": 0,
@@ -13713,8 +13703,8 @@
       "youtube_views": 1037,
       "updated": "2026-12-28",
       "avg_watch_s": 15.2,
-      "skip_pct": 27.7,
-      "view_pct": 45.6
+      "skip_pct": 27.8,
+      "view_pct": 45.5
     }
   },
   {
@@ -13766,7 +13756,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 15.0,
-            "view_pct": 48.2
+            "view_pct": 48.3
           },
           "tiktok": {
             "views": 0,
@@ -13787,7 +13777,7 @@
       "updated": "2026-12-28",
       "avg_watch_s": 14.2,
       "skip_pct": 35.3,
-      "view_pct": 48.2
+      "view_pct": 48.3
     }
   },
   {
@@ -13911,7 +13901,8 @@
             "likes": 19,
             "comments": 1,
             "shares": 0,
-            "view_pct": 0.0
+            "avg_watch_s": 14.0,
+            "view_pct": 46.6
           },
           "tiktok": {
             "views": 0,
@@ -13930,9 +13921,9 @@
       "shares": 0,
       "youtube_views": 1166,
       "updated": "2026-12-28",
-      "avg_watch_s": 11.9,
+      "avg_watch_s": 12.9,
       "skip_pct": 30.9,
-      "view_pct": 0.0
+      "view_pct": 46.6
     }
   },
   {
@@ -13979,11 +13970,12 @@
             "reach": 1129
           },
           "youtube": {
-            "views": 1066,
+            "views": 1068,
             "likes": 14,
             "comments": 2,
             "shares": 0,
-            "view_pct": 0.0
+            "avg_watch_s": 68.0,
+            "view_pct": 190.2
           },
           "tiktok": {
             "views": 0,
@@ -13996,15 +13988,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 2426,
+      "views": 2428,
       "likes": 20,
       "comments": 3,
       "shares": 1,
-      "youtube_views": 1066,
+      "youtube_views": 1068,
       "updated": "2026-12-28",
-      "avg_watch_s": 14.4,
+      "avg_watch_s": 41.2,
       "skip_pct": 31.9,
-      "view_pct": 0.0
+      "view_pct": 190.2
     }
   },
   {
@@ -14124,11 +14116,12 @@
             "reach": 588
           },
           "youtube": {
-            "views": 1039,
+            "views": 1042,
             "likes": 14,
             "comments": 1,
             "shares": 0,
-            "view_pct": 0.0
+            "avg_watch_s": 16.0,
+            "view_pct": 61.7
           },
           "tiktok": {
             "views": 0,
@@ -14141,15 +14134,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 1760,
+      "views": 1763,
       "likes": 19,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1039,
+      "youtube_views": 1042,
       "updated": "2026-12-28",
-      "avg_watch_s": 12.6,
+      "avg_watch_s": 14.3,
       "skip_pct": 31.4,
-      "view_pct": 0.0
+      "view_pct": 61.7
     }
   },
   {
@@ -14200,7 +14193,8 @@
             "likes": 4,
             "comments": 1,
             "shares": 0,
-            "view_pct": 0.0
+            "avg_watch_s": 14.0,
+            "view_pct": 47.8
           },
           "tiktok": {
             "views": 0,
@@ -14224,9 +14218,9 @@
       "shares": 0,
       "youtube_views": 599,
       "updated": "2026-12-28",
-      "avg_watch_s": 6.3,
+      "avg_watch_s": 10.2,
       "skip_pct": 60.7,
-      "view_pct": 0.0
+      "view_pct": 47.8
     }
   },
   {
@@ -14277,7 +14271,8 @@
             "likes": 7,
             "comments": 1,
             "shares": 0,
-            "view_pct": 0.0
+            "avg_watch_s": 14.0,
+            "view_pct": 43.5
           },
           "tiktok": {
             "views": 0,
@@ -14296,9 +14291,9 @@
       "shares": 0,
       "youtube_views": 980,
       "updated": "2026-12-28",
-      "avg_watch_s": 11.5,
+      "avg_watch_s": 12.8,
       "skip_pct": 38.3,
-      "view_pct": 0.0
+      "view_pct": 43.5
     }
   },
   {
@@ -14345,11 +14340,12 @@
             "reach": 1066
           },
           "youtube": {
-            "views": 1089,
+            "views": 1090,
             "likes": 15,
             "comments": 1,
             "shares": 0,
-            "view_pct": 0.0
+            "avg_watch_s": 43.0,
+            "view_pct": 144.5
           },
           "tiktok": {
             "views": 0,
@@ -14369,15 +14365,15 @@
       "isbn": "9788401376702"
     },
     "stats": {
-      "views": 2332,
+      "views": 2333,
       "likes": 19,
       "comments": 2,
       "shares": 3,
-      "youtube_views": 1089,
+      "youtube_views": 1090,
       "updated": "2026-12-28",
-      "avg_watch_s": 11.7,
+      "avg_watch_s": 27.4,
       "skip_pct": 38.7,
-      "view_pct": 0.0
+      "view_pct": 144.5
     }
   },
   {
@@ -14652,8 +14648,8 @@
             "reach": 1031
           },
           "youtube": {
-            "views": 912,
-            "likes": 11,
+            "views": 998,
+            "likes": 14,
             "comments": 1,
             "shares": 0,
             "view_pct": 0.0
@@ -14674,11 +14670,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2094,
-      "likes": 14,
+      "views": 2180,
+      "likes": 17,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 912,
+      "youtube_views": 998,
       "updated": "2026-12-28",
       "avg_watch_s": 11.8,
       "skip_pct": 35.0,
@@ -14879,7 +14875,7 @@
             "reach": 1049
           },
           "youtube": {
-            "views": 1031,
+            "views": 1033,
             "likes": 28,
             "comments": 1,
             "shares": 0,
@@ -14901,11 +14897,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2286,
+      "views": 2288,
       "likes": 35,
       "comments": 2,
       "shares": 2,
-      "youtube_views": 1031,
+      "youtube_views": 1033,
       "updated": "2026-12-28",
       "avg_watch_s": 10.9,
       "skip_pct": 37.3,
@@ -14956,7 +14952,7 @@
             "reach": 479
           },
           "youtube": {
-            "views": 457,
+            "views": 458,
             "likes": 4,
             "comments": 1,
             "shares": 0,
@@ -14978,11 +14974,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 996,
+      "views": 997,
       "likes": 8,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 457,
+      "youtube_views": 458,
       "updated": "2026-12-28",
       "avg_watch_s": 8.8,
       "skip_pct": 45.4,
@@ -15013,31 +15009,31 @@
             "request_id": "77898274f7ca451a8d3bd3a1fc6fcbf8",
             "stats": {
               "instagram": {
-                "views": 5,
+                "views": 0,
                 "likes": 0,
-                "comments": 1,
-                "shares": 0,
-                "reach": 0
+                "comments": 0,
+                "shares": 0
               }
             }
           }
         ],
         "stats": {
           "instagram": {
-            "views": 147,
+            "views": 148,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 11.9,
-            "skip_pct": 32.0,
+            "avg_watch_s": 12.2,
+            "skip_pct": 32.6,
             "saves": 0,
-            "reach": 128
+            "reach": 130
           },
           "youtube": {
             "views": 608,
             "likes": 7,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15055,14 +15051,15 @@
       "looked_up": true
     },
     "stats": {
-      "views": 755,
+      "views": 756,
       "likes": 7,
       "comments": 2,
       "shares": 0,
       "youtube_views": 608,
       "updated": "2026-12-28",
-      "avg_watch_s": 11.9,
-      "skip_pct": 32.0
+      "avg_watch_s": 12.2,
+      "skip_pct": 32.6,
+      "view_pct": 0.0
     }
   },
   {
@@ -15093,27 +15090,28 @@
                 "likes": 0,
                 "comments": 1,
                 "shares": 0,
-                "reach": 0
+                "reach": 5
               }
             }
           }
         ],
         "stats": {
           "instagram": {
-            "views": 1214,
+            "views": 1215,
             "likes": 8,
             "comments": 1,
             "shares": 1,
             "avg_watch_s": 11.3,
             "skip_pct": 23.5,
             "saves": 3,
-            "reach": 1057
+            "reach": 1058
           },
           "youtube": {
             "views": 1002,
             "likes": 20,
             "comments": 2,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15126,14 +15124,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 2216,
+      "views": 2217,
       "likes": 28,
       "comments": 3,
       "shares": 1,
       "youtube_views": 1002,
       "updated": "2026-12-28",
       "avg_watch_s": 11.3,
-      "skip_pct": 23.5
+      "skip_pct": 23.5,
+      "view_pct": 0.0
     }
   },
   {
@@ -15170,20 +15169,21 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1409,
+            "views": 1412,
             "likes": 5,
             "comments": 1,
             "shares": 1,
-            "avg_watch_s": 15.8,
+            "avg_watch_s": 15.7,
             "skip_pct": 27.2,
-            "saves": 6,
-            "reach": 1088
+            "saves": 7,
+            "reach": 1091
           },
           "youtube": {
-            "views": 9,
+            "views": 10,
             "likes": 0,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15198,14 +15198,15 @@
     "book": null,
     "number": 225,
     "stats": {
-      "views": 1418,
+      "views": 1422,
       "likes": 5,
       "comments": 2,
       "shares": 1,
-      "youtube_views": 9,
+      "youtube_views": 10,
       "updated": "2026-12-28",
-      "avg_watch_s": 15.8,
-      "skip_pct": 27.2
+      "avg_watch_s": 15.7,
+      "skip_pct": 27.2,
+      "view_pct": 0.0
     }
   },
   {
@@ -15243,20 +15244,21 @@
         ],
         "stats": {
           "instagram": {
-            "views": 797,
+            "views": 1205,
             "likes": 3,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 11.5,
-            "skip_pct": 37.8,
-            "saves": 1,
-            "reach": 651
+            "avg_watch_s": 12.6,
+            "skip_pct": 34.5,
+            "saves": 2,
+            "reach": 1011
           },
           "youtube": {
-            "views": 909,
+            "views": 910,
             "likes": 14,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15274,14 +15276,15 @@
       "looked_up": true
     },
     "stats": {
-      "views": 1706,
+      "views": 2115,
       "likes": 17,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 909,
+      "youtube_views": 910,
       "updated": "2026-12-28",
-      "avg_watch_s": 11.5,
-      "skip_pct": 37.8
+      "avg_watch_s": 12.6,
+      "skip_pct": 34.5,
+      "view_pct": 0.0
     }
   },
   {
@@ -15319,20 +15322,21 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1219,
+            "views": 1223,
             "likes": 3,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 11.6,
-            "skip_pct": 29.6,
+            "skip_pct": 29.7,
             "saves": 7,
-            "reach": 1078
+            "reach": 1081
           },
           "youtube": {
-            "views": 714,
+            "views": 722,
             "likes": 11,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15345,14 +15349,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 1933,
+      "views": 1945,
       "likes": 14,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 714,
+      "youtube_views": 722,
       "updated": "2026-12-28",
       "avg_watch_s": 11.6,
-      "skip_pct": 29.6
+      "skip_pct": 29.7,
+      "view_pct": 0.0
     }
   },
   {
@@ -15390,20 +15395,21 @@
         ],
         "stats": {
           "instagram": {
-            "views": 365,
-            "likes": 6,
+            "views": 701,
+            "likes": 9,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 9.2,
-            "skip_pct": 33.7,
+            "avg_watch_s": 11.4,
+            "skip_pct": 27.7,
             "saves": 1,
-            "reach": 309
+            "reach": 583
           },
           "youtube": {
-            "views": 585,
+            "views": 587,
             "likes": 3,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15421,14 +15427,15 @@
       "looked_up": true
     },
     "stats": {
-      "views": 950,
-      "likes": 9,
+      "views": 1288,
+      "likes": 12,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 585,
+      "youtube_views": 587,
       "updated": "2026-12-28",
-      "avg_watch_s": 9.2,
-      "skip_pct": 33.7
+      "avg_watch_s": 11.4,
+      "skip_pct": 27.7,
+      "view_pct": 0.0
     }
   },
   {
@@ -15466,14 +15473,21 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1290,
+            "views": 1299,
             "likes": 10,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 12.1,
             "skip_pct": 41.0,
             "saves": 4,
-            "reach": 1048
+            "reach": 1056
+          },
+          "youtube": {
+            "views": 86,
+            "likes": 2,
+            "comments": 1,
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -15486,14 +15500,15 @@
     ],
     "book": null,
     "stats": {
-      "views": 1290,
-      "likes": 10,
-      "comments": 1,
+      "views": 1385,
+      "likes": 12,
+      "comments": 2,
       "shares": 0,
-      "youtube_views": 0,
+      "youtube_views": 86,
       "updated": "2026-12-28",
       "avg_watch_s": 12.1,
-      "skip_pct": 41.0
+      "skip_pct": 41.0,
+      "view_pct": 0.0
     }
   },
   {
