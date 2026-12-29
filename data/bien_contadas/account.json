@@ -238,22 +238,22 @@
   "latest": {
     "instagram": {
       "followers": 19,
-      "reach": 50914,
-      "views": 68610,
-      "impressions": 68610,
-      "profileViews": 817
+      "reach": 49653,
+      "views": 66966,
+      "impressions": 66966,
+      "profileViews": 803
     },
     "youtube": {
       "followers": 131,
       "reach": 0,
-      "impressions": 77301,
+      "impressions": 77498,
       "profileViews": 0
     },
     "tiktok": {
       "followers": 7,
-      "reach": 794,
-      "impressions": 1117,
-      "profileViews": 45
+      "reach": 1028,
+      "impressions": 1137,
+      "profileViews": 46
     }
   }
 }
