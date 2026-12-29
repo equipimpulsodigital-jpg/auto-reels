@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autorización completada</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0b0b0b; color:#f5f2ec;
+           display:flex; min-height:100vh; align-items:center; justify-content:center; margin:0; }
+    main { max-width: 32rem; padding: 2rem; text-align:center; }
+    code { background:#1b1b1b; padding:.15rem .35rem; border-radius:.25rem; word-break:break-all; }
+    p { line-height:1.5; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Autorización completada</h1>
+  <p>Ya puedes cerrar esta pestaña. La publicación automática ha recogido el permiso.</p>
+  <p id="estado"></p>
+  <noscript><p>El código de autorización está en la barra de direcciones de esta página.</p></noscript>
+</main>
+<script>
+  // Esta página no guarda ni envía nada: solo muestra si Google devolvió un código o un error.
+  // El código se lee de la propia URL desde la herramienta que hizo la autorización.
+  (function () {
+    var q = new URLSearchParams(window.location.search);
+    var el = document.getElementById('estado');
+    if (q.get('error')) {
+      el.textContent = 'Google devolvió un error: ' + q.get('error');
+    } else if (q.get('code')) {
+      el.textContent = 'Código recibido correctamente.';
+    } else {
+      el.textContent = 'No hay ningún código en esta dirección.';
+    }
+  })();
+</script>
+</body>
+</html>

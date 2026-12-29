@@ -79,6 +79,14 @@ jobs:
         env:
           UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
           TZ: Europe/Madrid
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_BIEN_CONTADAS: ${{ secrets.YT_REFRESH_BIEN_CONTADAS }}
+          YT_REFRESH_ELANECDOTARIO: ${{ secrets.YT_REFRESH_ELANECDOTARIO }}
+          YT_REFRESH_CONEXIONCONCHISPA: ${{ secrets.YT_REFRESH_CONEXIONCONCHISPA }}
+          YT_REFRESH_LACABEZAPORDENTRO: ${{ secrets.YT_REFRESH_LACABEZAPORDENTRO }}
+          YT_REFRESH_YSICIENCIA: ${{ secrets.YT_REFRESH_YSICIENCIA }}
+
         run: |
           ARGS=()
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then ARGS+=(--dry-run); fi

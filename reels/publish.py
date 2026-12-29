@@ -11,6 +11,7 @@ from typing import TYPE_CHECKING, Optional
 import requests
 
 from .config import env
+from . import yt_api
 if TYPE_CHECKING:  # solo para anotaciones: así «--status» no necesita la animación
     from .script import Part
 
@@ -69,6 +70,10 @@ def publish_youtube(video: Path, title: str, description: str, tags: list[str], 
                     scheduled_at: Optional[datetime] = None, thumb: Optional[Path] = None) -> dict:
     """Vídeo largo solo en YouTube (recopilaciones), programado a la hora indicada."""
     pcfg = cfg["publish"]
+    if yt_api.configured(cfg):  # API oficial de YouTube, sin pasar por Upload-Post
+        return {"success": True,
+                "youtube": yt_api.upload(video, title[:100], _yt_desc(description), list(tags), cfg,
+                                         scheduled_at=scheduled_at, thumb=thumb)}
     ai = "true" if pcfg.get("label_as_ai", False) else "false"
     fields = [("user", cfg["channel"]["profile"]), ("platform[]", "youtube"), ("title", title[:100]),
               ("youtube_title", title[:100]), ("youtube_description", _yt_desc(description)),
@@ -187,6 +192,27 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
     brand = cfg["channel"].get("hashtag", "")
     caption = _caption(script, total_parts, book and bool(cfg["channel"].get("links_page", True)), brand, tag_line)
 
+    # YouTube va directo con su API si el canal tiene credenciales; el resto sigue en Upload-Post.
+    direct_yt = "youtube" in platforms and yt_api.configured(cfg)
+    yt_result: Optional[dict] = None
+    if direct_yt:
+        follow = (f"\n\n▶ Sígueme para la parte {script.part_number + 1}." if script.part_number < total_parts else "")
+        if not follow and tag_line:
+            follow = f"\n\n▶ {tag_line}"
+        desc = f"{_clean(script.youtube_description)}{follow}\n\n{_hashtags(script, brand)}"
+        cover = video.parent / "portada.jpg"
+        yt_result = yt_api.upload(
+            video, script.youtube_title[:100], _yt_desc(desc),
+            [t.lstrip("#") for t in script.hashtags], cfg, scheduled_at=scheduled_at,
+            thumb=cover if (cover.exists() and pcfg.get("youtube_thumbnail", False)) else None,
+            playlist_id=playlist_id)
+        platforms = [p for p in platforms if p != "youtube"]
+
+    if not platforms:  # canal solo de YouTube: no hace falta llamar a Upload-Post
+        return {"success": True, "youtube": yt_result,
+                "final_status": {"status": "scheduled" if scheduled_at is not None else "completed",
+                                 "results": [yt_result]}}
+
     fields: list[tuple[str, str]] = [("user", ch["profile"]), ("title", script.youtube_title[:100])]
     fields += [("platform[]", p) for p in platforms]
     fields.append(("external_id", idempotency_key))
@@ -243,6 +269,9 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
     if scheduled_at is not None:
         ok = bool(result.get("success", True)) and bool(result.get("job_id") or result.get("request_id"))
         result["final_status"] = {"status": "scheduled" if ok else "failed", "results": []}
+        if yt_result:
+            result["final_status"]["results"].append(yt_result)
+            result["youtube"] = yt_result
         return result
 
     request_id = result.get("request_id")
@@ -251,6 +280,11 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
         result["final_status"] = wait_for_status(request_id, headers, interval=45)
     else:
         result["final_status"] = _sync_status(result)
+    if yt_result:
+        fs = result.get("final_status") or {}
+        fs.setdefault("results", []).append(yt_result)
+        result["final_status"] = fs
+        result["youtube"] = yt_result
     return result
 
 

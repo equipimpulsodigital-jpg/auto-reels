@@ -65,6 +65,13 @@ jobs:
     timeout-minutes: 350   # el máximo de GitHub es 360
     env:
       CH: ${{ matrix.channel }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_BIEN_CONTADAS: ${{ secrets.YT_REFRESH_BIEN_CONTADAS }}
+      YT_REFRESH_ELANECDOTARIO: ${{ secrets.YT_REFRESH_ELANECDOTARIO }}
+      YT_REFRESH_CONEXIONCONCHISPA: ${{ secrets.YT_REFRESH_CONEXIONCONCHISPA }}
+      YT_REFRESH_LACABEZAPORDENTRO: ${{ secrets.YT_REFRESH_LACABEZAPORDENTRO }}
+      YT_REFRESH_YSICIENCIA: ${{ secrets.YT_REFRESH_YSICIENCIA }}
       HORIZON: ${{ inputs.mode == 'noche' && '44' || contains(fromJSON('["17 0 * * *","43 2 * * *","29 4 * * *"]'), github.event.schedule) && '44' || '12' }}
     steps:
       # Siempre la última versión de main (no la del momento en que se lanzó): si una ejecución espera en cola a que

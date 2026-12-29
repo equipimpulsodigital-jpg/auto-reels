@@ -26,6 +26,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_BIEN_CONTADAS: ${{ secrets.YT_REFRESH_BIEN_CONTADAS }}
+      YT_REFRESH_ELANECDOTARIO: ${{ secrets.YT_REFRESH_ELANECDOTARIO }}
+      YT_REFRESH_CONEXIONCONCHISPA: ${{ secrets.YT_REFRESH_CONEXIONCONCHISPA }}
+      YT_REFRESH_LACABEZAPORDENTRO: ${{ secrets.YT_REFRESH_LACABEZAPORDENTRO }}
+      YT_REFRESH_YSICIENCIA: ${{ secrets.YT_REFRESH_YSICIENCIA }}
       OWNER: ${{ github.repository_owner }}
     steps:
       - uses: actions/checkout@v4

@@ -1,0 +1,91 @@
+# Migración de YouTube a su API propia (estado)
+
+Objetivo: los cinco canales publican en YouTube sin Upload-Post. Instagram y TikTok quedan
+aparcados (Joan, 29 dic 18:09 y 18:44). Nada de pagos.
+
+## Hecho (local, sin subir al repo)
+
+- `reels/yt_api.py` (nuevo): refresh token por canal -> access token; subida reanudable
+  (`uploadType=resumable`, `part=snippet,status`); programación con `status.publishAt` +
+  `privacyStatus=private` (requisito de la API, comprobado en la doc el 29 dic);
+  `containsSyntheticMedia` cuando `label_as_ai`; miniatura con `thumbnails.set`;
+  lista de reproducción opcional; `views()` con `videos.list` para el resumen diario.
+- `reels/publish.py`: `publish()` manda YouTube directo si `yt_api.configured(cfg)` y deja el
+  resto de redes en Upload-Post; si el canal es solo YouTube no llama a Upload-Post.
+  `publish_youtube()` (recopilaciones) también va directo.
+- `config.yaml`: los cinco canales pasan a `platforms: [youtube]`.
+- Probado en local con mocks: canal solo YouTube (programado y ya) y canal mixto.
+
+## Nombres de secretos en GitHub
+
+- `YT_CLIENT_ID`, `YT_CLIENT_SECRET`
+- `YT_REFRESH_BIEN_CONTADAS`, `YT_REFRESH_ELANECDOTARIO`, `YT_REFRESH_CONEXIONCONCHISPA`,
+  `YT_REFRESH_LACABEZAPORDENTRO`, `YT_REFRESH_YSICIENCIA`
+  (nombre = `YT_REFRESH_` + nombre del canal en mayúsculas)
+
+## Pendiente
+
+1. GitHub: enlace de vault enviado a Main el 29 dic 18:45 (usuario + contraseña de la cuenta
+   dueña de equipimpulsodigital-jpg). Sin eso no se sube nada.
+2. Google Cloud: proyecto en una cuenta de marca (biencontadas14@gmail.com, decisión de Main),
+   YouTube Data API v3, pantalla de consentimiento publicada en producción, cliente OAuth web.
+   Redirect URI: probar primero una URL de GitHub Pages del propio repo; si Google exige dominio
+   verificado, usar motordigital.cat (DNS por DonDominio, lo puedo hacer yo).
+3. Autorizar los cinco canales (contraseñas en el vault) y guardar los refresh tokens como secretos.
+4. Workflow: pasar los secretos nuevos al paso «Generar y publicar» y a `--stats`.
+5. Revisar `reels/health.py`: hoy mira `state.json`, no Upload-Post, así que debería seguir bien;
+   confirmar que el pipeline apunta las franjas programadas en `state.json` al publicar en YouTube.
+6. Prueba real: un vídeo programado en un canal, comprobando que aparece en YouTube a su hora.
+
+## Cuidado
+
+- Los pasos previos del workflow que llaman a Upload-Post (`--status`, `--retry`, `--stats`,
+  `--unlabel`, `--autodm`, `--accounts`) pasaron sin error en la ejecución #334 aunque las
+  subidas estén pausadas; no se tocan hasta ver el primer run nuevo.
+- Nada de publicar de más: el volumen es el de siempre (5 franjas por canal).
+
+## Estado Google Cloud (29 dic 18:56)
+
+- Proyecto: `auto-reels-publisher-519217`, cuenta biencontadas14@gmail.com, sin organización.
+- YouTube Data API v3: **habilitada**.
+- Google Auth Platform: configurada. App "auto-reels", tipo de usuario **External**, correo de
+  asistencia y de contacto biencontadas14@gmail.com.
+- Cliente OAuth web nº2 (el válido): `959432174754-l0cpt3l0i70cos78sl55m9u9cchnuvgb.apps.googleusercontent.com`,
+  redirect `https://equipimpulsodigital-jpg.github.io/auto-reels/oauth2callback.html`.
+  Credenciales en `.local/yt_oauth_client.json` (ignorado por git, no se sube).
+- Cliente OAuth nº1 (`…7pfrrujo8l8altdbbov3m3o18oaa1jp1`): se creó pero su secreto se perdió al cerrar
+  el diálogo; borrarlo para no confundir.
+- **Bloqueo**: la app sigue en "Testing" y para publicarla en producción Google exige completar la
+  página Branding, que pide dominios autorizados. El redirect está en github.io, que no podemos
+  verificar en Search Console (no controlamos la raíz del dominio). Opciones:
+  1. Dominio propio: motordigital.cat, verificado con un TXT en DonDominio (tengo el login en el vault)
+     y redirect en `https://motordigital.cat/oauth2callback`. Toca un dominio de Joan → avisar a Main.
+  2. Dejar la app en Testing: los refresh tokens caducan a los 7 días y habría que reautorizar los
+     cinco canales cada semana. No vale.
+
+## Actualización 29 dic 19:30 (estado real)
+
+- Cliente OAuth nº1 **borrado**. Queda solo `auto-reels-2`, con redirect
+  `https://oauth.torna.cat/oauth2callback.html` (el de github.io ya no está en el cliente).
+- Dominio: `torna.cat` verificado en Search Console, pero la propiedad estaba creada con la cuenta
+  historiaslocas1234@gmail.com, no con la dueña del proyecto Cloud. Se añadió biencontadas14@gmail.com
+  como **Owner** de `sc-domain:torna.cat`. Ya aparece `torna.cat` como dominio autorizado.
+- Páginas listas en `docs/`: `index.html` (qué hace la app), `privacidad.html`, `oauth2callback.html`.
+  Español, sin nombre personal ni Motor Digital. Pendiente de publicarlas en `oauth.torna.cat`.
+- **Bloqueo actual**: la página Branding no guarda "Application home page" ni "privacy policy".
+  Se rellenan, se guarda, se recarga y vuelven vacías (probado con `https://oauth.torna.cat/` y con
+  `https://torna.cat/`, que sí resuelve; también con keystrokes). Sin eso, Audience dice
+  «To publish your app, you must complete your configuration on the Branding page» y la app sigue en Testing.
+  Sospecha principal: el dominio autorizado `equipimpulsodigital-jpg.github.io` sigue en la lista y el
+  botón de borrar no lo quita (Google lo vuelve a poner). Puede venir del cliente nº1 borrado (restaurable
+  30 días). Siguiente intento: publicar las páginas y repetir; si sigue, usar el Centro de verificación.
+
+### Orden para la siguiente sesión
+
+1. Vault GitHub (Joan) → push de la rama con `reels/yt_api.py`, `publish.py`, `config.yaml`,
+   `docs/` y los workflows ya cableados con los secretos `YT_*`.
+2. Activar Pages en el repo (source `/docs`) y dominio propio `oauth.torna.cat`
+   (CNAME `oauth` → `equipimpulsodigital-jpg.github.io` en DonDominio).
+3. Repetir Branding → publicar app a producción.
+4. Autorizar los cinco canales de Google (config-c), guardar los cinco refresh tokens como secretos.
+5. Un vídeo programado de prueba en un canal.
