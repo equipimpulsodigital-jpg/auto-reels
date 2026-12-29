@@ -967,12 +967,12 @@
         "reach": 1
       },
       "tiktok": {
-        "views": 41,
+        "views": 45,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 7.2,
-        "finish_pct": 11.9,
+        "avg_watch_s": 6.6,
+        "finish_pct": 10.6,
         "new_followers": 0,
         "reach": 36
       }
@@ -1027,14 +1027,14 @@
         "reach": 0
       },
       "tiktok": {
-        "views": 3,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 32.4,
-        "finish_pct": 50.0,
+        "avg_watch_s": 10.0,
+        "finish_pct": 11.1,
         "new_followers": 0,
-        "reach": 0
+        "reach": 2
       }
     }
   }
