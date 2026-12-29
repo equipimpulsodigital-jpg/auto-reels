@@ -89,3 +89,34 @@ aparcados (Joan, 29 dic 18:09 y 18:44). Nada de pagos.
 3. Repetir Branding → publicar app a producción.
 4. Autorizar los cinco canales de Google (config-c), guardar los cinco refresh tokens como secretos.
 5. Un vídeo programado de prueba en un canal.
+
+## Estado 29 dic 20:05 (tras el vault de GitHub)
+
+- Código subido a `main` (commit ab7b6ea) con el PAT de GitHub (caduca 28 ene 2027).
+- GitHub Pages ya estaba activo en `/docs`; ahora sirve el sitio y se le puso el dominio propio
+  `oauth.torna.cat`. DNS creado en DonDominio: CNAME `oauth` → `equipimpulsodigital-jpg.github.io`.
+  `http://oauth.torna.cat/` responde 200 con la página; el certificado HTTPS todavía no está emitido
+  (GitHub tarda entre minutos y una hora).
+- Branding de Google: **sigue sin guardar** "Application home page" ni "privacy policy". Probado con
+  `https://oauth.torna.cat/` (aún sin HTTPS), `http://oauth.torna.cat/` (200) y `https://torna.cat/`
+  (200 y dominio verificado): en los tres casos se guarda, se recarga y vuelven vacías. Audience sigue
+  diciendo que falta esa configuración, así que la app no se puede publicar.
+  Sospecha: el dominio autorizado `equipimpulsodigital-jpg.github.io` no se puede borrar (el botón no
+  hace nada) y bloquea el guardado. Siguiente prueba, por orden: (1) reintentar cuando el HTTPS de
+  oauth.torna.cat esté listo; (2) crear un proyecto nuevo limpio y repetir allí cliente + branding.
+- Autorización de canales: probado con `lavendadunaexperiencia` → «Access blocked: torna.cat has not
+  completed the Google verification process… only developer-approved testers». Es decir, en Testing
+  hay que añadir las cuentas como **usuarios de prueba** (Audience → Test users) antes de autorizar.
+  Con `biencontadas14` (dueña del proyecto) el consentimiento pide **passkey** y no ofrece contraseña:
+  habrá que ver si desaparece con la app publicada.
+
+## 29 dic 20:10 — donde queda
+
+- Usuarios de prueba anadidos (6 cuentas). El consentimiento ya no da "Access blocked": aparece el aviso
+  de app no verificada y, tras Continuar, la pantalla de permisos de YouTube.
+- lavendadunaexperiencia ya autorizo la app (marque los dos permisos y Continue). No pude capturar el
+  codigo porque el redirect es https://oauth.torna.cat/... y el certificado HTTPS de GitHub Pages aun no
+  esta emitido: el navegador rechaza la URL y no deja leer el code.
+- Siguiente intento (sin volver a tocar permisos): cuando haya HTTPS, abrir el consentimiento con
+  prompt=none&login_hint=<cuenta>; devuelve el codigo directamente porque el permiso ya esta dado.
+- Branding sigue sin guardar las dos URLs. Sin eso no hay publicacion en produccion.
