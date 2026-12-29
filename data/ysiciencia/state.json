@@ -4994,10 +4994,7 @@
     }
   ],
   "last_published": "2026-12-26T02:38:38+00:00",
-  "scheduled": [
-    "2026-12-27T18:04:00+01:00",
-    "2026-12-27T21:06:00+01:00"
-  ],
+  "scheduled": [],
   "since_recycle": 4,
   "reply_monitors": [
     {
