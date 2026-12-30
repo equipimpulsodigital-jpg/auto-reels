@@ -7,28 +7,37 @@
   <style>
     body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0b0b0b; color:#f5f2ec;
            display:flex; min-height:100vh; align-items:center; justify-content:center; margin:0; }
-    main { max-width: 32rem; padding: 2rem; text-align:center; }
-    code { background:#1b1b1b; padding:.15rem .35rem; border-radius:.25rem; word-break:break-all; }
+    main { max-width: 34rem; padding: 1.5rem; text-align:center; }
+    code { display:block; background:#1b1b1b; padding:.9rem; border-radius:.4rem; word-break:break-all;
+           font-size:.95rem; margin:1rem 0; }
+    button { background:#2f7d5a; color:#fff; border:0; padding:.7rem 1.2rem; border-radius:.4rem; font-size:1rem; }
     p { line-height:1.5; }
+    .small { color:#8b857a; font-size:.85rem; }
   </style>
 </head>
 <body>
 <main>
   <h1>Autorización completada</h1>
-  <p>Ya puedes cerrar esta pestaña. La publicación automática ha recogido el permiso.</p>
-  <p id="estado"></p>
-  <noscript><p>El código de autorización está en la barra de direcciones de esta página.</p></noscript>
+  <p>El permiso está dado. Copia el código de abajo y mándalo tal cual por el chat donde lo pediste.</p>
+  <code id="codigo">—</code>
+  <button id="copiar" type="button">Copiar código</button>
+  <p class="small">Caduca en unos minutos. Si ya lo has enviado, puedes cerrar esta pestaña.</p>
 </main>
 <script>
-  // Esta página no guarda ni envía nada: solo muestra si Google devolvió un código o un error.
-  // El código se lee de la propia URL desde la herramienta que hizo la autorización.
+  // Esta página no guarda ni envía nada: solo enseña el código que Google ha puesto en la dirección.
   (function () {
     var q = new URLSearchParams(window.location.search);
-    var el = document.getElementById('estado');
+    var el = document.getElementById('codigo');
+    var code = q.get('code');
     if (q.get('error')) {
-      el.textContent = 'Google devolvió un error: ' + q.get('error');
-    } else if (q.get('code')) {
-      el.textContent = 'Código recibido correctamente.';
+      el.textContent = 'Error de Google: ' + q.get('error');
+    } else if (code) {
+      el.textContent = code;
+      document.getElementById('copiar').addEventListener('click', function () {
+        navigator.clipboard.writeText(code).then(function () {
+          document.getElementById('copiar').textContent = 'Copiado';
+        });
+      });
     } else {
       el.textContent = 'No hay ningún código en esta dirección.';
     }
