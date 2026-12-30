@@ -1292,10 +1292,12 @@
       "new_followers": 0
     },
     "recycled": [
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-30"
     ],
     "recycled_hooks": [
-      "Salvó a cientos de enemigos. Y su recompensa fue la cárcel."
+      "Salvó a cientos de enemigos. Y su recompensa fue la cárcel.",
+      "Si hubieras sido preso en Alcalá en 1936, le deberías la vida."
     ]
   },
   {
@@ -12460,7 +12462,85 @@
     "topic": "Terremoto de Andalucía (25-XII-1884, Alhama de Granada y Arenas del Rey): unos 800 muertos, supervivientes a la intemperie bajo la nieve, la visita de Alfonso XII en enero de 1885 enfermo de tuberculosis en secreto, su muerte en noviembre de 1885 y el hijo que nació ya siendo rey.",
     "series_title": "Navidad de 1884: el terremoto y el rey que fue a la nieve",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T16:02:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:02:56+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 168,
+    "format": "crimen_historico",
+    "topic": "Robo del Códice Calixtino de la catedral de Santiago (julio de 2011) sin puertas forzadas; hallado en julio de 2012 en el garaje del electricista despedido tras 25 años, junto a más de un millón de euros en efectivo; condenado a 10 años en 2015.",
+    "series_title": "El robo del Códice Calixtino",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T18:01:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:12:44+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "format": "personaje_olvidado",
+    "topic": "Melchor Rodríguez, el «Ángel Rojo»: el anarquista que en diciembre de 1936 impidió que una turba linchara a unos 1.500 presos en Alcalá de Henares, al que Franco encarceló y en cuyo entierro de 1972 se juntaron anarquistas y franquistas, con la bandera rojinegra y un padrenuestro.",
+    "series_title": "El Ángel Rojo: el anarquista que salvó a sus enemigos",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T20:52:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:21:27+00:00"
+      }
+    ],
+    "recycled_from": "2026-11-22",
+    "book": {
+      "title": "El ángel rojo",
+      "author": "Alfonso Domingo",
+      "pitch": "La vida de Melchor Rodríguez, el anarquista que se jugó la piel por salvar a sus enemigos.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/12878934-M.jpg",
+      "isbn": "9788492573639"
+    },
+    "number": 169
+  },
+  {
+    "date": "2026-12-30",
+    "number": 170,
+    "format": "error_historico",
+    "topic": "Tercer Tratado de San Ildefonso (1-X-1800): Carlos IV devuelve la Luisiana a Francia a cambio del reino de Etruria para su hija y su yerno, con la promesa de Napoleón de no cederla; venta a EE. UU. (1803, 15 millones de dólares), protesta española ignorada, la bandera francesa veinte días en Nueva Orleans y Etruria suprimida en 1807.",
+    "series_title": "Luisiana: el imperio que España cambió por una promesa",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T10:07:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:30:59+00:00"
+      }
+    ],
     "book": null
   }
 ]
