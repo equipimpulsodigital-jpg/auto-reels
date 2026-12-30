@@ -27,9 +27,20 @@ def _env(name: str, default: str = "") -> str:
     return (os.environ.get(name) or default).strip()
 
 
+def channel_key(cfg: dict) -> str:
+    """Clave del canal para nombres de secreto y de archivo: el id (o el perfil), nunca el nombre visible.
+
+    Ojo: `name` es el nombre de cara al público («Archivo del Misterio»), y con él los secretos
+    salían como YT_REFRESH_ARCHIVO DEL MISTERIO, que no existe: el canal se quedaba sin
+    credenciales y la publicación caía en Upload-Post sin avisar.
+    """
+    ch = cfg.get("channel", {})
+    return str(ch.get("id") or ch.get("profile") or ch.get("name") or "")
+
+
 def token_env_for(channel: str) -> str:
     """Nombre del secreto con el refresh token del canal (bien_contadas -> YT_REFRESH_BIEN_CONTADAS)."""
-    return "YT_REFRESH_" + channel.upper().replace("-", "_")
+    return "YT_REFRESH_" + channel.upper().replace("-", "_").replace(" ", "_")
 
 
 def configured(cfg: dict) -> bool:
@@ -39,15 +50,14 @@ def configured(cfg: dict) -> bool:
         return False
     if not (_env("YT_CLIENT_ID") and _env("YT_CLIENT_SECRET")):
         return False
-    return bool(_env(token_env_for(ch["name"])))
+    return bool(_env(token_env_for(channel_key(cfg))))
 
 
 def access_token(cfg: dict) -> str:
     """Cambia el refresh token del canal por un access token válido una hora."""
-    ch = cfg["channel"]
-    refresh = _env(token_env_for(ch["name"]))
+    refresh = _env(token_env_for(channel_key(cfg)))
     if not refresh:
-        raise RuntimeError(f"Falta el secreto {token_env_for(ch['name'])} (refresh token de YouTube)")
+        raise RuntimeError(f"Falta el secreto {token_env_for(channel_key(cfg))} (refresh token de YouTube)")
     r = requests.post(TOKEN_URL, data={
         "client_id": _env("YT_CLIENT_ID"),
         "client_secret": _env("YT_CLIENT_SECRET"),

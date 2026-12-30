@@ -29,9 +29,15 @@ def _env(name: str, default: str = "") -> str:
     return (os.environ.get(name) or default).strip()
 
 
+def channel_key(cfg: dict) -> str:
+    """Clave del canal (id o perfil), nunca el nombre visible."""
+    ch = cfg.get("channel", {})
+    return str(ch.get("id") or ch.get("profile") or ch.get("name") or "")
+
+
 def token_env_for(channel: str) -> str:
     """Nombre del secreto con el token de la cuenta (bien_contadas -> IG_TOKEN_BIEN_CONTADAS)."""
-    return "IG_TOKEN_" + channel.upper().replace("-", "_")
+    return "IG_TOKEN_" + channel.upper().replace("-", "_").replace(" ", "_")
 
 
 def app_credentials() -> tuple[str, str]:
@@ -54,7 +60,7 @@ def configured(cfg: dict) -> bool:
     if not ch.get("instagram_direct", True):
         return False
     app_id, app_secret = app_credentials()
-    return bool(app_id and app_secret and token_for(ch["name"]))
+    return bool(app_id and app_secret and token_for(channel_key(cfg)))
 
 
 def authorize_url(state: str, redirect_uri: str) -> str:
@@ -156,10 +162,9 @@ def publish_container(ig_id: str, container_id: str, token: str) -> str:
 def upload(video: Path, caption: str, cfg: dict, video_url: str,
            share_to_feed: bool = True) -> dict:
     """Sube un reel: contenedor, espera a que esté listo y publicación."""
-    ch = cfg["channel"]
-    tok = token_for(ch["name"])
+    tok = token_for(channel_key(cfg))
     if not tok:
-        raise RuntimeError(f"Falta el secreto {token_env_for(ch['name'])} (token de Instagram)")
+        raise RuntimeError(f"Falta el secreto {token_env_for(channel_key(cfg))} (token de Instagram)")
     who = me(tok)
     ig_id = str(who.get("user_id") or who.get("id"))
     container = create_container(ig_id, video_url, caption, tok, share_to_feed=share_to_feed)

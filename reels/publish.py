@@ -178,7 +178,7 @@ def _review_record(video: Path, cfg: dict, video_id: str, scheduled_at: datetime
     Genera una hoja de fotogramas (para mirar el vídeo de verdad, no el nombre del archivo) y un
     JSON con el id, el canal y la hora prevista. Nada se publica hasta que esa hoja se aprueba.
     """
-    ch = cfg["channel"]["name"]
+    ch = yt_api.channel_key(cfg)
     REVISION_DIR.mkdir(parents=True, exist_ok=True)
     base = REVISION_DIR / f"{ch}-{video_id or 'sin-id'}"
     sheet = base.with_suffix(".jpg")
@@ -234,6 +234,11 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
 
     # YouTube va directo con su API si el canal tiene credenciales; el resto sigue en Upload-Post.
     direct_yt = "youtube" in platforms and yt_api.configured(cfg)
+    if "youtube" in platforms and not direct_yt:
+        # Antes, sin credenciales, el canal caía en Upload-Post (de pago y en pausa) y las franjas
+        # se perdían sin decir por qué. Mejor parar aquí con el motivo claro.
+        raise RuntimeError(f"YouTube directo sin configurar para {yt_api.channel_key(cfg)}: "
+                           f"falta el secreto {yt_api.token_env_for(yt_api.channel_key(cfg))}")
     yt_result: Optional[dict] = None
     if direct_yt:
         follow = (f"\n\n▶ Sígueme para la parte {script.part_number + 1}." if script.part_number < total_parts else "")
