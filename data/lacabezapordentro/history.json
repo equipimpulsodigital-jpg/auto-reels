@@ -10175,7 +10175,77 @@
     "topic": "Archivo de la causa contra Barrabés (caso Begoña Gómez) con un auto del 5-11-2026 que se conoce el 25-12; Max Pradera habla de «pucherazo cognitivo» y de que la derecha ganó el 29-N «con trampa»; siguen abiertos el juicio con jurado de Begoña Gómez y la investigación de la Fiscalía Europea",
     "series_title": "El auto de Barrabés y el «pucherazo cognitivo»",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T16:11:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:04:37+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 169,
+    "format": "dicho_vs_dato",
+    "topic": "Dicho vs dato: la cifra viral de 300.000 millones comprometidos por Sánchez en campaña (The Objective, 30-12-2026), de los que ~220.000 son autorizaciones de deuda para las CCAA, frente a los ~30.000 millones en 16 decretos que contó El Debate",
+    "series_title": "300.000 millones en campaña: ¿le sobra un cero?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T18:09:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:15:09+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 170,
+    "format": "cotilleo",
+    "topic": "Ana Obregón cuenta en ¡Hola! (30-12-2026) su reconciliación con Antonia Dell'Atte («somos dos madres que hemos luchado por nuestros hijos») tras pedirle perdón en Instagram el 3-11-2026 por acusarla en 2021 de falsificar una denuncia contra Lequio; Antonia compartió el perdón; Ana dice de Lequio «Me he pasado la vida defendiéndole»",
+    "series_title": "Ana Obregón y Antonia Dell'Atte: la paz (y la frase sobre Lequio)",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T21:04:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:25:55+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 171,
+    "format": "dicho_vs_dato",
+    "topic": "Dicho vs dato: la sospecha de fraude en Melilla el 29-N (71 % de votantes del PP ve indicios, Target Point) frente a la sentencia del Supremo del 29-12-2026: ningún indicio objetivo, PSOE 20.149, PP 15.368 (4.781 de diferencia) y Vox 3.701; Abascal acata pero no descarta el TC",
+    "series_title": "Melilla, el «pucherazo» y la sentencia del Supremo",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T10:02:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:36:24+00:00"
+      }
+    ],
     "book": null
   }
 ]
