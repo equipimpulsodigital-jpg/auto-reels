@@ -858,7 +858,7 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 33.8,
+        "avg_watch_s": 32.3,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 82
@@ -914,8 +914,8 @@
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 6.3,
-        "finish_pct": 10.8,
+        "avg_watch_s": 5.5,
+        "finish_pct": 9.5,
         "new_followers": 0,
         "reach": 27
       }
@@ -967,10 +967,10 @@
       },
       "tiktok": {
         "views": 36,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
-        "avg_watch_s": 1.7,
+        "avg_watch_s": 1.4,
         "finish_pct": 0.0,
         "new_followers": 0,
         "reach": 32
@@ -1027,7 +1027,7 @@
         "comments": 0,
         "shares": 0,
         "avg_watch_s": 3.0,
-        "finish_pct": 1.7,
+        "finish_pct": 1.6,
         "new_followers": 0,
         "reach": 226
       }

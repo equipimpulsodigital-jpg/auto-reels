@@ -3993,7 +3993,7 @@
             "reach": 104
           },
           "youtube": {
-            "views": 926,
+            "views": 927,
             "likes": 13,
             "comments": 1,
             "shares": 0,
@@ -4015,11 +4015,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1271,
+      "views": 1272,
       "likes": 20,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 926,
+      "youtube_views": 927,
       "updated": "2026-12-30",
       "avg_watch_s": 10.0,
       "skip_pct": 35.9,
@@ -4780,7 +4780,7 @@
             "view_pct": 52.3
           },
           "tiktok": {
-            "views": 149,
+            "views": 150,
             "likes": 7,
             "comments": 1,
             "shares": 0,
@@ -4794,7 +4794,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 1345,
+      "views": 1346,
       "likes": 23,
       "comments": 4,
       "shares": 0,
@@ -5597,7 +5597,7 @@
             "reach": 22
           },
           "youtube": {
-            "views": 969,
+            "views": 970,
             "likes": 13,
             "comments": 2,
             "shares": 0,
@@ -5619,11 +5619,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1621,
+      "views": 1622,
       "likes": 33,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 969,
+      "youtube_views": 970,
       "updated": "2026-12-30",
       "skip_pct": 31.8,
       "avg_watch_s": 10.3,
@@ -6032,7 +6032,13 @@
       "view_pct": 57.4,
       "finish_pct": 2.1,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-30"
+    ],
+    "recycled_hooks": [
+      "Unos cien muertos. Y nadie sabe qué animal los mató."
+    ]
   },
   {
     "date": "2026-12-13",
@@ -6326,7 +6332,9 @@
             "views": 12,
             "likes": 0,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 9.0,
+            "view_pct": 21.2
           },
           "tiktok": {
             "views": 257,
@@ -6353,6 +6361,7 @@
       "updated": "2026-12-30",
       "avg_watch_s": 9.7,
       "skip_pct": 22.5,
+      "view_pct": 21.2,
       "finish_pct": 3.2,
       "new_followers": 0
     }
@@ -6955,7 +6964,7 @@
             "reach": 1
           },
           "youtube": {
-            "views": 874,
+            "views": 875,
             "likes": 22,
             "comments": 1,
             "shares": 0,
@@ -6977,11 +6986,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 906,
+      "views": 907,
       "likes": 24,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 874,
+      "youtube_views": 875,
       "updated": "2026-12-30",
       "skip_pct": 100.0,
       "avg_watch_s": 16.0,
@@ -8874,7 +8883,7 @@
             "reach": 147
           },
           "youtube": {
-            "views": 119,
+            "views": 120,
             "likes": 1,
             "comments": 1,
             "shares": 0,
@@ -8896,11 +8905,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 563,
+      "views": 564,
       "likes": 10,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 119,
+      "youtube_views": 120,
       "updated": "2026-12-30",
       "avg_watch_s": 12.1,
       "skip_pct": 36.2,
@@ -8965,7 +8974,7 @@
             "likes": 10,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 4.0,
+            "avg_watch_s": 3.9,
             "finish_pct": 2.1,
             "new_followers": 0,
             "reach": 655
@@ -9044,7 +9053,7 @@
             "likes": 5,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.0,
+            "avg_watch_s": 4.9,
             "finish_pct": 3.5,
             "new_followers": 0,
             "reach": 287
@@ -9066,7 +9075,7 @@
       "youtube_views": 281,
       "updated": "2026-12-30",
       "skip_pct": 42.9,
-      "avg_watch_s": 9.0,
+      "avg_watch_s": 8.9,
       "view_pct": 39.7,
       "finish_pct": 3.5,
       "new_followers": 0
@@ -9510,9 +9519,7 @@
             "views": 9,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 10.0,
-            "view_pct": 31.5
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -9538,7 +9545,6 @@
       "youtube_views": 9,
       "updated": "2026-12-30",
       "skip_pct": 37.5,
-      "view_pct": 31.5,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -10001,12 +10007,12 @@
             "view_pct": 17.0
           },
           "tiktok": {
-            "views": 230,
+            "views": 231,
             "likes": 8,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.9,
-            "finish_pct": 5.8,
+            "avg_watch_s": 6.7,
+            "finish_pct": 5.7,
             "new_followers": 0,
             "reach": 218
           }
@@ -10015,7 +10021,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 257,
+      "views": 258,
       "likes": 8,
       "comments": 3,
       "shares": 0,
@@ -10023,8 +10029,8 @@
       "updated": "2026-12-30",
       "skip_pct": 50.0,
       "view_pct": 17.0,
-      "avg_watch_s": 6.9,
-      "finish_pct": 5.8,
+      "avg_watch_s": 6.7,
+      "finish_pct": 5.7,
       "new_followers": 0
     }
   },
@@ -10158,12 +10164,12 @@
             "view_pct": 36.5
           },
           "tiktok": {
-            "views": 85,
+            "views": 87,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.3,
-            "finish_pct": 4.6,
+            "avg_watch_s": 5.9,
+            "finish_pct": 4.3,
             "new_followers": 0,
             "reach": 73
           }
@@ -10172,16 +10178,16 @@
     ],
     "book": null,
     "stats": {
-      "views": 279,
+      "views": 281,
       "likes": 3,
       "comments": 3,
       "shares": 0,
       "youtube_views": 14,
       "updated": "2026-12-30",
-      "avg_watch_s": 7.8,
+      "avg_watch_s": 7.6,
       "skip_pct": 42.7,
       "view_pct": 36.5,
-      "finish_pct": 4.6,
+      "finish_pct": 4.3,
       "new_followers": 0
     }
   },
@@ -10241,7 +10247,7 @@
             "likes": 2,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 3.5,
+            "avg_watch_s": 3.3,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 52
@@ -10264,7 +10270,7 @@
       "youtube_views": 96,
       "updated": "2026-12-30",
       "skip_pct": 55.6,
-      "avg_watch_s": 8.8,
+      "avg_watch_s": 8.7,
       "view_pct": 41.8,
       "finish_pct": 0.0,
       "new_followers": 0
@@ -10325,6 +10331,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
+            "avg_watch_s": 0.2,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 0
@@ -10405,7 +10412,7 @@
             "likes": 0,
             "comments": 0,
             "shares": 0,
-            "avg_watch_s": 0.6,
+            "avg_watch_s": 0.4,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 0
@@ -10484,8 +10491,8 @@
             "likes": 1,
             "comments": 0,
             "shares": 0,
-            "avg_watch_s": 3.8,
-            "finish_pct": 1.9,
+            "avg_watch_s": 3.6,
+            "finish_pct": 1.8,
             "new_followers": 0,
             "reach": 89
           }
@@ -10500,10 +10507,10 @@
       "shares": 0,
       "youtube_views": 492,
       "updated": "2026-12-30",
-      "avg_watch_s": 24.0,
+      "avg_watch_s": 23.9,
       "skip_pct": 29.9,
       "view_pct": 202.7,
-      "finish_pct": 1.9,
+      "finish_pct": 1.8,
       "new_followers": 0
     }
   },
@@ -10563,7 +10570,7 @@
             "likes": 3,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 3.9,
+            "avg_watch_s": 3.8,
             "finish_pct": 1.6,
             "new_followers": 0,
             "reach": 235
@@ -10642,7 +10649,7 @@
             "likes": 7,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 4.9,
+            "avg_watch_s": 4.7,
             "finish_pct": 2.8,
             "new_followers": 0,
             "reach": 223
@@ -10659,7 +10666,7 @@
       "youtube_views": 201,
       "updated": "2026-12-30",
       "skip_pct": 41.7,
-      "avg_watch_s": 8.9,
+      "avg_watch_s": 8.8,
       "view_pct": 36.7,
       "finish_pct": 2.8,
       "new_followers": 0
@@ -10711,8 +10718,7 @@
             "views": 0,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 229,
@@ -10739,7 +10745,6 @@
       "updated": "2026-12-30",
       "avg_watch_s": 12.6,
       "skip_pct": 40.8,
-      "view_pct": 0.0,
       "finish_pct": 1.6,
       "new_followers": 0
     }
@@ -10801,7 +10806,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 3.5,
-            "finish_pct": 2.0,
+            "finish_pct": 1.9,
             "new_followers": 0,
             "reach": 230
           }
@@ -10819,7 +10824,7 @@
       "avg_watch_s": 25.5,
       "skip_pct": 34.7,
       "view_pct": 54.8,
-      "finish_pct": 2.0,
+      "finish_pct": 1.9,
       "new_followers": 0
     }
   },
@@ -10879,6 +10884,7 @@
             "likes": 0,
             "comments": 1,
             "shares": 0,
+            "avg_watch_s": 0.1,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 0
@@ -10948,15 +10954,17 @@
             "views": 1155,
             "likes": 5,
             "comments": 2,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 15.0,
+            "view_pct": 44.2
           },
           "tiktok": {
-            "views": 58,
+            "views": 59,
             "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 3.9,
-            "finish_pct": 3.3,
+            "avg_watch_s": 3.4,
+            "finish_pct": 2.9,
             "new_followers": 0,
             "reach": 54
           }
@@ -10965,15 +10973,16 @@
     ],
     "book": null,
     "stats": {
-      "views": 1257,
+      "views": 1258,
       "likes": 7,
       "comments": 4,
       "shares": 0,
       "youtube_views": 1155,
       "updated": "2026-12-30",
       "skip_pct": 47.1,
-      "avg_watch_s": 3.9,
-      "finish_pct": 3.3,
+      "avg_watch_s": 9.2,
+      "view_pct": 44.2,
+      "finish_pct": 2.9,
       "new_followers": 0
     }
   },
@@ -11031,8 +11040,8 @@
             "likes": 2,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.9,
-            "finish_pct": 5.9,
+            "avg_watch_s": 6.2,
+            "finish_pct": 5.3,
             "new_followers": 0,
             "reach": 75
           }
@@ -11047,9 +11056,9 @@
       "shares": 0,
       "youtube_views": 462,
       "updated": "2026-12-30",
-      "avg_watch_s": 9.2,
+      "avg_watch_s": 8.8,
       "skip_pct": 29.9,
-      "finish_pct": 5.9,
+      "finish_pct": 5.3,
       "new_followers": 0
     }
   },
@@ -11099,17 +11108,15 @@
             "views": 5,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 15.0,
-            "view_pct": 46.2
+            "shares": 0
           },
           "tiktok": {
             "views": 81,
-            "likes": 3,
+            "likes": 4,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 3.3,
-            "finish_pct": 3.5,
+            "avg_watch_s": 3.1,
+            "finish_pct": 3.3,
             "new_followers": 0,
             "reach": 75
           }
@@ -11126,15 +11133,14 @@
     "number": 156,
     "stats": {
       "views": 260,
-      "likes": 4,
+      "likes": 5,
       "comments": 3,
       "shares": 0,
       "youtube_views": 5,
       "updated": "2026-12-30",
-      "avg_watch_s": 7.6,
+      "avg_watch_s": 7.5,
       "skip_pct": 27.3,
-      "view_pct": 46.2,
-      "finish_pct": 3.5,
+      "finish_pct": 3.3,
       "new_followers": 0
     }
   },
@@ -11191,10 +11197,10 @@
           },
           "tiktok": {
             "views": 1,
-            "likes": 0,
+            "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 1.4,
+            "avg_watch_s": 0.7,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 1
@@ -11205,7 +11211,7 @@
     "book": null,
     "stats": {
       "views": 139,
-      "likes": 2,
+      "likes": 3,
       "comments": 3,
       "shares": 0,
       "youtube_views": 125,
@@ -11270,11 +11276,11 @@
           },
           "tiktok": {
             "views": 79,
-            "likes": 0,
+            "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 6.4,
-            "finish_pct": 10.3,
+            "avg_watch_s": 5.7,
+            "finish_pct": 9.1,
             "new_followers": 0,
             "reach": 76
           }
@@ -11284,15 +11290,15 @@
     "book": null,
     "stats": {
       "views": 509,
-      "likes": 1,
+      "likes": 2,
       "comments": 3,
       "shares": 0,
       "youtube_views": 291,
       "updated": "2026-12-30",
-      "avg_watch_s": 9.6,
+      "avg_watch_s": 9.3,
       "skip_pct": 37.0,
       "view_pct": 37.5,
-      "finish_pct": 10.3,
+      "finish_pct": 9.1,
       "new_followers": 0
     }
   },
@@ -11343,15 +11349,14 @@
             "views": 111,
             "likes": 2,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 1,
-            "likes": 0,
+            "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.6,
+            "avg_watch_s": 0.7,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 0
@@ -11362,13 +11367,12 @@
     "book": null,
     "stats": {
       "views": 129,
-      "likes": 2,
+      "likes": 3,
       "comments": 3,
       "shares": 0,
       "youtube_views": 111,
       "updated": "2026-12-30",
       "skip_pct": 41.2,
-      "view_pct": 0.0,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -11420,15 +11424,14 @@
             "views": 127,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 45,
-            "likes": 2,
+            "likes": 3,
             "comments": 0,
             "shares": 0,
-            "avg_watch_s": 3.7,
+            "avg_watch_s": 3.2,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 45
@@ -11439,13 +11442,12 @@
     "book": null,
     "stats": {
       "views": 197,
-      "likes": 2,
+      "likes": 3,
       "comments": 2,
       "shares": 0,
       "youtube_views": 127,
       "updated": "2026-12-30",
       "skip_pct": 23.8,
-      "view_pct": 0.0,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -11496,16 +11498,15 @@
             "views": 5,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 38,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.0,
-            "finish_pct": 2.6,
+            "avg_watch_s": 4.8,
+            "finish_pct": 2.5,
             "new_followers": 0,
             "reach": 34
           }
@@ -11524,8 +11525,7 @@
       "updated": "2026-12-30",
       "avg_watch_s": 10.5,
       "skip_pct": 31.6,
-      "view_pct": 0.0,
-      "finish_pct": 2.6,
+      "finish_pct": 2.5,
       "new_followers": 0
     }
   },
@@ -11576,16 +11576,15 @@
             "views": 84,
             "likes": 1,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 31,
-            "likes": 0,
+            "likes": 1,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 5.3,
-            "finish_pct": 3.1,
+            "avg_watch_s": 4.9,
+            "finish_pct": 2.9,
             "new_followers": 0,
             "reach": 29
           }
@@ -11602,14 +11601,13 @@
     },
     "stats": {
       "views": 117,
-      "likes": 1,
+      "likes": 2,
       "comments": 3,
       "shares": 0,
       "youtube_views": 84,
       "updated": "2026-12-30",
       "skip_pct": 50.0,
-      "view_pct": 0.0,
-      "finish_pct": 3.1,
+      "finish_pct": 2.9,
       "new_followers": 0
     }
   },
@@ -11660,15 +11658,14 @@
             "views": 83,
             "likes": 1,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 6,
-            "likes": 1,
+            "likes": 2,
             "comments": 1,
             "shares": 1,
-            "avg_watch_s": 4.1,
+            "avg_watch_s": 2.5,
             "finish_pct": 0.0,
             "new_followers": 0,
             "reach": 1
@@ -11679,14 +11676,13 @@
     "book": null,
     "stats": {
       "views": 298,
-      "likes": 3,
+      "likes": 4,
       "comments": 3,
       "shares": 1,
       "youtube_views": 83,
       "updated": "2026-12-30",
       "avg_watch_s": 21.2,
       "skip_pct": 38.4,
-      "view_pct": 0.0,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -11808,5 +11804,73 @@
       "pitch": "Un novelista y un periodista se meten tanto en el caso que acaban siendo ellos los investigados.",
       "looked_up": true
     }
+  },
+  {
+    "date": "2026-12-30",
+    "number": 169,
+    "format": "ultimo_rastro",
+    "topic": "Vuelo 571 de la Fuerza Aérea Uruguaya (13/10/1972), historia real de «La sociedad de la nieve»: el aviso «pasando Curicó», la búsqueda suspendida oída por radio y la nota de Parrado lanzada con una piedra al arriero Sergio Catalán",
+    "series_title": "Los Andes: el aviso de radio que lo empezó todo",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T15:53:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T12:36:26+00:00"
+      }
+    ],
+    "book": {
+      "title": "La sociedad de la nieve",
+      "author": "Pablo Vierci",
+      "pitch": "Los dieciséis supervivientes cuentan con sus propias palabras los 72 días en la cordillera.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/13561378-M.jpg",
+      "isbn": "9788418584732"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "number": 170,
+    "format": "caso_famoso",
+    "topic": "Asesinatos de Hwaseong (1986-1991), inspiración de «Memories of Murder» de Bong Joon-ho: la mirada final a cámara para el asesino, el ADN de 2019 que señaló a Lee Choon-jae (preso desde 1994), el inocente Yoon Sung-yeo con 20 años de cárcel y la prescripción",
+    "series_title": "La historia real de «Crónica de un asesino en serie»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T17:58:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T12:51:41+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "format": "caso_famoso",
+    "topic": "La Bestia del Gévaudan (1764-1767): el lobo de Antoine exhibido en Versalles, el regreso de los ataques, la bestia abatida por Jean Chastel y su cadáver enterrado podrido sin identificar",
+    "series_title": "La Bestia del Gévaudan: la historia real de «El pacto de los lobos»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T21:02:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:04:03+00:00"
+      }
+    ],
+    "recycled_from": "2026-12-13",
+    "book": null,
+    "number": 171
   }
 ]
