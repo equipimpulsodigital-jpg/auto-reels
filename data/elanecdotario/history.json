@@ -944,10 +944,12 @@
       "view_pct": 53.9
     },
     "recycled": [
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-30"
     ],
     "recycled_hooks": [
-      "Treinta noches de exorcismo. Y los curas lo apuntaron todo."
+      "Treinta noches de exorcismo. Y los curas lo apuntaron todo.",
+      "Si hubieras dormido en esa casa, habrías oído arañar la pared."
     ]
   },
   {
@@ -11696,11 +11698,115 @@
     "topic": "Juicios de Salem (1692): Giles Corey aplastado con piedras por negarse a declarar, Martha Corey ahorcada y la exoneración de Elizabeth Johnson Jr. en 2022 gracias a una clase de instituto; historia real de «Las brujas de Salem»",
     "series_title": "La historia real de Las brujas de Salem",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T16:01:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:04:06+00:00"
+      }
+    ],
     "book": {
       "title": "Las brujas de Salem",
       "author": "Arthur Miller",
-      "pitch": "La obra que convirtió la caza de brujas de 1692 en una advertencia que sigue vigente."
+      "pitch": "La obra que convirtió la caza de brujas de 1692 en una advertencia que sigue vigente.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/13862675-M.jpg",
+      "isbn": "9788483105276"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "number": 165,
+    "format": "enigma",
+    "topic": "Lago Roopkund (Himalaya): cientos de esqueletos hallados en 1942, la teoría del granizo y el ADN de 2019 que reveló dos grupos (sur de Asia y Mediterráneo) muertos con unos mil años de diferencia",
+    "series_title": "El lago de los esqueletos de Roopkund",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T18:09:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:14:08+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "format": "caso_famoso",
+    "topic": "El exorcismo de Roland Doe (1949) que inspiró «El exorcista»: era un niño y, según investigadores, acabó trabajando para la NASA",
+    "series_title": "El niño real de El exorcista",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T21:12:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:23:01+00:00"
+      }
+    ],
+    "recycled_from": "2026-11-22",
+    "book": {
+      "title": "El exorcista",
+      "author": "William Peter Blatty",
+      "pitch": "La novela que nació de un caso real de 1949 y aterrorizó al mundo.",
+      "looked_up": true
+    },
+    "number": 166
+  },
+  {
+    "date": "2026-12-30",
+    "number": 167,
+    "format": "caso_famoso",
+    "topic": "Tragedia del faro de los Smalls (Gales, c. 1801): Thomas Howell ata el ataúd de Thomas Griffith fuera del faro, el brazo del muerto parece saludar a los barcos y nace la regla de tres fareros; inspiración de «El faro» (2019)",
+    "series_title": "El farero y el muerto que saludaba: la historia real de «El faro»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T09:52:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:32:51+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 168,
+    "format": "caso_sin_resolver",
+    "topic": "Monstruo de Florencia (1968-1985): el niño Natalino, de 6 años, llega de madrugada con los calcetines limpios tras el primer crimen, el marido condenado y la misma Beretta del 22 que vuelve a matar con él en la cárcel; 16 muertos y la pistola nunca hallada",
+    "series_title": "El Monstruo de Florencia: el niño que llamó a la puerta",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T11:52:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:43:17+00:00"
+      }
+    ],
+    "book": {
+      "title": "El monstruo de Florencia",
+      "author": "Douglas Preston y Mario Spezi",
+      "pitch": "Un novelista y un periodista se meten tanto en el caso que acaban siendo ellos los investigados.",
+      "looked_up": true
     }
   }
 ]
