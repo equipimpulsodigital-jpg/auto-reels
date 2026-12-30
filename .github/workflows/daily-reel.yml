@@ -72,6 +72,15 @@ jobs:
       YT_REFRESH_CONEXIONCONCHISPA: ${{ secrets.YT_REFRESH_CONEXIONCONCHISPA }}
       YT_REFRESH_LACABEZAPORDENTRO: ${{ secrets.YT_REFRESH_LACABEZAPORDENTRO }}
       YT_REFRESH_YSICIENCIA: ${{ secrets.YT_REFRESH_YSICIENCIA }}
+      # Instagram directo (API oficial de Meta, login de empresa de Instagram). Cada cuenta tiene su token de 60 días.
+      IG_APP_ID: ${{ secrets.IG_APP_ID }}
+      IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
+      IG_TOKEN_BIEN_CONTADAS: ${{ secrets.IG_TOKEN_BIEN_CONTADAS }}
+      IG_TOKEN_ELANECDOTARIO: ${{ secrets.IG_TOKEN_ELANECDOTARIO }}
+      IG_TOKEN_CONEXIONCONCHISPA: ${{ secrets.IG_TOKEN_CONEXIONCONCHISPA }}
+      IG_TOKEN_LACABEZAPORDENTRO: ${{ secrets.IG_TOKEN_LACABEZAPORDENTRO }}
+      IG_TOKEN_YSICIENCIA: ${{ secrets.IG_TOKEN_YSICIENCIA }}
+      MEDIA_REPO_TOKEN: ${{ secrets.MEDIA_REPO_TOKEN }}   # repositorio público donde Instagram descarga el vídeo
       HORIZON: ${{ inputs.mode == 'noche' && '44' || contains(fromJSON('["17 0 * * *","43 2 * * *","29 4 * * *"]'), github.event.schedule) && '44' || '12' }}
     steps:
       # Siempre la última versión de main (no la del momento en que se lanzó): si una ejecución espera en cola a que

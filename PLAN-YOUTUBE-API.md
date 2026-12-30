@@ -142,3 +142,43 @@ aparcados (Joan, 29 dic 18:09 y 18:44). Nada de pagos.
 - La página `docs/oauth2callback.html` ahora enseña el código para copiarlo: es la vía para autorizar
   una cuenta cuyo passkey esté en el móvil de Joan.
 - Pendiente: la primera ejecución con la puerta de revisión (cron 13:40) y mirar las hojas de fotogramas.
+
+## 30 dic 11:30 — Instagram por la API oficial (preparado, sin conectar todavía)
+
+Meta no pide página de Facebook si se usa el flujo «Instagram API with Instagram Login»
+(login de empresa de Instagram). Hace falta una app de Meta de tipo Empresa, y el permiso de
+cada cuenta. Con las cinco cuentas propias basta el acceso estándar: la app se queda en modo
+desarrollo y no hay que pasar revisión ni pagar nada.
+
+Ya hecho (no necesita a Joan):
+- `reels/ig_api.py`: canje del código por token corto y largo, `me`, creación del contenedor del
+  reel, espera a que Instagram procese el vídeo y publicación. Token por cuenta en el secreto
+  `IG_TOKEN_<CANAL>`, app en `IG_APP_ID` / `IG_APP_SECRET`.
+- `reels/hosting.py`: Instagram se descarga el vídeo de una URL pública, así que cada vídeo se
+  sube antes al repositorio público `equipimpulsodigital-jpg/auto-reels-media` (GitHub Pages,
+  `https://equipimpulsodigital-jpg.github.io/auto-reels-media/media/<archivo>.mp4`) y se borra
+  en cuanto el reel está publicado. Probado de punta a punta: URL disponible en 52 s.
+- `reels/publish.py`: si la cuenta tiene token, Instagram va directo (sin Upload-Post) y deja
+  registro de revisión en `state/revision/` con `plataforma: instagram`.
+- `reels/revisar.py`: lista también los reels de Instagram. Ojo: la revisión es DESPUÉS de
+  publicar (Joan lo aceptó así). Aprobar = se queda; descartar = hay que borrarlo a mano,
+  porque la API de Instagram no permite borrar publicaciones.
+- Secretos nuevos en el flujo de trabajo: `IG_APP_ID`, `IG_APP_SECRET`, `IG_TOKEN_*` (5),
+  `MEDIA_REPO_TOKEN`.
+
+Pendiente de Joan (4 pantallas, sin tarjeta ni revisión):
+1. developers.facebook.com → Crear app → tipo Empresa, nombre «Auto Reels Publisher IG».
+2. Añadir producto Instagram → «API setup with Instagram login»; en Business login settings,
+   URL de redirección exacta: https://oauth.torna.cat/oauth2callback.html
+3. Añadir como probadoras las cinco cuentas: bien_contadas, elanecdotarioes, conexionconchispa,
+   lacabezapordentro, ysiciencia2.
+4. Pasar «Instagram App ID» e «Instagram App Secret».
+
+Después, por cuenta: abrir `.local/ig_autorizar.sh <canal>` en la sesión de esa cuenta, aprobar,
+copiar el código de la página de vuelta y canjearlo con `.local/canjear_ig.sh "<código>" <canal>`;
+luego guardar el token como secreto `IG_TOKEN_<CANAL>` y verificar con `ig_api.me`.
+
+Volumen propuesto: 1 reel al día por cuenta las dos primeras semanas (5 al día), y subir a 2
+solo si no hay avisos de Instagram.
+
+Los tokens largos duran 60 días: hay que renovarlos (`ig_api.refresh`) antes de que caduquen.

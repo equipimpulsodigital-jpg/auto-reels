@@ -56,6 +56,9 @@ publish:
   youtube_privacy: public     # public | unlisted | private
   youtube_review: true        # sube en privado y espera a que un agente mire los fotogramas antes de programar
   youtube_thumbnail: true     # portada propia también en YouTube (los 5 canales están verificados)
+  instagram_review: true      # en Instagram la revisión es DESPUÉS de publicar (Joan lo aceptó así):
+                              # se mira la hoja de fotogramas y, si el vídeo no es del canal, se borra a mano
+  instagram_share_to_feed: true   # el reel sale también en la parrilla del perfil, no solo en Reels
   story: {enabled: true, delay_minutes: 60}      # cada reel sale también como historia de Instagram 1 h después
   # Respuesta automática por DM en Instagram (Upload-Post AutoDM): quien comenta la palabra recibe el enlace a las guías
   # de la página de la bio. Se crea con el modo «autodm» de GitHub Actions (una vez por marca).

@@ -5,14 +5,14 @@ import json
 import re
 import subprocess
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import TYPE_CHECKING, Optional
 
 import requests
 
 from .config import env
-from . import yt_api
+from . import yt_api, hosting, ig_api
 if TYPE_CHECKING:  # solo para anotaciones: así «--status» no necesita la animación
     from .script import Part
 
@@ -171,7 +171,8 @@ def unlabel_scheduled(profile: str) -> None:
 REVISION_DIR = Path("state/revision")
 
 
-def _review_record(video: Path, cfg: dict, video_id: str, scheduled_at: datetime, script: Part) -> None:
+def _review_record(video: Path, cfg: dict, video_id: str, scheduled_at: datetime, script: Part,
+                   plataforma: str = "youtube") -> None:
     """Deja el vídeo subido en privado y apunta lo necesario para revisarlo antes de programarlo.
 
     Genera una hoja de fotogramas (para mirar el vídeo de verdad, no el nombre del archivo) y un
@@ -190,15 +191,20 @@ def _review_record(video: Path, cfg: dict, video_id: str, scheduled_at: datetime
         print(f"  Revisión: no se pudo generar la hoja de fotogramas ({e})")
     record = {
         "canal": ch,
+        "plataforma": plataforma,
         "video_id": video_id,
         "titulo": script.youtube_title[:100],
         "hora_prevista": scheduled_at.isoformat(),
         "video": str(video),
         "hoja": str(sheet) if sheet.exists() else None,
-        "estado": "pendiente de revisión",
+        "estado": ("publicado en Instagram, pendiente de mirar" if plataforma == "instagram"
+                   else "pendiente de revisión"),
     }
     (base.with_suffix(".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"  Revisión: {video_id} subido en privado, pendiente de mirar ({sheet.name})")
+    if plataforma == "instagram":
+        print(f"  Revisión: reel {video_id} ya publicado en Instagram, pendiente de mirar ({sheet.name})")
+    else:
+        print(f"  Revisión: {video_id} subido en privado, pendiente de mirar ({sheet.name})")
 
 
 def _hashtags(script: Part, brand: str = "") -> str:
@@ -247,10 +253,28 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
                            (yt_result or {}).get("id", ""), scheduled_at, script)
         platforms = [p for p in platforms if p != "youtube"]
 
-    if not platforms:  # canal solo de YouTube: no hace falta llamar a Upload-Post
-        return {"success": True, "youtube": yt_result,
+    # Instagram también va directo con su API oficial si la cuenta está conectada: se deja el vídeo
+    # en una URL pública, Instagram se lo descarga y se publica el reel. La revisión es DESPUÉS de
+    # publicar (Joan lo aceptó así): se mira la hoja de fotogramas y, si el vídeo no es el suyo, se
+    # borra a mano, porque la API no permite borrar.
+    ig_result: Optional[dict] = None
+    if "instagram" in platforms and ig_api.configured(cfg) and hosting.configured():
+        name = f"{ch['name']}-{idempotency_key}.mp4"
+        url = hosting.upload(video, name)
+        try:
+            ig_result = ig_api.upload(video, caption, cfg, url)
+        finally:
+            hosting.remove(name)
+        if pcfg.get("instagram_review", True):
+            _review_record(video, cfg, (ig_result or {}).get("media_id", ""),
+                           scheduled_at or datetime.now(timezone.utc), script, plataforma="instagram")
+        platforms = [p for p in platforms if p != "instagram"]
+
+    if not platforms:  # canal solo de YouTube (o YouTube + Instagram ya hechos): sin Upload-Post
+        results = [r for r in (yt_result, ig_result) if r]
+        return {"success": True, "youtube": yt_result, "instagram": ig_result,
                 "final_status": {"status": "scheduled" if scheduled_at is not None else "completed",
-                                 "results": [yt_result]}}
+                                 "results": results}}
 
     fields: list[tuple[str, str]] = [("user", ch["profile"]), ("title", script.youtube_title[:100])]
     fields += [("platform[]", p) for p in platforms]
