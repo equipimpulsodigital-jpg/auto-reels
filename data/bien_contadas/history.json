@@ -4408,7 +4408,7 @@
             "comments": 2,
             "shares": 1,
             "avg_watch_s": 23.0,
-            "view_pct": 69.1
+            "view_pct": 69.0
           },
           "tiktok": {
             "views": 97,
@@ -4438,7 +4438,7 @@
       "updated": "2026-12-30",
       "avg_watch_s": 15.7,
       "skip_pct": 26.0,
-      "view_pct": 69.1,
+      "view_pct": 69.0,
       "finish_pct": 4.0,
       "new_followers": 0
     },
@@ -4794,7 +4794,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 15.0,
-            "view_pct": 45.6
+            "view_pct": 45.4
           },
           "tiktok": {
             "views": 214,
@@ -4824,7 +4824,7 @@
       "updated": "2026-12-30",
       "skip_pct": 27.3,
       "avg_watch_s": 11.5,
-      "view_pct": 45.6,
+      "view_pct": 45.4,
       "finish_pct": 8.8,
       "new_followers": 0
     }
@@ -4991,7 +4991,7 @@
             "reach": 1112
           },
           "youtube": {
-            "views": 1141,
+            "views": 1142,
             "likes": 19,
             "comments": 2,
             "shares": 0,
@@ -5020,11 +5020,11 @@
       "isbn": "9788483071830"
     },
     "stats": {
-      "views": 2739,
+      "views": 2740,
       "likes": 43,
       "comments": 4,
       "shares": 0,
-      "youtube_views": 1141,
+      "youtube_views": 1142,
       "updated": "2026-12-30",
       "avg_watch_s": 14.4,
       "skip_pct": 25.2,
@@ -6405,7 +6405,13 @@
       "view_pct": 54.9,
       "finish_pct": 12.2,
       "new_followers": 0
-    }
+    },
+    "recycled": [
+      "2026-12-30"
+    ],
+    "recycled_hooks": [
+      "Lo encontraron casado, con licencia de cirujano y todo en orden. Ese era el problema."
+    ]
   },
   {
     "date": "2026-12-13",
@@ -9192,14 +9198,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2555,
+            "views": 2567,
             "likes": 41,
             "comments": 10,
             "shares": 1,
             "avg_watch_s": 19.2,
             "skip_pct": 23.2,
             "saves": 8,
-            "reach": 1823
+            "reach": 1830
           },
           "youtube": {
             "views": 1300,
@@ -9229,7 +9235,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 4180,
+      "views": 4192,
       "likes": 89,
       "comments": 14,
       "shares": 2,
@@ -9371,7 +9377,7 @@
             "reach": 898
           },
           "youtube": {
-            "views": 43,
+            "views": 48,
             "likes": 0,
             "comments": 1,
             "shares": 0,
@@ -9399,11 +9405,11 @@
     },
     "number": 129,
     "stats": {
-      "views": 1122,
+      "views": 1127,
       "likes": 7,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 43,
+      "youtube_views": 48,
       "updated": "2026-12-30",
       "avg_watch_s": 17.5,
       "skip_pct": 20.0,
@@ -9695,14 +9701,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1863,
+            "views": 1864,
             "likes": 30,
             "comments": 1,
             "shares": 2,
             "avg_watch_s": 20.0,
             "skip_pct": 29.6,
             "saves": 3,
-            "reach": 1468
+            "reach": 1469
           },
           "youtube": {
             "views": 159,
@@ -9717,7 +9723,7 @@
             "likes": 3,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 9.7,
+            "avg_watch_s": 9.6,
             "finish_pct": 13.5,
             "new_followers": 0,
             "reach": 84
@@ -9732,7 +9738,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2117,
+      "views": 2118,
       "likes": 34,
       "comments": 4,
       "shares": 2,
@@ -9788,7 +9794,7 @@
             "reach": 123
           },
           "youtube": {
-            "views": 243,
+            "views": 244,
             "likes": 5,
             "comments": 1,
             "shares": 0,
@@ -9816,11 +9822,11 @@
     },
     "number": 134,
     "stats": {
-      "views": 382,
+      "views": 383,
       "likes": 7,
       "comments": 3,
       "shares": 0,
-      "youtube_views": 243,
+      "youtube_views": 244,
       "updated": "2026-12-30",
       "avg_watch_s": 13.1,
       "skip_pct": 32.2,
@@ -10117,7 +10123,7 @@
             "reach": 120
           },
           "youtube": {
-            "views": 341,
+            "views": 342,
             "likes": 3,
             "comments": 1,
             "shares": 2,
@@ -10142,11 +10148,11 @@
       "isbn": "9788490626610"
     },
     "stats": {
-      "views": 490,
+      "views": 491,
       "likes": 4,
       "comments": 2,
       "shares": 2,
-      "youtube_views": 341,
+      "youtube_views": 342,
       "updated": "2026-12-30",
       "avg_watch_s": 14.1,
       "skip_pct": 37.8,
@@ -10956,8 +10962,8 @@
             "likes": 12,
             "comments": 2,
             "shares": 0,
-            "avg_watch_s": 15.0,
-            "view_pct": 48.6
+            "avg_watch_s": 19.0,
+            "view_pct": 60.4
           },
           "tiktok": {
             "views": 1,
@@ -10985,9 +10991,9 @@
       "shares": 0,
       "youtube_views": 998,
       "updated": "2026-12-30",
-      "avg_watch_s": 13.3,
+      "avg_watch_s": 15.3,
       "skip_pct": 30.2,
-      "view_pct": 48.6,
+      "view_pct": 60.4,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -11039,8 +11045,8 @@
             "likes": 11,
             "comments": 1,
             "shares": 1,
-            "avg_watch_s": 16.0,
-            "view_pct": 49.9
+            "avg_watch_s": 17.0,
+            "view_pct": 50.0
           },
           "tiktok": {
             "views": 1,
@@ -11065,9 +11071,9 @@
       "shares": 2,
       "youtube_views": 801,
       "updated": "2026-12-30",
-      "avg_watch_s": 15.2,
+      "avg_watch_s": 15.7,
       "skip_pct": 32.9,
-      "view_pct": 49.9,
+      "view_pct": 50.0,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -11121,7 +11127,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 12.0,
-            "view_pct": 34.7
+            "view_pct": 34.6
           },
           "tiktok": {
             "views": 54,
@@ -11146,7 +11152,7 @@
       "updated": "2026-12-30",
       "avg_watch_s": 12.9,
       "skip_pct": 44.1,
-      "view_pct": 34.7,
+      "view_pct": 34.6,
       "finish_pct": 3.7,
       "new_followers": 0
     }
@@ -12094,8 +12100,7 @@
             "views": 287,
             "likes": 3,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 11,
@@ -12120,7 +12125,6 @@
       "updated": "2026-12-30",
       "avg_watch_s": 13.8,
       "skip_pct": 33.1,
-      "view_pct": 0.0,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -12172,8 +12176,7 @@
             "views": 261,
             "likes": 4,
             "comments": 2,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 76,
@@ -12203,7 +12206,6 @@
       "updated": "2026-12-30",
       "avg_watch_s": 12.2,
       "skip_pct": 32.7,
-      "view_pct": 0.0,
       "finish_pct": 14.3,
       "new_followers": 0
     }
@@ -12254,8 +12256,7 @@
             "views": 0,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 1,
@@ -12289,7 +12290,6 @@
       "updated": "2026-12-30",
       "avg_watch_s": 11.5,
       "skip_pct": 27.6,
-      "view_pct": 0.0,
       "finish_pct": 0.0,
       "new_followers": 0
     }
@@ -12341,8 +12341,7 @@
             "views": 456,
             "likes": 10,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 77,
@@ -12372,7 +12371,6 @@
       "updated": "2026-12-30",
       "avg_watch_s": 7.5,
       "skip_pct": 36.4,
-      "view_pct": 0.0,
       "finish_pct": 5.7,
       "new_followers": 0
     }
@@ -12424,8 +12422,7 @@
             "views": 867,
             "likes": 10,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 86,
@@ -12450,7 +12447,6 @@
       "updated": "2026-12-30",
       "avg_watch_s": 8.8,
       "skip_pct": 33.6,
-      "view_pct": 0.0,
       "finish_pct": 5.6,
       "new_followers": 0
     }
@@ -12542,5 +12538,91 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 171,
+    "format": "punto_inflexion",
+    "topic": "Huelga de La Canadiense (Barcelona, febrero-marzo de 1919): despidos de empleados sindicados, ciudad a oscuras 44 días, militarización, 3.000 presos en Montjuïc, censura roja de los impresores, Seguí y el decreto de la jornada de ocho horas (3-IV-1919).",
+    "series_title": "La Canadiense: el apagón que inventó tu jornada de ocho horas",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T12:07:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T12:35:44+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 172,
+    "format": "crimen_historico",
+    "topic": "Fratricidio de Montiel (23-III-1369): Pedro I, sitiado, intenta sobornar a Du Guesclin, que lo lleva a una trampa. Su hermanastro Enrique de Trastámara lo mata con una daga tras rodar por el suelo («ni quito ni pongo rey») y funda la dinastía de Isabel la Católica.",
+    "series_title": "Montiel, 1369: el rey que murió a manos de su hermano",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T16:01:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T12:49:35+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 173,
+    "format": "personaje_olvidado",
+    "topic": "Elena Maseras, primera universitaria de España (Medicina, Barcelona, 1872): necesitó permiso del Gobierno para matricularse y otro para examinarse, esperó hasta 1882, nunca ejerció y ese año se suspendió la matrícula de mujeres hasta 1910.",
+    "series_title": "Elena Maseras: la chica que pidió permiso para estudiar",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T18:00:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:02:41+00:00"
+      }
+    ],
+    "book": {
+      "title": "Las primeras universitarias en España (1872-1910)",
+      "author": "Consuelo Flecha García",
+      "pitch": "La historia de las pioneras que tuvieron que pedir permiso para pisar la universidad.",
+      "looked_up": true
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "format": "personaje_olvidado",
+    "topic": "Eleno/Elena de Céspedes, cirujano del siglo XVI, hijo de una esclava, casado con María del Caño en Yepes (1586), declarado hombre y luego mujer por los médicos; la Inquisición de Toledo lo condena a 200 azotes y diez años en un hospital, donde los enfermos acudían en masa a buscarlo.",
+    "series_title": "Eleno de Céspedes: el cirujano que la Inquisición no supo clasificar",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T21:05:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:14:52+00:00"
+      }
+    ],
+    "recycled_from": "2026-12-13",
+    "book": null,
+    "number": 174
   }
 ]
