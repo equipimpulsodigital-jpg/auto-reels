@@ -120,3 +120,16 @@ aparcados (Joan, 29 dic 18:09 y 18:44). Nada de pagos.
 - Siguiente intento (sin volver a tocar permisos): cuando haya HTTPS, abrir el consentimiento con
   prompt=none&login_hint=<cuenta>; devuelve el codigo directamente porque el permiso ya esta dado.
 - Branding sigue sin guardar las dos URLs. Sin eso no hay publicacion en produccion.
+
+## 30 dic — en marcha con revisión previa
+
+- Proyecto nuevo `auto-reels-publisher-2`: YouTube Data API activada, cliente web
+  `172250781718-m9b9j5i8vbv755uf5d3c2446u3rusblp` con redirect `https://oauth.torna.cat/oauth2callback.html`.
+  App **en producción** (sin verificación, tokens que no caducan a los 7 días).
+- Tokens (en `.local/tokens/` y en los secretos del repo): Archivo del Misterio (lavendadunaexperiencia),
+  La Cabeza por Dentro (historiaslocas1234), Conexión con Chispa (jboix146ytoficial), ¿Y si...? (cosasquemirare).
+  Los cuatro verificados contra `channels.list`. Falta Bien Contadas (biencontadas14): Google pide passkey.
+- **Puerta de revisión** (`publish.youtube_review: true`): cada vídeo sube en privado sin hora, deja
+  `state/revision/<canal>-<id>.json` y una hoja de 4 fotogramas; `python -m reels.revisar --listar`,
+  `--aprobar`, `--descartar`. Nada se publica sin mirar la hoja. Joan lo pidió así el 30 dic.
+- Prueba privada hecha: subida y borrado correctos (vídeo Yn9zj1vBOAk, ya eliminado).
