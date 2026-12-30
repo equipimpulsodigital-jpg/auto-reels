@@ -133,3 +133,12 @@ aparcados (Joan, 29 dic 18:09 y 18:44). Nada de pagos.
   `state/revision/<canal>-<id>.json` y una hoja de 4 fotogramas; `python -m reels.revisar --listar`,
   `--aprobar`, `--descartar`. Nada se publica sin mirar la hoja. Joan lo pidió así el 30 dic.
 - Prueba privada hecha: subida y borrado correctos (vídeo Yn9zj1vBOAk, ya eliminado).
+
+## 30 dic 11:05 — los cinco canales autorizados
+
+- Bien Contadas autorizado con el passkey de Joan (código canjeado, canal «historias bien contadas»,
+  UC40tgMhQVquximcGLVWRa7Q). El secreto `YT_REFRESH_BIEN_CONTADAS` ya está en el repo.
+- Secretos completos: `YT_CLIENT_ID`, `YT_CLIENT_SECRET` y los cinco `YT_REFRESH_*`.
+- La página `docs/oauth2callback.html` ahora enseña el código para copiarlo: es la vía para autorizar
+  una cuenta cuyo passkey esté en el móvil de Joan.
+- Pendiente: la primera ejecución con la puerta de revisión (cron 13:40) y mirar las hojas de fotogramas.
