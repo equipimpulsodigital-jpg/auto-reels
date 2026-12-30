@@ -4766,7 +4766,7 @@
             "reach": 1157
           },
           "youtube": {
-            "views": 1245,
+            "views": 1246,
             "likes": 13,
             "comments": 1,
             "shares": 1,
@@ -4784,11 +4784,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 2623,
+      "views": 2624,
       "likes": 24,
       "comments": 2,
       "shares": 2,
-      "youtube_views": 1245,
+      "youtube_views": 1246,
       "updated": "2026-12-30",
       "avg_watch_s": 15.7,
       "skip_pct": 22.9,
@@ -4894,7 +4894,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 19.0,
-            "view_pct": 58.3
+            "view_pct": 58.1
           },
           "tiktok": {
             "views": 0,
@@ -4920,7 +4920,7 @@
       "updated": "2026-12-30",
       "avg_watch_s": 16.6,
       "skip_pct": 33.1,
-      "view_pct": 58.3
+      "view_pct": 58.1
     }
   },
   {
@@ -5671,7 +5671,7 @@
             "reach": 1119
           },
           "youtube": {
-            "views": 1602,
+            "views": 1604,
             "likes": 16,
             "comments": 2,
             "shares": 0,
@@ -5689,11 +5689,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 3088,
+      "views": 3090,
       "likes": 27,
       "comments": 3,
       "shares": 4,
-      "youtube_views": 1602,
+      "youtube_views": 1604,
       "updated": "2026-12-30",
       "avg_watch_s": 19.1,
       "skip_pct": 30.2,
@@ -5911,7 +5911,7 @@
             "reach": 1138
           },
           "youtube": {
-            "views": 453,
+            "views": 458,
             "likes": 1,
             "comments": 1,
             "shares": 0,
@@ -5929,11 +5929,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1849,
+      "views": 1854,
       "likes": 13,
       "comments": 2,
       "shares": 2,
-      "youtube_views": 453,
+      "youtube_views": 458,
       "updated": "2026-12-30",
       "avg_watch_s": 20.0,
       "skip_pct": 25.5,
@@ -8357,8 +8357,7 @@
             "views": 0,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "view_pct": 0.0
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -8385,8 +8384,7 @@
       "youtube_views": 0,
       "updated": "2026-12-30",
       "avg_watch_s": 16.2,
-      "skip_pct": 18.5,
-      "view_pct": 0.0
+      "skip_pct": 18.5
     }
   },
   {
@@ -10484,7 +10482,7 @@
             "reach": 955
           },
           "youtube": {
-            "views": 1242,
+            "views": 1243,
             "likes": 14,
             "comments": 1,
             "shares": 0,
@@ -10506,11 +10504,11 @@
       "pitch": "El psicólogo que predice rupturas explica cómo discutir sin destrozar la relación."
     },
     "stats": {
-      "views": 2355,
+      "views": 2356,
       "likes": 37,
       "comments": 2,
       "shares": 8,
-      "youtube_views": 1242,
+      "youtube_views": 1243,
       "updated": "2026-12-30",
       "avg_watch_s": 16.1,
       "skip_pct": 37.2,
@@ -10628,14 +10626,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2216,
+            "views": 2220,
             "likes": 14,
             "comments": 1,
             "shares": 4,
             "avg_watch_s": 18.2,
             "skip_pct": 21.4,
             "saves": 6,
-            "reach": 1697
+            "reach": 1700
           },
           "youtube": {
             "views": 117,
@@ -10658,7 +10656,7 @@
     "book": null,
     "number": 165,
     "stats": {
-      "views": 2333,
+      "views": 2337,
       "likes": 14,
       "comments": 2,
       "shares": 4,
@@ -10703,14 +10701,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1758,
+            "views": 1759,
             "likes": 14,
             "comments": 1,
             "shares": 1,
             "avg_watch_s": 22.1,
             "skip_pct": 27.6,
             "saves": 2,
-            "reach": 1458
+            "reach": 1459
           },
           "youtube": {
             "views": 1343,
@@ -10738,7 +10736,7 @@
       "isbn": "9788466314916"
     },
     "stats": {
-      "views": 3101,
+      "views": 3102,
       "likes": 33,
       "comments": 3,
       "shares": 4,
@@ -11020,7 +11018,7 @@
             "reach": 1702
           },
           "youtube": {
-            "views": 212,
+            "views": 213,
             "likes": 1,
             "comments": 1,
             "shares": 1,
@@ -11040,11 +11038,11 @@
     "book": null,
     "number": 170,
     "stats": {
-      "views": 2437,
+      "views": 2438,
       "likes": 23,
       "comments": 2,
       "shares": 7,
-      "youtube_views": 212,
+      "youtube_views": 213,
       "updated": "2026-12-30",
       "avg_watch_s": 18.8,
       "skip_pct": 39.6,
@@ -11162,14 +11160,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1390,
+            "views": 1391,
             "likes": 18,
             "comments": 2,
             "shares": 3,
             "avg_watch_s": 13.3,
             "skip_pct": 26.6,
             "saves": 9,
-            "reach": 1139
+            "reach": 1140
           },
           "youtube": {
             "views": 1053,
@@ -11195,7 +11193,7 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2443,
+      "views": 2444,
       "likes": 36,
       "comments": 3,
       "shares": 3,
@@ -12169,12 +12167,10 @@
             "reach": 1104
           },
           "youtube": {
-            "views": 15,
+            "views": 22,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 9.0,
-            "view_pct": 28.0
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -12194,15 +12190,14 @@
     },
     "number": 185,
     "stats": {
-      "views": 1396,
+      "views": 1403,
       "likes": 7,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 15,
+      "youtube_views": 22,
       "updated": "2026-12-30",
       "avg_watch_s": 15.1,
-      "skip_pct": 26.8,
-      "view_pct": 28.0
+      "skip_pct": 26.8
     }
   },
   {
@@ -12322,7 +12317,7 @@
             "reach": 193
           },
           "youtube": {
-            "views": 633,
+            "views": 634,
             "likes": 9,
             "comments": 1,
             "shares": 0,
@@ -12347,11 +12342,11 @@
       "isbn": "9788401376702"
     },
     "stats": {
-      "views": 844,
+      "views": 845,
       "likes": 9,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 633,
+      "youtube_views": 634,
       "updated": "2026-12-30",
       "avg_watch_s": 10.2,
       "skip_pct": 42.1,
@@ -12554,12 +12549,10 @@
             "reach": 291
           },
           "youtube": {
-            "views": 1,
+            "views": 3,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 18.0,
-            "view_pct": 53.7
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -12579,15 +12572,14 @@
     },
     "number": 190,
     "stats": {
-      "views": 347,
+      "views": 349,
       "likes": 5,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 1,
+      "youtube_views": 3,
       "updated": "2026-12-30",
       "avg_watch_s": 14.9,
-      "skip_pct": 35.2,
-      "view_pct": 53.7
+      "skip_pct": 35.2
     }
   },
   {
@@ -12785,14 +12777,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 122,
+            "views": 123,
             "likes": 0,
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 7.9,
-            "skip_pct": 43.2,
+            "skip_pct": 42.9,
             "saves": 0,
-            "reach": 112
+            "reach": 113
           },
           "youtube": {
             "views": 0,
@@ -12816,14 +12808,14 @@
       "looked_up": true
     },
     "stats": {
-      "views": 122,
+      "views": 123,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "youtube_views": 0,
       "updated": "2026-12-30",
       "avg_watch_s": 7.9,
-      "skip_pct": 43.2
+      "skip_pct": 42.9
     }
   },
   {
@@ -12932,22 +12924,20 @@
         ],
         "stats": {
           "instagram": {
-            "views": 137,
+            "views": 139,
             "likes": 0,
             "comments": 1,
             "shares": 0,
-            "avg_watch_s": 10.2,
-            "skip_pct": 34.2,
+            "avg_watch_s": 10.1,
+            "skip_pct": 34.7,
             "saves": 0,
-            "reach": 120
+            "reach": 121
           },
           "youtube": {
             "views": 9,
             "likes": 0,
             "comments": 1,
-            "shares": 0,
-            "avg_watch_s": 9.0,
-            "view_pct": 28.2
+            "shares": 0
           },
           "tiktok": {
             "views": 0,
@@ -12967,15 +12957,14 @@
     },
     "number": 195,
     "stats": {
-      "views": 146,
+      "views": 148,
       "likes": 0,
       "comments": 2,
       "shares": 0,
       "youtube_views": 9,
       "updated": "2026-12-30",
-      "avg_watch_s": 10.2,
-      "skip_pct": 34.2,
-      "view_pct": 28.2
+      "avg_watch_s": 10.1,
+      "skip_pct": 34.7
     }
   },
   {
@@ -14057,7 +14046,7 @@
             "reach": 1133
           },
           "youtube": {
-            "views": 33,
+            "views": 34,
             "likes": 0,
             "comments": 1,
             "shares": 0
@@ -14075,11 +14064,11 @@
     "book": null,
     "number": 210,
     "stats": {
-      "views": 1398,
+      "views": 1399,
       "likes": 7,
       "comments": 2,
       "shares": 1,
-      "youtube_views": 33,
+      "youtube_views": 34,
       "updated": "2026-12-30",
       "avg_watch_s": 14.7,
       "skip_pct": 27.9
@@ -14353,7 +14342,7 @@
             "reach": 1066
           },
           "youtube": {
-            "views": 1096,
+            "views": 1099,
             "likes": 15,
             "comments": 2,
             "shares": 0,
@@ -14378,11 +14367,11 @@
       "isbn": "9788401376702"
     },
     "stats": {
-      "views": 2339,
+      "views": 2342,
       "likes": 19,
       "comments": 3,
       "shares": 3,
-      "youtube_views": 1096,
+      "youtube_views": 1099,
       "updated": "2026-12-30",
       "avg_watch_s": 27.4,
       "skip_pct": 38.7,
@@ -14575,14 +14564,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1309,
+            "views": 1310,
             "likes": 6,
             "comments": 1,
             "shares": 2,
             "avg_watch_s": 15.8,
             "skip_pct": 23.8,
-            "saves": 6,
-            "reach": 1085
+            "saves": 5,
+            "reach": 1086
           },
           "youtube": {
             "views": 973,
@@ -14601,7 +14590,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 2282,
+      "views": 2283,
       "likes": 14,
       "comments": 2,
       "shares": 2,
@@ -14658,7 +14647,9 @@
             "views": 1000,
             "likes": 14,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 18.0,
+            "view_pct": 54.0
           },
           "tiktok": {
             "views": 0,
@@ -14682,8 +14673,9 @@
       "shares": 0,
       "youtube_views": 1000,
       "updated": "2026-12-30",
-      "avg_watch_s": 11.8,
-      "skip_pct": 35.0
+      "avg_watch_s": 14.9,
+      "skip_pct": 35.0,
+      "view_pct": 54.0
     }
   },
   {
@@ -14733,7 +14725,9 @@
             "views": 721,
             "likes": 5,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 13.0,
+            "view_pct": 44.2
           },
           "tiktok": {
             "views": 0,
@@ -14752,8 +14746,9 @@
       "shares": 1,
       "youtube_views": 721,
       "updated": "2026-12-30",
-      "avg_watch_s": 15.0,
-      "skip_pct": 27.1
+      "avg_watch_s": 14.0,
+      "skip_pct": 27.1,
+      "view_pct": 44.2
     }
   },
   {
@@ -15242,7 +15237,7 @@
             "reach": 1016
           },
           "youtube": {
-            "views": 920,
+            "views": 921,
             "likes": 14,
             "comments": 1,
             "shares": 0
@@ -15263,11 +15258,11 @@
       "looked_up": true
     },
     "stats": {
-      "views": 2135,
+      "views": 2136,
       "likes": 17,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 920,
+      "youtube_views": 921,
       "updated": "2026-12-30",
       "avg_watch_s": 12.6,
       "skip_pct": 34.4
@@ -15462,8 +15457,8 @@
             "reach": 1068
           },
           "youtube": {
-            "views": 521,
-            "likes": 6,
+            "views": 594,
+            "likes": 7,
             "comments": 1,
             "shares": 0
           },
@@ -15478,11 +15473,11 @@
     ],
     "book": null,
     "stats": {
-      "views": 1834,
-      "likes": 16,
+      "views": 1907,
+      "likes": 17,
       "comments": 2,
       "shares": 0,
-      "youtube_views": 521,
+      "youtube_views": 594,
       "updated": "2026-12-30",
       "avg_watch_s": 12.1,
       "skip_pct": 41.0
@@ -15494,7 +15489,17 @@
     "topic": "La risa como señal de interés (Hall, 2015) y la risa compartida a la vez (Kurtz y Algoe, 2015); qué hacer si os reís juntos y qué hacer si solo sonríe por cortesía",
     "series_title": "Se ríe de tu chiste malo: lo que te está diciendo",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T15:53:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:31:46+00:00"
+      }
+    ],
     "recycled_from": "2026-11-22",
     "book": null,
     "number": 230
@@ -15505,7 +15510,17 @@
     "topic": "Chatear demasiado antes de la primera cita (Ramirez et al., 2015: pasadas ~3 semanas la cita sale peor por idealización); truco: pocos días de chat y proponer un plan con fecha",
     "series_title": "Tres semanas de chat que matan la primera cita",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T14:01:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:18:47+00:00"
+      }
+    ],
     "recycled_from": "2026-11-22",
     "book": null,
     "number": 231
@@ -15673,5 +15688,99 @@
       "looked_up": true
     },
     "number": 238
+  },
+  {
+    "date": "2026-12-30",
+    "number": 239,
+    "format": "red_flag",
+    "topic": "Red flag o green flag: cómo trata tu cita a tu perro (Gray et al., 2015, encuesta de Match: ellas juzgan a su cita por su trato a la mascota); el miedo no es red flag, el desprecio sí; payoff: con perro, el triple de teléfonos (Guéguen y Ciccotti, 2008: 28 % frente a 9 %)",
+    "series_title": "Tu cita aparta a tu perro con el pie: ¿red flag?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T17:53:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:44:47+00:00"
+      }
+    ],
+    "book": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 240,
+    "format": "senales",
+    "topic": "Señal de interés: el roce en el brazo en una cita y la prueba del camarero (si solo te toca a ti); el tacto transmite amor (Hertenstein et al., 2006) y un roce sube los síes (Guéguen, 2007)",
+    "series_title": "El roce en el brazo: ¿le gustas o es así con todos?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T20:12:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T13:59:15+00:00"
+      }
+    ],
+    "book": {
+      "title": "El cuerpo habla",
+      "author": "Joe Navarro",
+      "pitch": "Un exagente del FBI te enseña a leer lo que el cuerpo dice sin palabras.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/7622903-M.jpg",
+      "isbn": "9788478087181"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "number": 241,
+    "format": "psicologia_atraccion",
+    "topic": "Efecto del rojo en la atracción (Elliot y Niesta, 2008; Elliot et al., 2010) y el metaanálisis de 2018 que lo encoge, firmado por el propio autor; ropa roja en Nochevieja",
+    "series_title": "El rojo de Nochevieja: ¿te hace más atractivo?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T21:42:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T14:14:10+00:00"
+      }
+    ],
+    "book": {
+      "title": "Psicología del color",
+      "author": "Eva Heller",
+      "pitch": "Por qué el rojo nos acelera y qué dice de ti cada color que eliges.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/3325817-M.jpg",
+      "isbn": "9788425219771"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "number": 242,
+    "format": "error_comun",
+    "topic": "Error común: mandar a quien te gusta el «feliz año» genérico a las 00:00, que se pierde entre miles de mensajes; arreglo: escribir el día 1 por la tarde con un detalle vuestro (efecto Von Restorff, 1933; récord de WhatsApp en la Nochevieja de 2017)",
+    "series_title": "El «feliz año» que nadie recuerda",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2027-01-01",
+        "slot": "2027-01-01T09:42:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T14:30:03+00:00"
+      }
+    ],
+    "book": null
   }
 ]
