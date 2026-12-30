@@ -54,6 +54,7 @@ publish:
   min_gap_minutes: 75         # ni una franja a menos de este tiempo de otra ya programada
   label_as_ai: false          # etiqueta «hecho con IA» de cada red (no hace falta para animación)
   youtube_privacy: public     # public | unlisted | private
+  youtube_review: true        # sube en privado y espera a que un agente mire los fotogramas antes de programar
   youtube_thumbnail: true     # portada propia también en YouTube (los 5 canales están verificados)
   story: {enabled: true, delay_minutes: 60}      # cada reel sale también como historia de Instagram 1 h después
   # Respuesta automática por DM en Instagram (Upload-Post AutoDM): quien comenta la palabra recibe el enlace a las guías
@@ -102,7 +103,7 @@ channels:
     name: Bien Contadas
     enabled: true             # false = no genera ni publica nada
     profile: bien_contadas    # nombre exacto del perfil en Upload-Post
-    platforms: []   # EN PAUSA: sin publicar hasta que Joan apruebe la publicación pública por la API de YouTube
+    platforms: [youtube]   # solo YouTube: Instagram y TikTok quedan aparcados hasta nuevo formato
     prompt: prompts/bien_contadas.md
     accent_color: "#E2A84B"
     compilation_titles:
@@ -152,7 +153,7 @@ channels:
     name: Archivo del Misterio
     enabled: true
     profile: elanecdotario
-    platforms: []   # EN PAUSA: sin publicar hasta que Joan apruebe la publicación pública por la API de YouTube
+    platforms: [youtube]   # solo YouTube: Instagram y TikTok quedan aparcados hasta nuevo formato
     max_parts: 1                      # historias de una sola parte: las partes 2 casi no se veían en YouTube
     tiktok_paused_until: "2026-11-23"   # TikTok rechazaba los vídeos («risky», cuenta nueva): sin TikTok hasta este día incluido; vuelve solo el 24
     prompt: prompts/elanecdotario.md
@@ -208,7 +209,7 @@ channels:
     name: Conexión con Chispa
     enabled: true
     profile: conexionconchispa
-    platforms: []   # EN PAUSA: sin publicar hasta que Joan apruebe la publicación pública por la API de YouTube
+    platforms: [youtube]   # solo YouTube: Instagram y TikTok quedan aparcados hasta nuevo formato
     prompt: prompts/conexionconchispa.md
     accent_color: "#FF6B8A"
     max_parts: 2
@@ -262,7 +263,7 @@ channels:
     name: La Cabeza por Dentro
     enabled: true
     profile: lacabezapordentro
-    platforms: []   # EN PAUSA: sin publicar hasta que Joan apruebe la publicación pública por la API de YouTube
+    platforms: [youtube]   # solo YouTube: Instagram y TikTok quedan aparcados hasta nuevo formato
     tiktok_paused_until: "2026-11-23"   # cuenta de TikTok nueva: unos días sin publicar por API para que no la marquen como «risky»
     prompt: prompts/lacabezapordentro.md
     accent_color: "#A08CFF"
@@ -318,7 +319,7 @@ channels:
     name: ¿Y si…?
     enabled: true
     profile: ysiciencia               # perfil de Upload-Post (las cuentas son @ysiciencia2)
-    platforms: []   # EN PAUSA: sin publicar hasta que Joan apruebe la publicación pública por la API de YouTube
+    platforms: [youtube]   # solo YouTube: Instagram y TikTok quedan aparcados hasta nuevo formato
     max_parts: 1                      # historias de una sola parte: las partes 2 casi no se veían en YouTube
     tiktok_paused_until: "2026-11-23"   # TikTok rechazaba los vídeos («risky», cuenta nueva): sin TikTok hasta este día incluido; vuelve solo el 24
     prompt: prompts/ysiciencia.md

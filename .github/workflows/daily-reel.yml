@@ -204,6 +204,16 @@ jobs:
           set -o pipefail
           python -m reels --channel "$CH" "${ARGS[@]}" 2>&1 | tee claude_run.log
 
+      # Los vídeos suben en privado y esperan revisión: la hoja de fotogramas se guarda para mirarla.
+      - name: Guardar hojas de revisión
+        if: always() && steps.todo.outputs.go == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: revision-${{ matrix.channel }}-${{ github.run_id }}
+          path: state/revision/
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Aviso si la clave de Claude no funciona
         if: always() && steps.todo.outputs.go == 'true'
         env:

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import time
 from datetime import datetime
 from pathlib import Path
@@ -167,6 +168,39 @@ def unlabel_scheduled(profile: str) -> None:
               + ("" if ok else f" → {resp.status_code} {resp.text[:200]}"))
 
 
+REVISION_DIR = Path("state/revision")
+
+
+def _review_record(video: Path, cfg: dict, video_id: str, scheduled_at: datetime, script: Part) -> None:
+    """Deja el vídeo subido en privado y apunta lo necesario para revisarlo antes de programarlo.
+
+    Genera una hoja de fotogramas (para mirar el vídeo de verdad, no el nombre del archivo) y un
+    JSON con el id, el canal y la hora prevista. Nada se publica hasta que esa hoja se aprueba.
+    """
+    ch = cfg["channel"]["name"]
+    REVISION_DIR.mkdir(parents=True, exist_ok=True)
+    base = REVISION_DIR / f"{ch}-{video_id or 'sin-id'}"
+    sheet = base.with_suffix(".jpg")
+    try:
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(video),
+             "-vf", "select='eq(n\\,0)+eq(n\\,45)+eq(n\\,90)+eq(n\\,135)',scale=270:-1,tile=2x2",
+             "-frames:v", "1", str(sheet)], check=True, timeout=120)
+    except Exception as e:  # la hoja es una ayuda; si falla, el vídeo se queda igualmente en privado
+        print(f"  Revisión: no se pudo generar la hoja de fotogramas ({e})")
+    record = {
+        "canal": ch,
+        "video_id": video_id,
+        "titulo": script.youtube_title[:100],
+        "hora_prevista": scheduled_at.isoformat(),
+        "video": str(video),
+        "hoja": str(sheet) if sheet.exists() else None,
+        "estado": "pendiente de revisión",
+    }
+    (base.with_suffix(".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"  Revisión: {video_id} subido en privado, pendiente de mirar ({sheet.name})")
+
+
 def _hashtags(script: Part, brand: str = "") -> str:
     tags = ["#" + t.lstrip("#").replace(" ", "") for t in script.hashtags][:6]
     if brand and brand.lower() not in (t.lower() for t in tags):
@@ -201,11 +235,16 @@ def publish(video: Path, script: Part, cfg: dict, idempotency_key: str, total_pa
             follow = f"\n\n▶ {tag_line}"
         desc = f"{_clean(script.youtube_description)}{follow}\n\n{_hashtags(script, brand)}"
         cover = video.parent / "portada.jpg"
+        revisar = bool(pcfg.get("youtube_review", True))
         yt_result = yt_api.upload(
             video, script.youtube_title[:100], _yt_desc(desc),
-            [t.lstrip("#") for t in script.hashtags], cfg, scheduled_at=scheduled_at,
+            [t.lstrip("#") for t in script.hashtags], cfg,
+            scheduled_at=None if revisar else scheduled_at,
             thumb=cover if (cover.exists() and pcfg.get("youtube_thumbnail", False)) else None,
-            playlist_id=playlist_id)
+            playlist_id=playlist_id, hold_private=revisar)
+        if revisar and scheduled_at is not None:
+            _review_record(video, cfg, (yt_result or {}).get("video_id") or
+                           (yt_result or {}).get("id", ""), scheduled_at, script)
         platforms = [p for p in platforms if p != "youtube"]
 
     if not platforms:  # canal solo de YouTube: no hace falta llamar a Upload-Post

@@ -69,8 +69,12 @@ def _rfc3339(when: datetime) -> str:
 
 def upload(video: Path, title: str, description: str, tags: list[str], cfg: dict,
            scheduled_at: Optional[datetime] = None, thumb: Optional[Path] = None,
-           playlist_id: str = "") -> dict:
-    """Sube el vídeo a YouTube. Con scheduled_at queda programado (privado + publishAt)."""
+           playlist_id: str = "", hold_private: bool = False) -> dict:
+    """Sube el vídeo a YouTube. Con scheduled_at queda programado (privado + publishAt).
+
+    Con hold_private=True se sube en privado y SIN hora: queda esperando revisión, para que
+    nadie publique un vídeo que no se ha mirado antes.
+    """
     pcfg = cfg["publish"]
     token = access_token(cfg)
     privacy = pcfg.get("youtube_privacy", "public")
@@ -81,7 +85,9 @@ def upload(video: Path, title: str, description: str, tags: list[str], cfg: dict
     }
     if pcfg.get("label_as_ai", True):
         status["containsSyntheticMedia"] = True
-    if scheduled_at is not None:
+    if hold_private:
+        status["privacyStatus"] = "private"
+    elif scheduled_at is not None:
         status["privacyStatus"] = "private"
         status["publishAt"] = _rfc3339(scheduled_at)
 
@@ -165,3 +171,24 @@ def views(video_ids: list[str], cfg: dict) -> dict:
                                "likes": int(st.get("likeCount", 0) or 0),
                                "comments": int(st.get("commentCount", 0) or 0)}
     return out
+
+
+def set_publish_at(video_id: str, when: datetime, cfg: dict) -> dict:
+    """Programa un vídeo que ya está subido en privado (revisión superada)."""
+    token = access_token(cfg)
+    r = requests.put(VIDEOS_URL, params={"part": "status"},
+                     headers={"Authorization": f"Bearer {token}"},
+                     json={"id": video_id,
+                           "status": {"privacyStatus": "private", "publishAt": _rfc3339(when)}},
+                     timeout=60)
+    if r.status_code >= 400:
+        raise RuntimeError(f"YouTube (programar) respondió {r.status_code}: {r.text[:500]}")
+    return r.json()
+
+
+def delete(video_id: str, cfg: dict) -> bool:
+    """Borra un vídeo (para retirar una prueba o un vídeo que no debía publicarse)."""
+    token = access_token(cfg)
+    r = requests.delete(VIDEOS_URL, params={"id": video_id},
+                        headers={"Authorization": f"Bearer {token}"}, timeout=60)
+    return r.status_code < 300
