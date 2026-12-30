@@ -15516,7 +15516,17 @@
     "topic": "Efecto de la hora del cierre (Pennebaker et al., 1979): en los bares, los demás parecen más atractivos al acercarse el cierre; no lo explica el alcohol (Gladue y Delaney, 1990) y solo les pasa a los solteros (Madey et al., 1996). Consejo: pedir el número y quedar de día",
     "series_title": "Por qué todos parecen más guapos cuando cierra el bar",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T11:50:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:51:49+00:00"
+      }
+    ],
     "recycled_from": "2026-12-13",
     "book": null,
     "number": 232
@@ -15527,7 +15537,17 @@
     "topic": "Señal: la mirada que vuelve (mira, aparta y vuelve a mirar) como permiso para acercarse en un bar; Moore (1985) catalogó 52 gestos de coqueteo y hacer señales pesaba más que el atractivo; qué hacer si vuelve y si no",
     "series_title": "La mirada que vuelve",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-31",
+        "slot": "2026-12-31T09:25:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:44:46+00:00"
+      }
+    ],
     "recycled_from": "2026-11-28",
     "book": null,
     "number": 233
@@ -15538,7 +15558,17 @@
     "topic": "Debate: bloquear o seguir al ex en redes; Marshall (2012, 464 personas): seguir conectado no hace daño, espiar su perfil sí (más añoranza, peor recuperación); truco: silenciar y no mirar",
     "series_title": "Bloquear a tu ex o seguirle: el estudio que zanja el debate",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T21:50:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:36:18+00:00"
+      }
+    ],
     "recycled_from": "2026-11-27",
     "book": null,
     "number": 234
@@ -15549,7 +15579,17 @@
     "topic": "Frases para ligar: las ingeniosas de manual funcionan peor que las directas o inocuas (Kleinke et al., 1986; Cunningham, 1989); truco: decir la verdad sin adornos o preguntar por lo que os rodea",
     "series_title": "La frase para ligar que peor funciona",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T20:09:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:27:27+00:00"
+      }
+    ],
     "recycled_from": "2026-11-25",
     "book": null,
     "number": 235
@@ -15560,7 +15600,17 @@
     "topic": "Señal: la distancia al despedirse. Byrne, Ervin y Lamberth (1970): cuanto más se gustan, más cerca se quedan, con la zona íntima de 45 cm de Hall; qué hacer si se acerca y qué hacer si da un paso atrás (sin insistir)",
     "series_title": "El paso atrás que responde por ella",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T18:05:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:19:45+00:00"
+      }
+    ],
     "recycled_from": "2026-11-30",
     "book": {
       "title": "La dimensión oculta",
@@ -15576,7 +15626,17 @@
     "topic": "Acomodación (Rusbult et al., 1991; Yovetich y Rusbult, 1994): si le contestas mal, la señal de que le importas es que vuelva constructivo minutos después; qué hacer si vuelve y si no",
     "series_title": "La señal que aparece en tu peor día",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T15:54:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:10:45+00:00"
+      }
+    ],
     "recycled_from": "2026-12-01",
     "book": {
       "title": "Siete reglas de oro para vivir en pareja",
@@ -15594,7 +15654,17 @@
     "topic": "Miedo a estar soltero y conformarse en Navidad (Spielmann et al., 2013, Toronto): aceptamos parejas menos atentas y nos cuesta más dejarlas; truco: la prueba de marzo",
     "series_title": "El ligue de diciembre que en marzo ignorarías",
     "parts": 1,
-    "published_parts": [],
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2026-12-30",
+        "slot": "2026-12-30T13:53:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2026-12-30T11:02:10+00:00"
+      }
+    ],
     "recycled_from": "2026-12-16",
     "book": {
       "title": "Maneras de amar",
