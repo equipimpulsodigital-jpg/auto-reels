@@ -6,5 +6,6 @@
   "hora_prevista": "2027-01-01T12:11:00+01:00",
   "video": "/home/runner/work/auto-reels/auto-reels/out/lacabezapordentro_20270101_1211/reel.mp4",
   "hoja": "state/revision/lacabezapordentro-rzXpPaGdUEs.jpg",
-  "estado": "pendiente de revisión"
+  "estado": "aprobado",
+  "aprobado_para": "2027-01-01T12:11:00+01:00"
 }
