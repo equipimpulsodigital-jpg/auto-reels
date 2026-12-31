@@ -6,5 +6,6 @@
   "hora_prevista": "2027-01-01T11:56:00+01:00",
   "video": "/home/runner/work/auto-reels/auto-reels/out/ysiciencia_20270101_1156/reel.mp4",
   "hoja": "state/revision/ysiciencia-9sxi5VM53nM.jpg",
-  "estado": "pendiente de revisión"
+  "estado": "aprobado",
+  "aprobado_para": "2027-01-01T11:56:00+01:00"
 }

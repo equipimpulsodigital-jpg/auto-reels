@@ -6,5 +6,6 @@
   "hora_prevista": "2027-01-01T17:56:00+01:00",
   "video": "/home/runner/work/auto-reels/auto-reels/out/bien_contadas_20270101_1756/reel.mp4",
   "hoja": "state/revision/bien_contadas-kZfi0keIE3c.jpg",
-  "estado": "pendiente de revisión"
+  "estado": "aprobado",
+  "aprobado_para": "2027-01-01T17:56:00+01:00"
 }
