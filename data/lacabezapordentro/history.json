@@ -4678,14 +4678,14 @@
         "at": "2026-12-04T22:38:53+00:00",
         "stats": {
           "instagram": {
-            "views": 3337,
+            "views": 3347,
             "likes": 10,
             "comments": 2,
             "shares": 0,
             "avg_watch_s": 23.7,
             "skip_pct": 20.1,
             "saves": 3,
-            "reach": 2282
+            "reach": 2288
           },
           "youtube": {
             "views": 1351,
@@ -4706,7 +4706,7 @@
     ],
     "book": null,
     "stats": {
-      "views": 4688,
+      "views": 4698,
       "likes": 15,
       "comments": 4,
       "shares": 1,
@@ -5250,7 +5250,13 @@
       "avg_watch_s": 18.6,
       "skip_pct": 26.5,
       "view_pct": 69.8
-    }
+    },
+    "recycled": [
+      "2027-01-02"
+    ],
+    "recycled_hooks": [
+      "Según ella, tu trabajo de oficina es más cómodo."
+    ]
   },
   {
     "date": "2026-12-13",
@@ -7219,7 +7225,9 @@
             "views": 9,
             "likes": 0,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "avg_watch_s": 10.0,
+            "view_pct": 29.9
           },
           "tiktok": {
             "views": 0,
@@ -7241,7 +7249,8 @@
       "youtube_views": 9,
       "updated": "2027-01-02",
       "avg_watch_s": 19.1,
-      "skip_pct": 20.9
+      "skip_pct": 20.9,
+      "view_pct": 29.9
     }
   },
   {
@@ -7598,7 +7607,8 @@
             "views": 0,
             "likes": 0,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -7620,7 +7630,8 @@
       "youtube_views": 0,
       "updated": "2027-01-02",
       "avg_watch_s": 16.9,
-      "skip_pct": 23.2
+      "skip_pct": 23.2,
+      "view_pct": 0.0
     }
   },
   {
@@ -7670,7 +7681,8 @@
             "views": 5,
             "likes": 0,
             "comments": 1,
-            "shares": 0
+            "shares": 0,
+            "view_pct": 0.0
           },
           "tiktok": {
             "views": 0,
@@ -7690,7 +7702,8 @@
       "youtube_views": 5,
       "updated": "2027-01-02",
       "avg_watch_s": 11.6,
-      "skip_pct": 29.5
+      "skip_pct": 29.5,
+      "view_pct": 0.0
     }
   },
   {
@@ -7734,7 +7747,7 @@
             "avg_watch_s": 16.5,
             "skip_pct": 23.0,
             "saves": 0,
-            "reach": 1170
+            "reach": 1171
           },
           "youtube": {
             "views": 514,
@@ -8108,7 +8121,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 41.0,
-            "view_pct": 115.4
+            "view_pct": 114.9
           },
           "tiktok": {
             "views": 0,
@@ -8129,7 +8142,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 30.1,
       "skip_pct": 20.3,
-      "view_pct": 115.4
+      "view_pct": 114.9
     }
   },
   {
@@ -8181,7 +8194,7 @@
             "comments": 2,
             "shares": 0,
             "avg_watch_s": 16.0,
-            "view_pct": 52.9
+            "view_pct": 52.7
           },
           "tiktok": {
             "views": 0,
@@ -8202,7 +8215,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 16.6,
       "skip_pct": 16.9,
-      "view_pct": 52.9
+      "view_pct": 52.7
     }
   },
   {
@@ -8254,7 +8267,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 17.0,
-            "view_pct": 52.8
+            "view_pct": 53.0
           },
           "tiktok": {
             "views": 0,
@@ -8275,7 +8288,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 15.2,
       "skip_pct": 24.5,
-      "view_pct": 52.8
+      "view_pct": 53.0
     }
   },
   {
@@ -8311,7 +8324,7 @@
         ],
         "stats": {
           "instagram": {
-            "views": 1890,
+            "views": 1892,
             "likes": 12,
             "comments": 6,
             "shares": 0,
@@ -8326,7 +8339,7 @@
             "comments": 4,
             "shares": 0,
             "avg_watch_s": 24.0,
-            "view_pct": 72.5
+            "view_pct": 71.9
           },
           "tiktok": {
             "views": 0,
@@ -8341,7 +8354,7 @@
     "book": null,
     "number": 142,
     "stats": {
-      "views": 2489,
+      "views": 2491,
       "likes": 24,
       "comments": 10,
       "shares": 0,
@@ -8349,7 +8362,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 21.6,
       "skip_pct": 25.0,
-      "view_pct": 72.5
+      "view_pct": 71.9
     }
   },
   {
@@ -8401,7 +8414,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 14.0,
-            "view_pct": 47.0
+            "view_pct": 47.4
           },
           "tiktok": {
             "views": 0,
@@ -8422,7 +8435,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 12.4,
       "skip_pct": 43.2,
-      "view_pct": 47.0
+      "view_pct": 47.4
     }
   },
   {
@@ -8474,7 +8487,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 20.0,
-            "view_pct": 63.1
+            "view_pct": 63.3
           },
           "tiktok": {
             "views": 0,
@@ -8495,7 +8508,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 16.6,
       "skip_pct": 35.0,
-      "view_pct": 63.1
+      "view_pct": 63.3
     }
   },
   {
@@ -8772,7 +8785,7 @@
             "comments": 1,
             "shares": 0,
             "avg_watch_s": 17.0,
-            "view_pct": 56.5
+            "view_pct": 56.2
           },
           "tiktok": {
             "views": 0,
@@ -8793,7 +8806,7 @@
       "updated": "2027-01-02",
       "avg_watch_s": 17.6,
       "skip_pct": 22.6,
-      "view_pct": 56.5
+      "view_pct": 56.2
     }
   },
   {
@@ -8903,14 +8916,14 @@
         ],
         "stats": {
           "instagram": {
-            "views": 2045,
+            "views": 2047,
             "likes": 30,
             "comments": 16,
             "shares": 1,
             "avg_watch_s": 17.9,
-            "skip_pct": 20.8,
+            "skip_pct": 20.7,
             "saves": 0,
-            "reach": 1586
+            "reach": 1588
           },
           "youtube": {
             "views": 3362,
@@ -8931,14 +8944,14 @@
     ],
     "book": null,
     "stats": {
-      "views": 5407,
+      "views": 5409,
       "likes": 101,
       "comments": 59,
       "shares": 2,
       "youtube_views": 3362,
       "updated": "2027-01-02",
       "avg_watch_s": 22.4,
-      "skip_pct": 20.8,
+      "skip_pct": 20.7,
       "view_pct": 78.5
     }
   },
@@ -10552,5 +10565,53 @@
       }
     ],
     "book": null
+  },
+  {
+    "date": "2027-01-02",
+    "number": 186,
+    "format": "campana_hoy",
+    "topic": "Juanma Moreno da su mensaje de Fin de Año desde la casa natal de Lorca (31-12-2026) pidiendo reconciliación y «sin broncas»; Adelante («herederos de los asesinos de Lorca»), IU («decorado») y Montero («vacío», «hipocresía») le reprochan gobernar con Vox; centenario del 27; Lorca sigue sin aparecer",
+    "series_title": "Moreno, la casa de Lorca y el discurso «sin broncas»",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2027-01-03",
+        "slot": "2027-01-03T10:05:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2027-01-02T09:56:17+00:00"
+      }
+    ],
+    "book": {
+      "title": "El asesinato de García Lorca",
+      "author": "Ian Gibson",
+      "pitch": "La investigación clásica sobre las últimas horas del poeta y el misterio de dónde está.",
+      "looked_up": true,
+      "cover": "https://covers.openlibrary.org/b/id/3328694-M.jpg",
+      "isbn": "9788401010798"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "format": "polemica_redes",
+    "topic": "Laura Matamoros dice en el pódcast «Esto es curro» que ser influencer es «mucho peor» que un horario de oficina; críticas (Dulceida, Pombo), rectificación en Instagram el 11-12-2026 y defensa de Makoke; antes fue dependienta, hizo camas y sirvió",
+    "series_title": "Laura Matamoros: ¿influencer peor que oficina?",
+    "parts": 1,
+    "published_parts": [
+      {
+        "part": 1,
+        "date": "2027-01-03",
+        "slot": "2027-01-03T12:00:00+01:00",
+        "request_id": null,
+        "job_id": null,
+        "failed": [],
+        "at": "2027-01-02T10:06:42+00:00"
+      }
+    ],
+    "recycled_from": "2026-12-13",
+    "book": null,
+    "number": 187
   }
 ]
